@@ -1,0 +1,220 @@
+openapi: 3.0.3
+info:
+  title: Star Health Policy Admin API (simulated)
+  version: "1.6.2"
+  description: |
+    SIMULATED FOR TEACHING. Star Health is a real company; this API, its fields and its values are invented.
+
+    Internal REST API of the policy-admin system. It returns the policy master record (including the wording
+    version in force), the status of pre-authorisations and claims, and a search over the network hospital list.
+    Authenticate with a bearer token carrying one or more of the scopes `policy:read`, `preauth:read`,
+    `claim:read`, `network:read`. Hospital partner tokens are limited to `preauth:read`, `claim:read`
+    and `network:read`, and only for pre-authorisations submitted by that hospital.
+
+    Status of the integration (as of 30 Sep 2026):
+    - The contact-centre desktop does not call this API yet; agents use the policy-admin screen.
+    - The claims system does not call it either; the processor selects `wording_version_applied` by hand.
+    - Rate limit: **60 requests per minute per client token**. Excess requests return 429. Prefer webhooks
+      (not yet implemented) over polling for pre-authorisation status.
+    - Responses carry no diagnosis or clinical text. Member names are returned only with `policy:read`.
+    - This spec was exported from the IT wiki in September 2026. Contact: Head of IT, Policy and Claims Systems.
+servers:
+  - url: https://api.policyadmin.starhealth-sim.example/v1
+security:
+  - bearerAuth: []
+paths:
+  /policies/{policy_no}:
+    get:
+      summary: Get policy by number
+      description: |
+        Returns the policy master record: product, wording version in force, UIN, key dates and the riders attached.
+        The wording version is the one fixed at the policy's **last issue or renewal**, not the current wording of
+        the product. Use `as_of` to ask which version and which riders applied on a given date (for example, a
+        claim's admission date). Policies migrated from the legacy system before 2021 may have `wording_version`
+        null; use `uin` in that case.
+      parameters:
+        - {name: policy_no, in: path, required: true, schema: {type: string, pattern: '^SH-P-[0-9]{6}$'}, example: SH-P-250001}
+        - {name: as_of, in: query, required: false, schema: {type: string, format: date}, description: "Date to evaluate version and riders at. Defaults to today."}
+      responses:
+        "200":
+          description: Policy record
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Policy'}
+              example:
+                policy_no: SH-P-250001
+                member_ids: [SH-M-2500011]
+                product_code: EHS
+                product_name: Everyday Health Shield
+                wording_version: V2
+                uin: SIM-EHS-2023-V2
+                wording_effective_from: "2022-04-01"
+                wording_effective_to: "2026-03-31"
+                first_inception_date: "2020-06-10"
+                last_issue_or_renewal_date: "2026-02-10"
+                next_renewal_date: "2027-02-10"
+                sum_insured_usd: 6000.00
+                continuous_cover_since: "2020-06-10"
+                riders: []
+                status: active
+        "404": {description: Policy not found}
+        "429": {$ref: '#/components/responses/TooManyRequests'}
+  /policies/{policy_no}/riders:
+    get:
+      summary: List riders and endorsements on a policy
+      description: Returns riders with their own effective dates. A rider applies only to hospitalisations that begin on or after `effective_from`.
+      parameters:
+        - {name: policy_no, in: path, required: true, schema: {type: string}}
+      responses:
+        "200":
+          description: Riders
+          content:
+            application/json:
+              schema:
+                type: array
+                items: {$ref: '#/components/schemas/Rider'}
+        "404": {description: Policy not found}
+  /preauths/{preauth_id}:
+    get:
+      summary: Get pre-authorisation status
+      description: |
+        Returns the current stage of a pre-authorisation, the time of the last change, and the reason for any
+        query or rejection. Updated within 15 minutes of each change (SIM-REG-2026-003). Pre-authorisation
+        IDs have the form `PA-26-NNNNN`.
+      parameters:
+        - {name: preauth_id, in: path, required: true, schema: {type: string, pattern: '^PA-26-[0-9]{5}$'}, example: PA-26-00001}
+      responses:
+        "200":
+          description: Pre-authorisation status
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/PreauthStatus'}
+              example:
+                preauth_id: PA-26-00001
+                policy_no: SH-P-250001
+                hospital_id: HSP-0001
+                stage: query_raised
+                last_changed_at: "2026-09-01T11:42:08+05:30"
+                requested_at: "2026-09-01T08:55:00+05:30"
+                first_decision_at: "2026-09-01T11:42:08+05:30"
+                final_auth_at: null
+                reason: "Previous treatment record requested"
+        "404": {description: Not found, or not visible to this token}
+        "429": {$ref: '#/components/responses/TooManyRequests'}
+  /claims/{claim_id}/status:
+    get:
+      summary: Get claim status
+      description: Stage, last change time and reason for a claim (`CLM-26-NNNNNN`). Does not return the wording version applied; that field lives in the claims database only.
+      parameters:
+        - {name: claim_id, in: path, required: true, schema: {type: string, pattern: '^CLM-26-[0-9]{6}$'}, example: CLM-26-310552}
+      responses:
+        "200":
+          description: Claim status
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ClaimStatus'}
+        "404": {description: Not found}
+  /network-hospitals:
+    get:
+      summary: Search network hospitals
+      description: |
+        Structured search over the network hospital list (in-network providers). The list is refreshed
+        within 24 hours of any change (SIM-REG-2026-003). Filter by city, pincode, name or product.
+        Results are exact filters, not fuzzy search; a misspelt name returns nothing.
+      parameters:
+        - {name: city, in: query, schema: {type: string}, example: Madurai}
+        - {name: pincode, in: query, schema: {type: string}}
+        - {name: name, in: query, schema: {type: string}, description: "Case-insensitive prefix match"}
+        - {name: product_code, in: query, schema: {type: string, enum: [EHS, FFF, SYC, YPL, HRS, WWP, CRG, SGS, HDC, STM]}, description: "Return only hospitals empanelled for the product"}
+        - {name: speciality, in: query, schema: {type: string}}
+        - {name: page, in: query, schema: {type: integer, default: 1}}
+      responses:
+        "200":
+          description: Matching hospitals
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  total: {type: integer}
+                  results:
+                    type: array
+                    items: {$ref: '#/components/schemas/Hospital'}
+        "429": {$ref: '#/components/responses/TooManyRequests'}
+  /network-hospitals/{hospital_id}:
+    get:
+      summary: Get one network hospital
+      parameters:
+        - {name: hospital_id, in: path, required: true, schema: {type: string}, example: HSP-0001}
+      responses:
+        "200":
+          description: Hospital record
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Hospital'}
+        "404": {description: Not found}
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer}
+  responses:
+    TooManyRequests:
+      description: Rate limit of 60 requests per minute per token exceeded. Retry after the number of seconds in the Retry-After header.
+  schemas:
+    Policy:
+      type: object
+      required: [policy_no, product_code, uin, last_issue_or_renewal_date]
+      properties:
+        policy_no: {type: string, example: SH-P-250001}
+        member_ids: {type: array, items: {type: string, example: SH-M-2500011}}
+        product_code: {type: string, enum: [EHS, FFF, SYC, YPL, HRS, WWP, CRG, SGS, HDC, STM]}
+        product_name: {type: string}
+        wording_version: {type: string, nullable: true, example: V2, description: "Version fixed at last issue or renewal. Null for some pre-2021 migrated policies."}
+        uin: {type: string, example: SIM-EHS-2023-V2}
+        wording_effective_from: {type: string, format: date}
+        wording_effective_to: {type: string, format: date, nullable: true}
+        first_inception_date: {type: string, format: date}
+        last_issue_or_renewal_date: {type: string, format: date}
+        next_renewal_date: {type: string, format: date}
+        continuous_cover_since: {type: string, format: date}
+        sum_insured_usd: {type: number, format: double}
+        riders: {type: array, items: {$ref: '#/components/schemas/Rider'}}
+        status: {type: string, enum: [active, lapsed, cancelled]}
+    Rider:
+      type: object
+      properties:
+        rider_code: {type: string, enum: [RDR-OPD, RDR-RRW, RDR-MAT, RDR-CON]}
+        uin: {type: string, example: SIM-RDR-RRW-2021-V1}
+        endorsement_no: {type: string, example: END-0019}
+        effective_from: {type: string, format: date}
+        effective_to: {type: string, format: date, nullable: true}
+    PreauthStatus:
+      type: object
+      properties:
+        preauth_id: {type: string}
+        policy_no: {type: string}
+        hospital_id: {type: string}
+        stage: {type: string, enum: [received, under_review, query_raised, approved, rejected, settled]}
+        last_changed_at: {type: string, format: date-time}
+        requested_at: {type: string, format: date-time}
+        first_decision_at: {type: string, format: date-time, nullable: true}
+        final_auth_at: {type: string, format: date-time, nullable: true}
+        reason: {type: string, nullable: true}
+    ClaimStatus:
+      type: object
+      properties:
+        claim_id: {type: string}
+        policy_no: {type: string}
+        claim_type: {type: string, enum: [cashless, reimbursement]}
+        stage: {type: string, enum: [received, under_review, query_raised, approved, rejected, settled]}
+        last_changed_at: {type: string, format: date-time}
+        reason: {type: string, nullable: true}
+    Hospital:
+      type: object
+      properties:
+        hospital_id: {type: string, example: HSP-0001}
+        name: {type: string}
+        city: {type: string}
+        pincode: {type: string}
+        products_empanelled: {type: array, items: {type: string}}
+        cashless_enabled: {type: boolean}
+        last_updated: {type: string, format: date}

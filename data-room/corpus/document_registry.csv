@@ -1,0 +1,97 @@
+doc_id,filename,doc_type,product_code,version,uin,effective_from,effective_to,superseded_by,has_table,audience,last_reviewed,owner
+DOC-001,EHS_V1.md,policy_wording,EHS,V1,SIM-EHS-2019-V1,2019-04-01,2022-03-31,DOC-085,no,agents;claims;customers,2019-06-01,Product
+DOC-002,EHS_V1.pdf,policy_wording,EHS,V1,SIM-EHS-2019-V1,,,DOC-033,no,agents;claims;customers,2019-06-01,Product
+DOC-003,EHS_brochure_2019.pdf,brochure,EHS,V1,,2019-04-01,,,unknown,customers,2019-12-01,Marketing
+DOC-004,CRG_V1.md,policy_wording,CRG,V1,SIM-CRG-2019-V1,2019-09-01,,,no,agents;claims;customers,2020-01-19,Product
+DOC-005,CRG_V1.pdf,policy_wording,CRG,V1,SIM-CRG-2019-V1,2019-09-01,,,no,agents;claims;customers,2020-01-19,Product
+DOC-006,CRG_brochure_2019.pdf,brochure,CRG,V1,,2019-09-01,,,yes,customers,2019-12-01,Marketing
+DOC-007,FFF_V1.md,policy_wording,FFF,V1,SIM-FFF-2020-V1,2020-01-01,2023-12-31,DOC-055,no,agents;claims;customers,2023-08-14,Product
+DOC-008,FFF_V1.pdf,policy_wording,FFF,V1,SIM-FFF-2020-V1,,,DOC-055,no,agents;claims;customers,2023-08-14,Product
+DOC-009,FFF_brochure_2020.pdf,brochure,FFF,V1,,2020-01-01,,,yes,customers,2020-12-01,Marketing
+DOC-010,HDC_V1.md,policy_wording,HDC,V1,SIM-HDC-2020-V1,2020-03-01,,,no,agents;claims;customers,2020-12-21,Product
+DOC-011,HDC_V1.pdf,policy_wording,HDC,V1,SIM-HDC-2020-V1,2020-03-01,,,no,agents;claims;customers,2020-12-21,Product
+DOC-012,HDC_brochure_2020.pdf,brochure,HDC,V1,,,,,yes,customers,2020-12-01,Marketing
+DOC-013,HRS_V1.md,policy_wording,HRS,V1,SIM-HRS-2020-V1,2020-05-01,2024-12-31,DOC-070,no,agents;claims;customers,2020-06-16,Product
+DOC-014,HRS_V1.pdf,policy_wording,HRS,V1,SIM-HRS-2020-V1,,,DOC-013,no,agents;claims;customers,2020-06-16,Product
+DOC-015,HRS_brochure_2020.pdf,brochure,HRS,V1,,2020-05-01,,,yes,customers,2020-12-01,Marketing
+DOC-016,SIM-REG-2020-006.pdf,circular,,,,,,,no,all,2020-12-01,Compliance
+DOC-017,WWP_V1.md,policy_wording,WWP,V1,SIM-WWP-2021-V1,2021-01-01,2024-06-30,DOC-067,yes,agents;claims;customers,2021-03-19,Product
+DOC-018,WWP_V1.pdf,policy_wording,WWP,V1,SIM-WWP-2021-V1,,,DOC-068,unknown,agents;claims;customers,2021-03-19,Product
+DOC-019,WWP_brochure_2021.pdf,brochure,WWP,V1,,2021-01-01,,,yes,customers,2021-12-01,Marketing
+DOC-020,RDR-RRW.md,rider,,V1,SIM-RDR-RRW-2021-V1,2021-04-01,,,no,agents;claims,2021-10-18,Product
+DOC-021,SIM-REG-2021-003.pdf,circular,,,,,,,no,all,2021-12-01,Compliance
+DOC-022,STM_V1.md,policy_wording,STM,V1,SIM-STM-2021-V1,2021-04-01,2025-03-31,DOC-075,yes,agents;claims;customers,2023-08-14,Product
+DOC-023,STM_V1.pdf,policy_wording,STM,V1,SIM-STM-2021-V1,2021-04-01,2025-03-31,DOC-076,yes,agents;claims;customers,2023-08-14,Product
+DOC-024,STM_brochure_2021.pdf,brochure,STM,V1,,2021-04-01,,,yes,customers,2021-12-01,Marketing
+DOC-025,SYC_V1.md,policy_wording,SYC,V1,SIM-SYC-2021-V1,2021-07-01,2025-06-30,DOC-070,no,agents;claims;customers,2022-06-13,Product
+DOC-026,SYC_V1.pdf,policy_wording,SYC,V1,SIM-SYC-2021-V1,,,DOC-079,no,agents;claims;customers,2022-06-13,Product
+DOC-027,SYC_brochure_2021.pdf,brochure,SYC,V1,,2021-07-01,,,unknown,customers,2021-12-01,Marketing
+DOC-028,SGS_V1.md,policy_wording,SGS,V1,SIM-SGS-2022-V1,2022-01-01,2026-06-30,DOC-092,no,agents;claims;customers,2022-11-19,Product
+DOC-029,SGS_V1.pdf,policy_wording,SGS,V1,SIM-SGS-2022-V1,2022-01-01,2026-06-30,DOC-093,no,agents;claims;customers,2022-11-19,Product
+DOC-030,SGS_brochure_2022.pdf,brochure,SGS,V1,,2022-01-01,,,yes,customers,2022-12-01,Marketing
+DOC-031,SIM-REG-2022-009.pdf,circular,,,,2022-01-01,,,no,all,2022-12-01,Compliance
+DOC-032,EHS_V2.md,policy_wording,EHS,V2,SIM-EHS-2023-V2,2022-04-01,2026-03-31,DOC-085,yes,agents;claims;customers,2023-08-14,Product
+DOC-033,EHS_V2.pdf,policy_wording,EHS,V2,SIM-EHS-2023-V2,2022-04-01,2026-03-31,DOC-086,unknown,agents;claims;customers,2023-08-14,Product
+DOC-034,circular_rollout_process_v1.pdf,sop,,v1,,2022-04-01,2023-03-31,DOC-048,no,internal,2022-05-31,Compliance
+DOC-035,claims_sop_v1.pdf,sop,,v1,,,,DOC-049,no,internal,2022-05-31,Claims Ops
+DOC-036,query_handling_sop_v1.pdf,sop,,v1,,,,DOC-050,no,internal,2022-05-31,Customer Service
+DOC-037,tat_sla_excerpt_v1.pdf,sop,,v1,,2022-04-01,2023-03-31,DOC-051,no,internal,2022-05-31,Claims Ops
+DOC-038,agent_script_book_v1.docx,script_book,,v1,,,,DOC-053,no,agents,2022-07-01,Customer Service
+DOC-039,YPL_V1.md,policy_wording,YPL,V1,SIM-YPL-2022-V1,2022-10-01,,,no,agents;claims;customers,2023-10-27,Product
+DOC-040,YPL_V1.pdf,policy_wording,YPL,V1,SIM-YPL-2022-V1,2022-10-01,,,no,agents;claims;customers,2023-10-27,Product
+DOC-041,YPL_brochure_2022.pdf,brochure,YPL,V1,,,,,yes,customers,2022-12-01,Marketing
+DOC-042,RDR-OPD.md,rider,,V1,SIM-RDR-OPD-2023-V1,2023-01-01,,,yes,agents;claims,2023-07-20,Product
+DOC-043,premium_rate_card_2023.pdf,rate_card,,2023,,2023-01-01,2023-12-31,DOC-057,unknown,agents;customers,2023-01-05,Product
+DOC-044,new_joiner_training_deck_2023.pdf,training,,2023,,2023-01-15,2023-12-31,DOC-058,no,agents,2023-02-01,Customer Service
+DOC-045,grievance_handling_guide_v1.pdf,guide,,v1,,,,DOC-060,no,internal,2023-05-02,Compliance
+DOC-046,hospital_empanelment_policy_v1.pdf,guide,,v1,,,,DOC-061,no,internal,2023-05-02,Provider Relations
+DOC-047,SIM-REG-2023-011.pdf,circular,,,,2023-03-01,,,no,all,2023-12-01,Compliance
+DOC-048,circular_rollout_process_v2.pdf,sop,,v2,,2023-04-01,,,no,internal,2023-05-31,Compliance
+DOC-049,claims_sop_v2.pdf,sop,,v2,,,,DOC-077,no,internal,2023-05-31,Claims Ops
+DOC-050,query_handling_sop_v2.pdf,sop,,v2,,2023-04-01,2024-03-31,DOC-064,no,internal,2023-05-31,Customer Service
+DOC-051,tat_sla_excerpt_v2.pdf,sop,,v2,,2023-04-01,,,no,internal,2023-05-31,Claims Ops
+DOC-052,SIM-REG-2023-004.pdf,circular,,,,2023-05-01,,,no,all,2023-12-01,Compliance
+DOC-053,agent_script_book_v2.docx,script_book,,v2,,,,DOC-065,no,agents,2023-07-01,Customer Service
+DOC-054,RDR-CON.md,rider,,V1,SIM-RDR-CON-2023-V1,2023-10-01,,,no,agents;claims,2024-04-18,Product
+DOC-055,FFF_V2.md,policy_wording,FFF,V2,SIM-FFF-2024-V2,2024-01-01,,,no,agents;claims;customers,2024-09-02,Product
+DOC-056,FFF_V2.pdf,policy_wording,FFF,V2,SIM-FFF-2024-V2,2024-01-01,,,no,agents;claims;customers,2024-09-02,Product
+DOC-057,premium_rate_card_2024.pdf,rate_card,,2024,,2024-01-01,2024-12-31,DOC-072,unknown,agents;customers,2024-01-05,Product
+DOC-058,new_joiner_training_deck_2024.pdf,training,,2024,,2024-01-15,2024-12-31,DOC-073,no,agents,2024-02-01,Customer Service
+DOC-059,SIM-REG-2024-001.pdf,circular,,,,2024-02-01,,,no,all,2024-12-01,Compliance
+DOC-060,grievance_handling_guide_v2.pdf,guide,,v2,,2024-02-01,,,no,internal,2024-05-01,Compliance
+DOC-061,hospital_empanelment_policy_v2.pdf,guide,,v2,,2024-02-01,,,no,internal,2024-05-01,Provider Relations
+DOC-062,SIM-REG-2024-005.md,circular,,,,2024-04-01,,,no,all,2024-03-25,Compliance
+DOC-063,claims_sop_v3.pdf,sop,,v3,,2024-04-01,2025-03-31,DOC-077,no,internal,2024-05-31,Claims Ops
+DOC-064,query_handling_sop_v3.pdf,sop,,v3,,2024-04-01,,,no,internal,2024-05-31,Customer Service
+DOC-065,agent_script_book_v3.docx,script_book,,v3,,2024-06-01,,,no,agents,2024-07-01,Customer Service
+DOC-066,RDR-MAT.md,rider,,V1,SIM-RDR-MAT-2024-V1,2024-07-01,,,no,agents;claims,2025-01-17,Product
+DOC-067,WWP_V2.md,policy_wording,WWP,V2,SIM-WWP-2024-V2,2024-07-01,,,yes,agents;claims;customers,2024-09-03,Product
+DOC-068,WWP_V2.pdf,policy_wording,WWP,V2,SIM-WWP-2024-V2,2024-07-01,,,yes,agents;claims;customers,2024-09-03,Product
+DOC-069,HRS_V2.docx,policy_wording,HRS,V2,SIM-HRS-2025-V2,2025-01-01,,,yes,internal,2025-08-27,Product
+DOC-070,HRS_V2.md,policy_wording,HRS,V2,SIM-HRS-2025-V2,2025-01-01,,,yes,agents;claims;customers,2025-08-27,Product
+DOC-071,HRS_V2.pdf,policy_wording,HRS,V2,SIM-HRS-2025-V2,2025-01-01,,,yes,agents;claims;customers,2025-08-27,Product
+DOC-072,premium_rate_card_2025.pdf,rate_card,,2025,,2025-01-01,2025-12-31,DOC-057,unknown,agents;customers,2025-01-05,Product
+DOC-073,new_joiner_training_deck_2025.pdf,training,,2025,,2025-01-15,,,no,agents,2025-02-01,Customer Service
+DOC-074,SIM-REG-2025-002.md,circular,,,,2025-04-01,,,no,all,2025-03-27,Compliance
+DOC-075,STM_V2.md,policy_wording,STM,V2,SIM-STM-2025-V2,2025-04-01,,,yes,agents;claims;customers,2026-01-26,Product
+DOC-076,STM_V2.pdf,policy_wording,STM,V2,SIM-STM-2025-V2,2025-04-01,,,yes,agents;claims;customers,2026-01-26,Product
+DOC-077,claims_sop_v4.pdf,sop,,v4,,2025-04-01,,,no,internal,2025-05-31,Claims Ops
+DOC-078,SYC_V2.md,policy_wording,SYC,V2,SIM-SYC-2025-V2,2025-07-01,,,no,agents;claims;customers,2025-09-07,Product
+DOC-079,SYC_V2.pdf,policy_wording,SYC,V2,SIM-SYC-2025-V2,2025-07-01,,,no,agents;claims;customers,2025-09-07,Product
+DOC-080,SIM-REG-2025-009.md,circular,,,,2025-09-01,,,no,all,2025-08-27,Compliance
+DOC-081,network_hospital_list_2025Q4.pdf,network_list,,,,2025-10-01,2026-03-31,,unknown,agents;providers,2025-10-05,Provider Relations
+DOC-082,faqs.md,faq,,,,,,,no,customers,2025-11-03,Marketing
+DOC-083,ombudsman_case_digest_2025.pdf,digest,,,,2025-12-01,,,no,claims;agents,2025-12-10,Compliance
+DOC-084,premium_rate_card_2026.pdf,rate_card,,2026,,2026-01-01,2026-12-31,,unknown,agents;customers,2026-01-05,Product
+DOC-085,EHS_V3.md,policy_wording,EHS,V3,SIM-EHS-2026-V3,2026-04-01,,,yes,agents;claims;customers,2026-06-07,Product
+DOC-086,EHS_V3.pdf,policy_wording,EHS,V3,SIM-EHS-2026-V3,2026-04-01,,,yes,agents;claims;customers,2026-06-07,Product
+DOC-087,SIM-REG-2026-003.md,circular,,,,2026-04-01,,,no,all,2026-03-27,Compliance
+DOC-088,network_hospital_list_2026Q2.pdf,network_list,,,,2026-04-01,,,unknown,agents;providers,2026-04-03,Provider Relations
+DOC-089,END-0011.md,endorsement,YPL,V1,,2026-05-12,,,no,claims,2026-05-14,Customer Service MIS
+DOC-090,END-0014.md,endorsement,HRS,V2,,2026-06-01,,,no,claims,2026-06-03,Customer Service MIS
+DOC-091,SIM-REG-2026-007.md,circular,,,,2026-06-01,,,no,all,2026-05-27,Compliance
+DOC-092,SGS_V2.md,policy_wording,SGS,V2,SIM-SGS-2026-V2,2026-07-01,,,no,agents;claims;customers,2026-08-20,Product
+DOC-093,SGS_V2.pdf,policy_wording,SGS,V2,SIM-SGS-2026-V2,2026-07-01,,,no,agents;claims;customers,2026-08-20,Product
+DOC-094,SIM-REG-2026-014.md,circular,,,,2026-08-01,,,no,all,2026-07-14,Compliance
+DOC-095,END-0019.pdf,endorsement,EHS,V2,,,,,unknown,claims,2026-09-02,Customer Service MIS
+DOC-096,END-0022.md,endorsement,WWP,V2,,2026-09-15,,,no,claims,2026-09-17,Customer Service MIS

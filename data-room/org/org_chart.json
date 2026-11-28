@@ -1,0 +1,200 @@
+{
+  "_disclaimer": "Simulated teaching material — Star Health is a real company, but this document, its people and data are fictional. See README.md.",
+  "company": "Star Health and Allied Insurance (simulated Policy Desk unit)",
+  "disclaimer": "All people in this file are fictional. Simulated for teaching.",
+  "as_of": "2026-09-30",
+  "notes": "Compiled by HR from the HRMS export. Reporting lines are formal; informal influence is not captured. Two roles are shown as vacant.",
+  "people": [
+    {
+      "id": "E-001",
+      "name": "Vikram Natarajan",
+      "title": "Chief Executive Officer",
+      "reports_to": null,
+      "location": "Chennai"
+    },
+    {
+      "id": "E-002",
+      "name": "Gayathri Narayanan",
+      "title": "Chief Financial Officer",
+      "reports_to": "E-001",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-003",
+      "name": "Lakshmi Venkatesh",
+      "title": "Chief of Staff to the CEO",
+      "reports_to": "E-001",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-004",
+      "name": "Rhea Kapoor",
+      "title": "Head of Digital",
+      "reports_to": "E-001",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-005",
+      "name": "Dr. Suresh Pillai",
+      "title": "Head of Claims",
+      "reports_to": "E-001",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-006",
+      "name": "Arjun Menon",
+      "title": "Head of Product",
+      "reports_to": "E-001",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-007",
+      "name": "Meenakshi Iyer",
+      "title": "Compliance Officer and Data Protection Officer",
+      "reports_to": "E-001",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-008",
+      "name": "Deepika Raman",
+      "title": "Head of Contact Centre",
+      "reports_to": "E-001",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-009",
+      "name": "Ananth Krishnamurthy",
+      "title": "Head of Grievance Cell",
+      "reports_to": "E-005",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-010",
+      "name": "Balaji Sundaram",
+      "title": "Manager, Provider Helpdesk",
+      "reports_to": "E-008",
+      "location": "Coimbatore"
+    },
+    {
+      "id": "E-011",
+      "name": "Dr. Fatima Sheikh",
+      "title": "Claims Medical Officer (senior)",
+      "reports_to": "E-005",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "E-012",
+      "name": "Rajesh Varma",
+      "title": "Claims Processing Lead",
+      "reports_to": "E-005",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-013",
+      "name": "Priyanka Das",
+      "title": "Team Leader, Contact Centre (Chennai)",
+      "reports_to": "E-008",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-014",
+      "name": "Karthik Ramesh",
+      "title": "Contact-Centre Agent (L1)",
+      "reports_to": "E-013",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-015",
+      "name": "Sunita Reddy",
+      "title": "Knowledge Management Lead",
+      "reports_to": "E-008",
+      "location": "Hyderabad",
+      "note": "Team reduced from 4 to 2 in 2025"
+    },
+    {
+      "id": "E-016",
+      "name": "Naveen Kumar",
+      "title": "Customer Service MIS Analyst",
+      "reports_to": "E-008",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-017",
+      "name": "Mohan Sethuraman",
+      "title": "Head of Quality (contact centre)",
+      "reports_to": "E-008",
+      "location": "Coimbatore"
+    },
+    {
+      "id": "E-018",
+      "name": "Prakash Nambiar",
+      "title": "Head of IT, Policy and Claims Systems",
+      "reports_to": "E-001",
+      "location": "Chennai",
+      "note": "Owns the policy-admin API and the claims database"
+    },
+    {
+      "id": "E-019",
+      "name": "Pooja Venkat",
+      "title": "Product Analyst (document registry)",
+      "reports_to": "E-006",
+      "location": "Chennai"
+    },
+    {
+      "id": "E-020",
+      "name": "(vacant)",
+      "title": "Regulatory Affairs Manager",
+      "reports_to": "E-007",
+      "location": "Chennai",
+      "note": "Vacant since 30 June 2026"
+    },
+    {
+      "id": "E-021",
+      "name": "(vacant)",
+      "title": "Head of AI and Data Platform",
+      "reports_to": "E-004",
+      "location": "Chennai"
+    }
+  ],
+  "external": [
+    {
+      "name": "Joseph D'Souza",
+      "title": "Insurance Desk Coordinator, Sunrise Multispeciality Hospital, Coimbatore (fictional)",
+      "relationship": "Network hospital contact for pre-authorisation"
+    },
+    {
+      "name": "Kavitha Balan",
+      "title": "Policyholder (SH-P-200417)",
+      "relationship": "Customer; subject of query Q-26-104233"
+    },
+    {
+      "name": "DocuChat AI Pvt Ltd",
+      "title": "Vendor of the Mar-May 2026 pilot (fictional)",
+      "relationship": "Account contact: Mohit Anand"
+    }
+  ],
+  "policy_desk": {
+    "contact_centre_agents": 640,
+    "contact_centre_sites": [
+      "Chennai",
+      "Coimbatore",
+      "Hyderabad"
+    ],
+    "provider_helpdesk_coordinators": 85,
+    "claims_medical_officers_and_processors": 310,
+    "grievance_cell_staff": 42,
+    "tools": [
+      "Telephony platform",
+      "WhatsApp business platform",
+      "Confluence (internal KB)",
+      "Policy-admin system",
+      "Claims system (claims DB)",
+      "Document registry (spreadsheet)",
+      "Slack"
+    ]
+  },
+  "company_stats": {
+    "network_hospitals": "15,000+ (April 2026 results release); 16,000+ (website). Both are quoted internally.",
+    "agents_intermediaries": "830,000+ (April 2026 results release)"
+  }
+}

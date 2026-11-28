@@ -1,0 +1,18 @@
+[project]
+name = "starhealth-rag-discovery"
+version = "0.1.0"
+description = "Star Health Policy Desk RAG case study (simulated data room and corpus renderer)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "reportlab>=4.2",
+    "python-docx>=1.1",
+    "pillow>=10.4",
+]
+
+[dependency-groups]
+dev = [
+    "pypdf>=5.0",  # only used to check the rendered PDFs (text layer, tables)
+]
+
+[tool.uv]
+python-preference = "only-managed"  # avoid Anaconda python (see other repos)

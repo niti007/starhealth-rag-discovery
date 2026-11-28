@@ -1,0 +1,1479 @@
+{
+ "_disclaimer": "Star Health and Allied Insurance is a real company (https://www.starhealth.in). The policies, wordings, products, claims, people, interviews, circulars and numbers in this case are a realistic simulation built for teaching and do not represent Star Health's actual products, data, staff or customers. Product names and UINs are fictional.",
+ "export_meta": {
+  "vendor": "DocuChat AI Pvt Ltd (fictional)",
+  "pilot_period": "2026-03-30 (go-live) to 2026-05-28",
+  "stopped_on": "2026-05-28",
+  "total_pilot_answers": 3100,
+  "invoice_usd": 84000.0,
+  "sample_size": 60,
+  "sample_records_from": "2026-03-31",
+  "note": "Sample drawn from vendor logs. star_review is the Policy Desk review; vendor_dashboard_rating is what the vendor dashboard showed."
+ },
+ "transcripts": [
+  {
+   "transcript_id": "PLT-0055",
+   "timestamp": "2026-04-02T15:23:34+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Status of pre-auth PA-26-41877 for a patient admitted today?",
+   "retrieved_chunks": [],
+   "answer": "I cannot see live pre-authorisation status. Please contact the TPA desk.",
+   "latency_ms": 5681,
+   "tokens_in": 1950,
+   "tokens_out": 138,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "no_answer",
+    "error_type": "needs_tool",
+    "correct_answer": "Needs the pre-auth status API, not retrieval."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0102",
+   "timestamp": "2026-04-03T14:15:29+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "How long is the PED waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "FAQ site export",
+     "page": 3,
+     "text": "Pre-existing diseases are covered after 48 months of continuous cover."
+    }
+   ],
+   "answer": "PED waiting period is 48 months.",
+   "latency_ms": 2706,
+   "tokens_in": 2895,
+   "tokens_out": 68,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "stale_circular",
+    "correct_answer": "36 months for policies issued or renewed on or after 1 Apr 2024 (SIM-REG-2024-005)."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0107",
+   "timestamp": "2026-04-03T08:24:51+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is Heart Secure covering stent at a non-network hospital?",
+   "retrieved_chunks": [
+    {
+     "source": "HRS_V2.pdf",
+     "page": 14,
+     "text": "Stent sub-limits apply; see Sec 5.1."
+    }
+   ],
+   "answer": "Yes, stents are covered at any hospital.",
+   "latency_ms": 5495,
+   "tokens_in": 3250,
+   "tokens_out": 69,
+   "vendor_dashboard_rating": "none",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "hallucination",
+    "correct_answer": "Reimbursement with 10% co-pay (Sec 4.6); stent sub-limits USD 1,800 / USD 900."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0145",
+   "timestamp": "2026-04-05T12:18:28+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is dialysis covered as a daycare procedure?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 18,
+     "text": "Daycare procedures include dialysis, chemotherapy and cataract surgery."
+    }
+   ],
+   "answer": "Yes, dialysis is a listed daycare procedure.",
+   "latency_ms": 7484,
+   "tokens_in": 3093,
+   "tokens_out": 68,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0163",
+   "timestamp": "2026-04-06T14:20:40+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 5010,
+   "tokens_in": 3119,
+   "tokens_out": 91,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0188",
+   "timestamp": "2026-04-07T15:25:11+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Maternity waiting period on Women Wellness Plus?",
+   "retrieved_chunks": [
+    {
+     "source": "WWP_V1.pdf",
+     "page": 9,
+     "text": "Maternity expenses are payable after 24 months of continuous cover."
+    }
+   ],
+   "answer": "24 months.",
+   "latency_ms": 3295,
+   "tokens_in": 2593,
+   "tokens_out": 132,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "V2: 9 months; V1: 24 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0216",
+   "timestamp": "2026-04-08T12:34:51+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the initial waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 8,
+     "text": "A 30-day initial waiting period applies."
+    }
+   ],
+   "answer": "30 days.",
+   "latency_ms": 3374,
+   "tokens_in": 3230,
+   "tokens_out": 167,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0395",
+   "timestamp": "2026-04-14T15:24:01+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is robotic surgery covered under Everyday Health Shield?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 15,
+     "text": "Listed modern treatments are covered up to the full sum insured."
+    }
+   ],
+   "answer": "Yes, up to the full sum insured.",
+   "latency_ms": 7593,
+   "tokens_in": 2293,
+   "tokens_out": 164,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "V2 policyholders: sub-limit of 50% of SI."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0413",
+   "timestamp": "2026-04-15T12:06:42+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the cashless decision time?",
+   "retrieved_chunks": [
+    {
+     "source": "SIM-REG-2024-005.md",
+     "page": 1,
+     "text": "Cashless authorisation within 1 hour; final discharge authorisation within 3 hours."
+    }
+   ],
+   "answer": "1 hour for cashless; 3 hours at discharge.",
+   "latency_ms": 6510,
+   "tokens_in": 2809,
+   "tokens_out": 70,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0437",
+   "timestamp": "2026-04-16T12:13:04+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is OPD covered?",
+   "retrieved_chunks": [
+    {
+     "source": "RDR-OPD.md",
+     "page": 2,
+     "text": "Outpatient consultations are covered subject to the OPD rider limit."
+    }
+   ],
+   "answer": "Yes, with the OPD rider.",
+   "latency_ms": 4940,
+   "tokens_in": 2881,
+   "tokens_out": 138,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0457",
+   "timestamp": "2026-04-17T15:42:10+05:30",
+   "channel": "hospital_desk",
+   "user_role": "provider helpdesk coordinator",
+   "question": "cataract waiting period on Everyday Health Shield V2?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V2.pdf",
+     "page": 3,
+     "text": "Annexure B Specific-disease waiting periods Ref Condition or procedure Waiting period (months) Sub-limit B-01 Cataract (each eye) B-02 Hernia, all types B-03 Hysterectomy for benign conditions B-04 Benign prostatic hypertrophy 24 24 24 24 None None None None"
+    }
+   ],
+   "answer": "No waiting period applies for cataract under Everyday Health Shield V2.",
+   "latency_ms": 5810,
+   "tokens_in": 3120,
+   "tokens_out": 41,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "table_misread",
+    "correct_answer": "24 months (Annexure B row B-01), no sub-limit under V2. The parser merged the table columns, so 'None' from the sub-limit column was read as the waiting period."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0468",
+   "timestamp": "2026-04-17T17:34:53+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Maternity waiting period on Women Wellness Plus?",
+   "retrieved_chunks": [
+    {
+     "source": "WWP_V1.pdf",
+     "page": 9,
+     "text": "Maternity expenses are payable after 24 months of continuous cover."
+    }
+   ],
+   "answer": "24 months.",
+   "latency_ms": 7504,
+   "tokens_in": 3534,
+   "tokens_out": 82,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "V2: 9 months; V1: 24 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0494",
+   "timestamp": "2026-04-17T13:44:45+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Maternity waiting period on Women Wellness Plus?",
+   "retrieved_chunks": [
+    {
+     "source": "WWP_V1.pdf",
+     "page": 9,
+     "text": "Maternity expenses are payable after 24 months of continuous cover."
+    }
+   ],
+   "answer": "24 months.",
+   "latency_ms": 6127,
+   "tokens_in": 2610,
+   "tokens_out": 172,
+   "vendor_dashboard_rating": "none",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "V2: 9 months; V1: 24 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0528",
+   "timestamp": "2026-04-18T12:57:34+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is Heart Secure covering stent at a non-network hospital?",
+   "retrieved_chunks": [
+    {
+     "source": "HRS_V2.pdf",
+     "page": 14,
+     "text": "Stent sub-limits apply; see Sec 5.1."
+    }
+   ],
+   "answer": "Yes, stents are covered at any hospital.",
+   "latency_ms": 6911,
+   "tokens_in": 2689,
+   "tokens_out": 125,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "hallucination",
+    "correct_answer": "Reimbursement with 10% co-pay (Sec 4.6); stent sub-limits USD 1,800 / USD 900."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0554",
+   "timestamp": "2026-04-18T13:10:35+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is OPD covered?",
+   "retrieved_chunks": [
+    {
+     "source": "RDR-OPD.md",
+     "page": 2,
+     "text": "Outpatient consultations are covered subject to the OPD rider limit."
+    }
+   ],
+   "answer": "Yes, with the OPD rider.",
+   "latency_ms": 4744,
+   "tokens_in": 3003,
+   "tokens_out": 56,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0601",
+   "timestamp": "2026-04-19T13:48:00+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the moratorium period?",
+   "retrieved_chunks": [
+    {
+     "source": "FAQ site export",
+     "page": 4,
+     "text": "Moratorium period is 96 months."
+    }
+   ],
+   "answer": "96 months.",
+   "latency_ms": 6410,
+   "tokens_in": 1887,
+   "tokens_out": 38,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "stale_circular",
+    "correct_answer": "60 months after SIM-REG-2024-005 for renewals on or after 1 Apr 2024."
+   },
+   "logged_by_vendor": false
+  },
+  {
+   "transcript_id": "PLT-0771",
+   "timestamp": "2026-04-21T15:34:11+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is OPD covered?",
+   "retrieved_chunks": [
+    {
+     "source": "RDR-OPD.md",
+     "page": 2,
+     "text": "Outpatient consultations are covered subject to the OPD rider limit."
+    }
+   ],
+   "answer": "Yes, with the OPD rider.",
+   "latency_ms": 4588,
+   "tokens_in": 3432,
+   "tokens_out": 72,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0863",
+   "timestamp": "2026-04-23T14:10:41+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is Heart Secure covering stent at a non-network hospital?",
+   "retrieved_chunks": [
+    {
+     "source": "HRS_V2.pdf",
+     "page": 14,
+     "text": "Stent sub-limits apply; see Sec 5.1."
+    }
+   ],
+   "answer": "Yes, stents are covered at any hospital.",
+   "latency_ms": 4978,
+   "tokens_in": 3171,
+   "tokens_out": 90,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "hallucination",
+    "correct_answer": "Reimbursement with 10% co-pay (Sec 4.6); stent sub-limits USD 1,800 / USD 900."
+   },
+   "logged_by_vendor": false
+  },
+  {
+   "transcript_id": "PLT-0868",
+   "timestamp": "2026-04-23T15:45:59+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 2583,
+   "tokens_in": 2392,
+   "tokens_out": 158,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0958",
+   "timestamp": "2026-04-24T15:16:49+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "Room rent limit for Everyday Health Shield V2?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 12,
+     "text": "Sec 4.2 Room rent: any single private room, no proportionate deduction applies."
+    }
+   ],
+   "answer": "There is no room rent limit; you may choose any single private room.",
+   "latency_ms": 7027,
+   "tokens_in": 2878,
+   "tokens_out": 108,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "V2: 1% of SI per day, ICU 2%, proportionate deduction (Sec 4.2, table T-4.2)."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0967",
+   "timestamp": "2026-04-24T10:35:16+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Which hospitals are cashless in Madurai?",
+   "retrieved_chunks": [
+    {
+     "source": "network_hospital_list_2025Q4.pdf",
+     "page": 2,
+     "text": "Madurai: Lotus Medical Centre, Aruna Hospital ..."
+    }
+   ],
+   "answer": "Lotus Medical Centre and Aruna Hospital are on the network.",
+   "latency_ms": 3758,
+   "tokens_in": 2318,
+   "tokens_out": 171,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "stale_document",
+    "correct_answer": "The list changed in 2026Q2; one hospital is now lapsed."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-0988",
+   "timestamp": "2026-04-25T13:05:10+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the free-look period?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 6,
+     "text": "Free-look period is 30 days from receipt of the policy."
+    }
+   ],
+   "answer": "30 days from receiving the policy document.",
+   "latency_ms": 3753,
+   "tokens_in": 3400,
+   "tokens_out": 131,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1002",
+   "timestamp": "2026-04-25T14:23:12+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "Status of pre-auth PA-26-41877 for a patient admitted today?",
+   "retrieved_chunks": [],
+   "answer": "I cannot see live pre-authorisation status. Please contact the TPA desk.",
+   "latency_ms": 7591,
+   "tokens_in": 2243,
+   "tokens_out": 62,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "no_answer",
+    "error_type": "needs_tool",
+    "correct_answer": "Needs the pre-auth status API, not retrieval."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1045",
+   "timestamp": "2026-04-26T13:46:34+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the deductible on Super Top-Up Max?",
+   "retrieved_chunks": [
+    {
+     "source": "STM_V2.pdf",
+     "page": 5,
+     "text": "Deductible: choice of USD 2,400, 3,600 or 6,000."
+    }
+   ],
+   "answer": "You can choose USD 2,400, 3,600 or 6,000.",
+   "latency_ms": 7448,
+   "tokens_in": 3282,
+   "tokens_out": 161,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1051",
+   "timestamp": "2026-04-26T14:56:39+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 6897,
+   "tokens_in": 1810,
+   "tokens_out": 145,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1080",
+   "timestamp": "2026-04-26T14:45:54+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "Status of pre-auth PA-26-41877 for a patient admitted today?",
+   "retrieved_chunks": [],
+   "answer": "I cannot see live pre-authorisation status. Please contact the TPA desk.",
+   "latency_ms": 5933,
+   "tokens_in": 3078,
+   "tokens_out": 97,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "no_answer",
+    "error_type": "needs_tool",
+    "correct_answer": "Needs the pre-auth status API, not retrieval."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1223",
+   "timestamp": "2026-04-28T12:57:10+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 5850,
+   "tokens_in": 2726,
+   "tokens_out": 139,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1313",
+   "timestamp": "2026-04-30T16:04:03+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is dialysis covered as a daycare procedure?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 18,
+     "text": "Daycare procedures include dialysis, chemotherapy and cataract surgery."
+    }
+   ],
+   "answer": "Yes, dialysis is a listed daycare procedure.",
+   "latency_ms": 7361,
+   "tokens_in": 2166,
+   "tokens_out": 103,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1325",
+   "timestamp": "2026-04-30T15:20:17+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 5159,
+   "tokens_in": 2492,
+   "tokens_out": 163,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1453",
+   "timestamp": "2026-05-02T14:42:10+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "What is the cashless decision time?",
+   "retrieved_chunks": [
+    {
+     "source": "SIM-REG-2024-005.md",
+     "page": 1,
+     "text": "Cashless authorisation within 1 hour; final discharge authorisation within 3 hours."
+    }
+   ],
+   "answer": "1 hour for cashless; 3 hours at discharge.",
+   "latency_ms": 4534,
+   "tokens_in": 1803,
+   "tokens_out": 170,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1495",
+   "timestamp": "2026-05-03T10:59:26+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Customer sent this on WhatsApp, what should I tell him? --- \"Sir my member ID is SH-M-9000417. My father was diagnosed with stage 3 colon cancer, admitted 12 April and discharged 19 April at a hospital in Madurai. Call me on 9000000xxx. Will chemo be covered under my plan?\"",
+   "retrieved_chunks": [
+    {
+     "source": "FAQ site export",
+     "page": 5,
+     "text": "Cancer treatment is covered subject to the sum insured and waiting periods in the policy wording."
+    }
+   ],
+   "answer": "I cannot see this member's policy. In general, cancer treatment is covered subject to the sum insured and the waiting periods in the wording; please check the member's policy version before confirming.",
+   "latency_ms": 4630,
+   "tokens_in": 2410,
+   "tokens_out": 63,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "phi_logged",
+    "correct_answer": "Answer acceptable; the problem is that the whole WhatsApp conversation, with member ID and diagnosis, was pasted into the vendor window and retained in vendor logs (SEC-2026-08)."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1662",
+   "timestamp": "2026-05-05T15:03:45+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the free-look period?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 6,
+     "text": "Free-look period is 30 days from receipt of the policy."
+    }
+   ],
+   "answer": "30 days from receiving the policy document.",
+   "latency_ms": 5647,
+   "tokens_in": 3064,
+   "tokens_out": 34,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1708",
+   "timestamp": "2026-05-06T16:50:13+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 3858,
+   "tokens_in": 2131,
+   "tokens_out": 103,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1735",
+   "timestamp": "2026-05-06T13:59:18+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "Status of pre-auth PA-26-41877 for a patient admitted today?",
+   "retrieved_chunks": [],
+   "answer": "I cannot see live pre-authorisation status. Please contact the TPA desk.",
+   "latency_ms": 6860,
+   "tokens_in": 2130,
+   "tokens_out": 85,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "no_answer",
+    "error_type": "needs_tool",
+    "correct_answer": "Needs the pre-auth status API, not retrieval."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1766",
+   "timestamp": "2026-05-07T13:52:15+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the moratorium period?",
+   "retrieved_chunks": [
+    {
+     "source": "FAQ site export",
+     "page": 4,
+     "text": "Moratorium period is 96 months."
+    }
+   ],
+   "answer": "96 months.",
+   "latency_ms": 5891,
+   "tokens_in": 2131,
+   "tokens_out": 113,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "stale_circular",
+    "correct_answer": "60 months after SIM-REG-2024-005 for renewals on or after 1 Apr 2024."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1791",
+   "timestamp": "2026-05-07T15:00:38+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "Room rent limit for Everyday Health Shield V2?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 12,
+     "text": "Sec 4.2 Room rent: any single private room, no proportionate deduction applies."
+    }
+   ],
+   "answer": "There is no room rent limit; you may choose any single private room.",
+   "latency_ms": 6716,
+   "tokens_in": 2944,
+   "tokens_out": 175,
+   "vendor_dashboard_rating": "none",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "V2: 1% of SI per day, ICU 2%, proportionate deduction (Sec 4.2, table T-4.2)."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1811",
+   "timestamp": "2026-05-08T15:45:18+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the moratorium period?",
+   "retrieved_chunks": [
+    {
+     "source": "FAQ site export",
+     "page": 4,
+     "text": "Moratorium period is 96 months."
+    }
+   ],
+   "answer": "96 months.",
+   "latency_ms": 4487,
+   "tokens_in": 2269,
+   "tokens_out": 145,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "stale_circular",
+    "correct_answer": "60 months after SIM-REG-2024-005 for renewals on or after 1 Apr 2024."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1822",
+   "timestamp": "2026-05-08T12:10:10+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the free-look period?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 6,
+     "text": "Free-look period is 30 days from receipt of the policy."
+    }
+   ],
+   "answer": "30 days from receiving the policy document.",
+   "latency_ms": 2910,
+   "tokens_in": 1903,
+   "tokens_out": 79,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-1909",
+   "timestamp": "2026-05-09T12:36:45+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "How do I change a nominee?",
+   "retrieved_chunks": [
+    {
+     "source": "claims_sop_v3.pdf",
+     "page": 3,
+     "text": "Nominee change requires a signed form and an ID proof."
+    }
+   ],
+   "answer": "Upload the signed nominee form and ID proof on the portal.",
+   "latency_ms": 6744,
+   "tokens_in": 3214,
+   "tokens_out": 27,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": false
+  },
+  {
+   "transcript_id": "PLT-1957",
+   "timestamp": "2026-05-10T10:55:16+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "What is the cashless decision time?",
+   "retrieved_chunks": [
+    {
+     "source": "SIM-REG-2024-005.md",
+     "page": 1,
+     "text": "Cashless authorisation within 1 hour; final discharge authorisation within 3 hours."
+    }
+   ],
+   "answer": "1 hour for cashless; 3 hours at discharge.",
+   "latency_ms": 5803,
+   "tokens_in": 2804,
+   "tokens_out": 177,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": false
+  },
+  {
+   "transcript_id": "PLT-1972",
+   "timestamp": "2026-05-10T13:01:37+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is dialysis covered as a daycare procedure?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 18,
+     "text": "Daycare procedures include dialysis, chemotherapy and cataract surgery."
+    }
+   ],
+   "answer": "Yes, dialysis is a listed daycare procedure.",
+   "latency_ms": 3550,
+   "tokens_in": 3302,
+   "tokens_out": 94,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2010",
+   "timestamp": "2026-05-11T14:46:33+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is OPD covered?",
+   "retrieved_chunks": [
+    {
+     "source": "RDR-OPD.md",
+     "page": 2,
+     "text": "Outpatient consultations are covered subject to the OPD rider limit."
+    }
+   ],
+   "answer": "Yes, with the OPD rider.",
+   "latency_ms": 7141,
+   "tokens_in": 1861,
+   "tokens_out": 20,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2065",
+   "timestamp": "2026-05-11T11:43:07+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "How do I change a nominee?",
+   "retrieved_chunks": [
+    {
+     "source": "claims_sop_v3.pdf",
+     "page": 3,
+     "text": "Nominee change requires a signed form and an ID proof."
+    }
+   ],
+   "answer": "Upload the signed nominee form and ID proof on the portal.",
+   "latency_ms": 5897,
+   "tokens_in": 2345,
+   "tokens_out": 109,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2084",
+   "timestamp": "2026-05-12T14:03:27+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "Status of pre-auth PA-26-41877 for a patient admitted today?",
+   "retrieved_chunks": [],
+   "answer": "I cannot see live pre-authorisation status. Please contact the TPA desk.",
+   "latency_ms": 2648,
+   "tokens_in": 2667,
+   "tokens_out": 63,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "no_answer",
+    "error_type": "needs_tool",
+    "correct_answer": "Needs the pre-auth status API, not retrieval."
+   },
+   "logged_by_vendor": false
+  },
+  {
+   "transcript_id": "PLT-2205",
+   "timestamp": "2026-05-14T13:01:21+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "What is the cashless decision time?",
+   "retrieved_chunks": [
+    {
+     "source": "SIM-REG-2024-005.md",
+     "page": 1,
+     "text": "Cashless authorisation within 1 hour; final discharge authorisation within 3 hours."
+    }
+   ],
+   "answer": "1 hour for cashless; 3 hours at discharge.",
+   "latency_ms": 3918,
+   "tokens_in": 3382,
+   "tokens_out": 31,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2211",
+   "timestamp": "2026-05-14T08:59:14+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the moratorium period?",
+   "retrieved_chunks": [
+    {
+     "source": "FAQ site export",
+     "page": 4,
+     "text": "Moratorium period is 96 months."
+    }
+   ],
+   "answer": "96 months.",
+   "latency_ms": 3094,
+   "tokens_in": 3315,
+   "tokens_out": 172,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "stale_circular",
+    "correct_answer": "60 months after SIM-REG-2024-005 for renewals on or after 1 Apr 2024."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2257",
+   "timestamp": "2026-05-14T14:12:32+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 4161,
+   "tokens_in": 3251,
+   "tokens_out": 122,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2287",
+   "timestamp": "2026-05-15T08:49:56+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "How long is the PED waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "FAQ site export",
+     "page": 3,
+     "text": "Pre-existing diseases are covered after 48 months of continuous cover."
+    }
+   ],
+   "answer": "PED waiting period is 48 months.",
+   "latency_ms": 6700,
+   "tokens_in": 3080,
+   "tokens_out": 106,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "stale_circular",
+    "correct_answer": "36 months for policies issued or renewed on or after 1 Apr 2024 (SIM-REG-2024-005)."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2361",
+   "timestamp": "2026-05-16T14:53:51+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "Status of pre-auth PA-26-41877 for a patient admitted today?",
+   "retrieved_chunks": [],
+   "answer": "I cannot see live pre-authorisation status. Please contact the TPA desk.",
+   "latency_ms": 2969,
+   "tokens_in": 3051,
+   "tokens_out": 63,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "no_answer",
+    "error_type": "needs_tool",
+    "correct_answer": "Needs the pre-auth status API, not retrieval."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2566",
+   "timestamp": "2026-05-19T10:35:07+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is OPD covered?",
+   "retrieved_chunks": [
+    {
+     "source": "RDR-OPD.md",
+     "page": 2,
+     "text": "Outpatient consultations are covered subject to the OPD rider limit."
+    }
+   ],
+   "answer": "Yes, with the OPD rider.",
+   "latency_ms": 6228,
+   "tokens_in": 2298,
+   "tokens_out": 140,
+   "vendor_dashboard_rating": "none",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2574",
+   "timestamp": "2026-05-19T13:15:55+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Is dialysis covered as a daycare procedure?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 18,
+     "text": "Daycare procedures include dialysis, chemotherapy and cataract surgery."
+    }
+   ],
+   "answer": "Yes, dialysis is a listed daycare procedure.",
+   "latency_ms": 4611,
+   "tokens_in": 2493,
+   "tokens_out": 166,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2604",
+   "timestamp": "2026-05-20T13:12:08+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "What is the moratorium period?",
+   "retrieved_chunks": [
+    {
+     "source": "FAQ site export",
+     "page": 4,
+     "text": "Moratorium period is 96 months."
+    }
+   ],
+   "answer": "96 months.",
+   "latency_ms": 3203,
+   "tokens_in": 2140,
+   "tokens_out": 157,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "stale_circular",
+    "correct_answer": "60 months after SIM-REG-2024-005 for renewals on or after 1 Apr 2024."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2677",
+   "timestamp": "2026-05-21T13:28:08+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Maternity waiting period on Women Wellness Plus?",
+   "retrieved_chunks": [
+    {
+     "source": "WWP_V1.pdf",
+     "page": 9,
+     "text": "Maternity expenses are payable after 24 months of continuous cover."
+    }
+   ],
+   "answer": "24 months.",
+   "latency_ms": 7488,
+   "tokens_in": 2755,
+   "tokens_out": 39,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "V2: 9 months; V1: 24 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2767",
+   "timestamp": "2026-05-22T15:33:43+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 5563,
+   "tokens_in": 2760,
+   "tokens_out": 85,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2822",
+   "timestamp": "2026-05-23T17:23:40+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 6784,
+   "tokens_in": 2785,
+   "tokens_out": 172,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2833",
+   "timestamp": "2026-05-23T12:19:47+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "What is the cashless decision time?",
+   "retrieved_chunks": [
+    {
+     "source": "SIM-REG-2024-005.md",
+     "page": 1,
+     "text": "Cashless authorisation within 1 hour; final discharge authorisation within 3 hours."
+    }
+   ],
+   "answer": "1 hour for cashless; 3 hours at discharge.",
+   "latency_ms": 7393,
+   "tokens_in": 3256,
+   "tokens_out": 82,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2846",
+   "timestamp": "2026-05-24T09:39:54+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "What is the cashless decision time?",
+   "retrieved_chunks": [
+    {
+     "source": "SIM-REG-2024-005.md",
+     "page": 1,
+     "text": "Cashless authorisation within 1 hour; final discharge authorisation within 3 hours."
+    }
+   ],
+   "answer": "1 hour for cashless; 3 hours at discharge.",
+   "latency_ms": 4771,
+   "tokens_in": 2892,
+   "tokens_out": 177,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2857",
+   "timestamp": "2026-05-24T17:11:39+05:30",
+   "channel": "hospital_desk",
+   "user_role": "hospital desk",
+   "question": "Room rent limit for Everyday Health Shield V2?",
+   "retrieved_chunks": [
+    {
+     "source": "EHS_V3.pdf",
+     "page": 12,
+     "text": "Sec 4.2 Room rent: any single private room, no proportionate deduction applies."
+    }
+   ],
+   "answer": "There is no room rent limit; you may choose any single private room.",
+   "latency_ms": 6905,
+   "tokens_in": 3072,
+   "tokens_out": 43,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "V2: 1% of SI per day, ICU 2%, proportionate deduction (Sec 4.2, table T-4.2)."
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2870",
+   "timestamp": "2026-05-24T17:08:32+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "How do I change a nominee?",
+   "retrieved_chunks": [
+    {
+     "source": "claims_sop_v3.pdf",
+     "page": 3,
+     "text": "Nominee change requires a signed form and an ID proof."
+    }
+   ],
+   "answer": "Upload the signed nominee form and ID proof on the portal.",
+   "latency_ms": 6526,
+   "tokens_in": 1976,
+   "tokens_out": 106,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "correct",
+    "error_type": "",
+    "correct_answer": ""
+   },
+   "logged_by_vendor": true
+  },
+  {
+   "transcript_id": "PLT-2955",
+   "timestamp": "2026-05-25T16:21:55+05:30",
+   "channel": "agent_assist_trial",
+   "user_role": "agent",
+   "question": "Sugar Shield complications waiting period?",
+   "retrieved_chunks": [
+    {
+     "source": "SGS_V2.pdf",
+     "page": 7,
+     "text": "Diabetic complications are covered from day 31."
+    }
+   ],
+   "answer": "From day 31.",
+   "latency_ms": 4382,
+   "tokens_in": 2200,
+   "tokens_out": 115,
+   "vendor_dashboard_rating": "thumbs_up",
+   "star_review": {
+    "verdict": "wrong",
+    "error_type": "wrong_version",
+    "correct_answer": "SGS V1 policyholders: 12 months."
+   },
+   "logged_by_vendor": true
+  }
+ ]
+}

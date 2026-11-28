@@ -1,0 +1,393 @@
+{
+ "_disclaimer": "Simulated teaching material — Star Health is a real company, but this document, its people and data are fictional. See README.md.",
+ "workspace": "starhealth-policy-desk",
+ "channel": "#claims-leads",
+ "exported_at": "2026-10-01T18:05:12+05:30",
+ "note": "Simulated for teaching. Export from the Slack admin tool. 'ts' is the platform's own timestamp (UTC epoch seconds as string); 'local' is added by the export tool and is whatever timezone the poster's profile has. Covers 1 Jul to 30 Sep 2026. Thread replies are flattened.",
+ "messages": [
+  {
+   "ts": "1782966900",
+   "local": "2026-07-02 10:05 IST",
+   "user": "rajesh.varma",
+   "text": "Reminder for Q3: decision letters pull their wording clause text from the letter template for the product. If you see a clause reference that looks old, tell me with the claim number and I will check the template."
+  },
+  {
+   "ts": "1783317000",
+   "local": "2026-07-06 11:20 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "Grievance intake is steady. Three this week where the customer says the agent told them 'no room rent limit' on Everyday Health Shield, and then the claim came with a proportionate deduction."
+  },
+  {
+   "ts": "1783317840",
+   "local": "2026-07-06 11:34 IST",
+   "user": "rajesh.varma",
+   "text": "Room rent is the top complaint in my queue too. Customers do not understand 'proportionate'. They see the room limit and then the whole bill cut."
+  },
+  {
+   "ts": "1783318260",
+   "local": "2026-07-06 11:41 IST",
+   "user": "fatima.sheikh",
+   "text": "It is not only the word. The V2 limit is one percent of SI. People think the limit only applies to the room, not to the doctor fees and OT."
+  },
+  {
+   "ts": "1784021520",
+   "local": "2026-07-14 15:02 IST",
+   "user": "priyanka.das",
+   "text": "From the contact centre side: agents are quoting the website FAQ ('no room rent limit on Everyday Health Shield'). FAQ does not say which version. Can Digital add one?"
+  },
+  {
+   "ts": "1784022000",
+   "local": "2026-07-14 15:10 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "I will ask. Not sure who owns the FAQ page. Rhea's team I think."
+  },
+  {
+   "ts": "1784175480",
+   "local": "2026-07-16 09:48 IST",
+   "user": "rajesh.varma",
+   "text": "Question for the channel. Which version is this customer on? My claims screen shows the product name only. Is there a quick way?"
+  },
+  {
+   "ts": "1784175900",
+   "local": "2026-07-16 09:55 IST",
+   "user": "fatima.sheikh",
+   "text": "Policy admin, Details tab, the UIN. SIM-EHS-2023-V2 is V2, SIM-EHS-2026-V3 is V3. You have to know the codes."
+  },
+  {
+   "ts": "1784176380",
+   "local": "2026-07-16 10:03 IST",
+   "user": "rajesh.varma",
+   "text": "Five clicks per claim. And the dropdown in claims, 'wording version applied', defaults to the latest. If you don't change it, it goes in as V3."
+  },
+  {
+   "ts": "1784176860",
+   "local": "2026-07-16 10:11 IST",
+   "user": "naveen.kumar",
+   "text": "FYI the policies extract has the version for each policy, refreshed weekly. The claims extract has what the processor picked. I have not compared the two."
+  },
+  {
+   "ts": "1784177100",
+   "local": "2026-07-16 10:15 IST",
+   "user": "fatima.sheikh",
+   "text": "Can someone compare them? My guess is they differ more than we would like."
+  },
+  {
+   "ts": "1784177460",
+   "local": "2026-07-16 10:21 IST",
+   "user": "naveen.kumar",
+   "text": "Will try after the month-end MIS. Not this week."
+  },
+  {
+   "ts": "1784178000",
+   "local": "2026-07-16 10:30 IST",
+   "user": "suresh.pillai",
+   "text": "Let us not turn this into a version witch hunt. The claims are decided on the merits."
+  },
+  {
+   "ts": "1784635920",
+   "local": "2026-07-21 17:42 IST",
+   "user": "sunita.reddy",
+   "text": "Content team update: 2 people, 51 open change requests. I am prioritising anything flagged by Compliance. If your request has been open for a while, that is why."
+  },
+  {
+   "ts": "1784789100",
+   "local": "2026-07-23 12:15 IST",
+   "user": "balaji.sundaram",
+   "text": "Provider helpdesk: about 7 in 10 calls from hospitals are asking for pre-auth status. 'Under review' or 'query raised'. The portal lags."
+  },
+  {
+   "ts": "1784789520",
+   "local": "2026-07-23 12:22 IST",
+   "user": "balaji.sundaram",
+   "text": "The circular on digital status said 15 minutes. Our portal updates when the medical officer closes the case, not when a query is raised."
+  },
+  {
+   "ts": "1784790600",
+   "local": "2026-07-23 12:40 IST",
+   "user": "rajesh.varma",
+   "text": "Raising a query in the system is a manual step. Officers do it when they remember. Hospitals then call."
+  },
+  {
+   "ts": "1785729600",
+   "local": "2026-08-03 09:30 IST",
+   "user": "priyanka.das",
+   "text": "Heads up: a lot of WhatsApp messages this month have discharge summaries pasted in. Diagnosis and member IDs in the chat text. Agents are copying them into the query form. Compliance should know."
+  },
+  {
+   "ts": "1785730440",
+   "local": "2026-08-03 09:44 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "Raise it with Meenakshi's office, not here. Please don't paste examples in this channel."
+  },
+  {
+   "ts": "1786358100",
+   "local": "2026-08-10 16:05 IST",
+   "user": "fatima.sheikh",
+   "text": "KB-0412 says PED waiting is 48 months. FAQ-011 says 36 for EHS V3. Which one do I use for a V2 policy that renewed in 2025?"
+  },
+  {
+   "ts": "1786358520",
+   "local": "2026-08-10 16:12 IST",
+   "user": "sunita.reddy",
+   "text": "KB-0412 has not been edited since 2 Nov 2023. I know it is out of date. I have not had a change request that says what the new text should be."
+  },
+  {
+   "ts": "1786358940",
+   "local": "2026-08-10 16:19 IST",
+   "user": "rajesh.varma",
+   "text": "SIM-REG-2024-005, clause 2.1: a wording with a longer period shall be read as 36 months from the policy's next renewal after 1 April 2024. So it is 36."
+  },
+  {
+   "ts": "1786359420",
+   "local": "2026-08-10 16:27 IST",
+   "user": "suresh.pillai",
+   "text": "The wording is the contract. Do not tell processors to ignore the KB in a channel. If the article is wrong, fix the article."
+  },
+  {
+   "ts": "1786359780",
+   "local": "2026-08-10 16:33 IST",
+   "user": "fatima.sheikh",
+   "text": "Then who fixes it? I raised it in April. Nothing."
+  },
+  {
+   "ts": "1786360260",
+   "local": "2026-08-10 16:41 IST",
+   "user": "arjun.menon",
+   "text": "The circular was rolled out in 2024 as per process. Product informed all downstream owners. Please check with Knowledge Management."
+  },
+  {
+   "ts": "1786360440",
+   "local": "2026-08-10 16:44 IST",
+   "user": "sunita.reddy",
+   "text": "I don't have a record of that mail. Pooja, can you send it?"
+  },
+  {
+   "ts": "1786361520",
+   "local": "2026-08-10 17:02 IST",
+   "user": "pooja.venkat",
+   "text": "The register shows 'informed' ticked for Knowledge Management on 12 Apr 2024. It does not say which article."
+  },
+  {
+   "ts": "1786361940",
+   "local": "2026-08-10 17:09 IST",
+   "user": "sunita.reddy",
+   "text": "Ticked by whom? I joined the team in 2025."
+  },
+  {
+   "ts": "1786362600",
+   "local": "2026-08-10 17:20 IST",
+   "user": "suresh.pillai",
+   "text": "I would like this to stop. Processors continue to use KB-0412 until Product confirms in writing."
+  },
+  {
+   "ts": "1786509600",
+   "local": "2026-08-12 10:10 IST",
+   "user": "naveen.kumar",
+   "text": "Compared policies.csv with claims_extract for July: the version recorded on the claim differs from the policy master on a number of rows. I have the list if you want it. Not going to put it here."
+  },
+  {
+   "ts": "1786510080",
+   "local": "2026-08-12 10:18 IST",
+   "user": "rajesh.varma",
+   "text": "Please send it to me directly."
+  },
+  {
+   "ts": "1787290500",
+   "local": "2026-08-21 11:05 IST",
+   "user": "fatima.sheikh",
+   "text": "KB-0388 says 9 months maternity waiting, KB-0611 says 24. Neither names a product version. Women Wellness Plus V1 is 24, V2 is 9. A V2 member got 24 from an agent in July (Q-26-107655)."
+  },
+  {
+   "ts": "1787290920",
+   "local": "2026-08-21 11:12 IST",
+   "user": "sunita.reddy",
+   "text": "Both are copies of an old pair. I will add them to the list. They have no product or version fields. About three quarters of the KB has none."
+  },
+  {
+   "ts": "1787733000",
+   "local": "2026-08-26 14:00 IST",
+   "user": "balaji.sundaram",
+   "text": "Hospital asks: after 1 Aug, do robotic surgeries get the full SI for everyone? Our desk says it depends on the renewal date. Which is right?"
+  },
+  {
+   "ts": "1787733540",
+   "local": "2026-08-26 14:09 IST",
+   "user": "arjun.menon",
+   "text": "SIM-REG-2026-014 applies to policies issued or renewed on or after 1 Aug 2026. Before that, the old 50% sub-limit stays until the next renewal."
+  },
+  {
+   "ts": "1787733900",
+   "local": "2026-08-26 14:15 IST",
+   "user": "rajesh.varma",
+   "text": "Then the letter templates need to look at the renewal date. The Everyday Health Shield V2 template still says 50% for all. It was 'informed' on 15 Aug, not changed."
+  },
+  {
+   "ts": "1787734320",
+   "local": "2026-08-26 14:22 IST",
+   "user": "arjun.menon",
+   "text": "Informed is the process. The template is Claims'."
+  },
+  {
+   "ts": "1787734620",
+   "local": "2026-08-26 14:27 IST",
+   "user": "rajesh.varma",
+   "text": "Then we need a ticket from you with the rule, in words a template can use."
+  },
+  {
+   "ts": "1788150300",
+   "local": "2026-08-31 09:55 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "Another one. SGS policy renewed 12 July so it is on V2. Complication claim, admitted 25 Aug, denied under the 12-month rule. CLM-26-305877. V2 covers complications from day 31. The 12 months was V1."
+  },
+  {
+   "ts": "1788150900",
+   "local": "2026-08-31 10:05 IST",
+   "user": "rajesh.varma",
+   "text": "Processor picked V1 from the dropdown, because the policy first started under V1. The claims screen shows the product only, not the renewal version."
+  },
+  {
+   "ts": "1788151140",
+   "local": "2026-08-31 10:09 IST",
+   "user": "fatima.sheikh",
+   "text": "Reverse it today."
+  },
+  {
+   "ts": "1788152400",
+   "local": "2026-08-31 10:30 IST",
+   "user": "rajesh.varma",
+   "text": "Reversal in process. Customer to be told it was our error."
+  },
+  {
+   "ts": "1788234600",
+   "local": "2026-09-01 09:20 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "Month-end note: August grievances were up on July. Reason code 'wording_version_misapplied' is the top code on overturned and upheld cases, ahead of 'medical_necessity_reversed' and 'document_requirement_excess'."
+  },
+  {
+   "ts": "1788235380",
+   "local": "2026-09-01 09:33 IST",
+   "user": "suresh.pillai",
+   "text": "Codes are assigned by the cell. I would be careful reading too much into coding."
+  },
+  {
+   "ts": "1788235680",
+   "local": "2026-09-01 09:38 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "Understood. My team codes from the letter and the policy. Happy to have someone audit."
+  },
+  {
+   "ts": "1788853200",
+   "local": "2026-09-08 13:10 IST",
+   "user": "rajesh.varma",
+   "text": "CLM-26-322019. EHS V3, renewed 3 May. The processor used the old letter template and applied the V2 room rent cap. Deduction USD 2,380 on a USD 12,000 SI policy. V3 has no cap."
+  },
+  {
+   "ts": "1788853680",
+   "local": "2026-09-08 13:18 IST",
+   "user": "fatima.sheikh",
+   "text": "The template cites 'Sec 4.2 table T-4.2'. That table is not in V3."
+  },
+  {
+   "ts": "1788854100",
+   "local": "2026-09-08 13:25 IST",
+   "user": "rajesh.varma",
+   "text": "Yes. Template EHS-LTR-02. Not updated since the V2 days. I have asked for a fix, and told processors to write the clause by hand until then."
+  },
+  {
+   "ts": "1789389120",
+   "local": "2026-09-14 18:02 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "Grievance spike: 99 new last week (7 to 13 Sep), against about 75 a week on average since July. Room rent, waiting periods, and 'agent told me something different'. We are at risk on the 14-day target."
+  },
+  {
+   "ts": "1789389600",
+   "local": "2026-09-14 18:10 IST",
+   "user": "suresh.pillai",
+   "text": "I will speak to Deepika about agents."
+  },
+  {
+   "ts": "1789389960",
+   "local": "2026-09-14 18:16 IST",
+   "user": "priyanka.das",
+   "text": "Agents have no way to see the version fast. They copy from the latest PDF. I have said this before."
+  },
+  {
+   "ts": "1789390320",
+   "local": "2026-09-14 18:22 IST",
+   "user": "suresh.pillai",
+   "text": "Priyanka, we don't know that yet."
+  },
+  {
+   "ts": "1789390440",
+   "local": "2026-09-14 18:24 IST",
+   "user": "priyanka.das",
+   "text": "Fine. Then ask them."
+  },
+  {
+   "ts": "1790054100",
+   "local": "2026-09-22 10:45 IST",
+   "user": "naveen.kumar",
+   "text": "FYI DocuChat export pulled for Digital last month is being deleted from our shared drives on the DPO's instruction. If you use anything from it, tell Meenakshi."
+  },
+  {
+   "ts": "1790567280",
+   "local": "2026-09-28 09:18 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "GRV-26-04471 (filed 12 Sep) upheld on 26 Sep. EHS V2 policy holder, SH-P-200417, told 'no limit' on the 9 July call. Claim CLM-26-310552 was settled correctly under V2 (deduction USD 1,140), but the advice was wrong. Ex-gratia of USD 1,140 approved."
+  },
+  {
+   "ts": "1790567700",
+   "local": "2026-09-28 09:25 IST",
+   "user": "fatima.sheikh",
+   "text": "So the agent opened the V3 PDF. Of course."
+  },
+  {
+   "ts": "1790568060",
+   "local": "2026-09-28 09:31 IST",
+   "user": "priyanka.das",
+   "text": "We don't know that. The call recording is with Quality. Karthik is a good agent, please do not name him in here."
+  },
+  {
+   "ts": "1790568600",
+   "local": "2026-09-28 09:40 IST",
+   "user": "suresh.pillai",
+   "text": "Noted. The ex-gratia is a one-off. We cannot pay every misinformation case."
+  },
+  {
+   "ts": "1790593200",
+   "local": "2026-09-28 16:30 IST",
+   "user": "fatima.sheikh",
+   "text": "Ombudsman hearing notice for CLM-26-298870. Family Floater, continuous since March 2023, admitted 20 Aug, denied as PED within 48 months citing KB-0412. 36 months were done in March 2026. We got this wrong."
+  },
+  {
+   "ts": "1790593560",
+   "local": "2026-09-28 16:36 IST",
+   "user": "suresh.pillai",
+   "text": "The ombudsman will be lenient, as always. But yes, send me the file note."
+  },
+  {
+   "ts": "1790652000",
+   "local": "2026-09-29 08:50 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "GRV-26-05112 came in on the 27th for CLM-26-322019, the template case from 8 Sep. We will overturn in full once the file note is in. Customer has already complained twice."
+  },
+  {
+   "ts": "1790653200",
+   "local": "2026-09-29 09:10 IST",
+   "user": "ananth.krishnamurthy",
+   "text": "OMB-26-0093 is the case number. Hearing set for early October."
+  },
+  {
+   "ts": "1790770500",
+   "local": "2026-09-30 17:45 IST",
+   "user": "sunita.reddy",
+   "text": "KB-0412 still unedited. I have a draft. Waiting on Product to confirm the new text in writing before I publish."
+  },
+  {
+   "ts": "1790770920",
+   "local": "2026-09-30 17:52 IST",
+   "user": "arjun.menon",
+   "text": "I will confirm this week."
+  }
+ ]
+}

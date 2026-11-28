@@ -1,0 +1,521 @@
+hospital_id,hospital_name,city,state,empanelment_status,tier,beds,icu_beds,specialities,cashless_enabled,empanelled_since,last_verified_on,contact_phone,single_private_room_usd_per_day
+HSP-0001,Coral Eye & Surgical Centre,Bengaluru,Karnataka,active,B,91,7,gastroenterology;general surgery;oncology;orthopaedics;urology,Y,2008-01-09,2026-02-03,9000000790,85.00
+HSP-0002,Nila Medical Centre,Chennai,Tamil Nadu,suspended,C,43,5,cardiology;general surgery;nephrology;pulmonology,N,2008-02-01,2026-03-30,9000000681,75.00
+HSP-0003,Navjeevan Orthopaedic Hospital,Chennai,Tamil Nadu,active,B,181,22,ENT;gastroenterology;nephrology;neurology;orthopaedics;pulmonology,Y,2008-02-06,2026-09-04,9000000272,86.00
+HSP-0004,Greenfield Women & Child Hospital,Bengaluru,Karnataka,suspended,B,83,9,ENT;neurology;orthopaedics;paediatrics,N,2008-02-17,2026-05-05,9000000891,127.00
+HSP-0005,Sai Krupa Cancer Care Centre,Coimbatore,Tamil Nadu,active,C,72,9,endocrinology;obstetrics;oncology;paediatrics;pulmonology;urology,Y,2008-02-25,2025-08-24,9000000184,54.00
+HSP-0006,Metro Medical Centre,Coimbatore,Tamil Nadu,active,C,63,7,gastroenterology;neurology;ophthalmology;pulmonology;urology,Y,2008-03-01,2025-07-29,9000000711,72.00
+HSP-0007,Kumaran Women & Child Hospital,Coimbatore,Tamil Nadu,active,C,76,7,endocrinology;gastroenterology;neurology;obstetrics;pulmonology;urology,Y,2008-03-15,2026-07-07,9000000906,51.00
+HSP-0008,Mahati Super Speciality Hospital,Madurai,Tamil Nadu,not_empanelled,B,224,20,ENT;nephrology;ophthalmology;orthopaedics;paediatrics,N,,2026-06-30,9000000657,137.00
+HSP-0009,Pearl Clinic & Nursing Home,Tiruchirappalli,Tamil Nadu,active,B,92,11,ENT;ophthalmology;orthopaedics,Y,2008-03-16,2025-10-04,9000000115,87.00
+HSP-0010,Sunrise Super Speciality Hospital,Chennai,Tamil Nadu,lapsed,B,220,24,gastroenterology;general surgery;nephrology;oncology;ophthalmology;orthopaedics,N,2008-03-24,2025-07-30,9000000072,81.00
+HSP-0011,Vasanth Clinic & Nursing Home,Ahmedabad,Gujarat,active,C,64,5,general surgery;oncology;paediatrics;urology,Y,2008-04-03,2025-07-07,9000000728,50.00
+HSP-0012,Jeevan Clinic & Nursing Home,Bengaluru,Karnataka,suspended,B,137,11,cardiology;gastroenterology;general surgery;pulmonology,N,2008-04-06,2026-07-14,9000000315,79.00
+HSP-0013,Anbu Heart Institute,Hyderabad,Telangana,active,C,74,5,ENT;cardiology;gastroenterology;oncology;orthopaedics;paediatrics,Y,2008-05-23,2025-11-25,9000000672,51.00
+HSP-0014,Kalpa Clinic & Nursing Home,Mumbai,Maharashtra,active,B,109,12,endocrinology;gastroenterology;general surgery;neurology;urology,Y,2008-05-25,2026-07-03,9000000662,104.00
+HSP-0015,Lotus Heart Institute,Hyderabad,Telangana,active,B,183,22,cardiology;gastroenterology;nephrology;obstetrics;oncology;ophthalmology,Y,2008-05-29,2025-06-10,9000000167,78.00
+HSP-0016,Sai Krupa Clinic & Nursing Home,Coimbatore,Tamil Nadu,active,B,144,14,nephrology;neurology;oncology;paediatrics;urology,Y,2008-05-30,2025-09-29,9000000928,76.00
+HSP-0017,Mahati Medical Centre,Pune,Maharashtra,active,B,167,16,oncology;ophthalmology;orthopaedics,Y,2008-06-04,2026-09-22,9000000931,72.00
+HSP-0018,Lotus Multispeciality Hospital,Bengaluru,Karnataka,active,B,116,8,cardiology;endocrinology;ophthalmology;orthopaedics;paediatrics;urology,Y,2008-06-23,2025-12-20,9000000846,93.00
+HSP-0019,Mahati Cancer Care Centre,Hyderabad,Telangana,active,B,145,12,gastroenterology;nephrology;neurology;oncology;paediatrics,Y,2008-06-29,2025-06-20,9000000300,86.00
+HSP-0020,Navjeevan Clinic & Nursing Home,Chennai,Tamil Nadu,lapsed,A,388,29,gastroenterology;general surgery;neurology;oncology;urology,N,2008-07-13,2026-08-16,9000000916,145.00
+HSP-0021,Unity Women & Child Hospital,Delhi,Delhi,active,B,184,23,nephrology;paediatrics;pulmonology,Y,2008-07-13,2026-02-22,9000000292,120.00
+HSP-0022,Sunrise Women & Child Hospital,Coimbatore,Tamil Nadu,active,C,66,8,cardiology;endocrinology;obstetrics;oncology;ophthalmology;orthopaedics,Y,2008-07-17,2026-07-17,9000000595,57.00
+HSP-0023,Zenith Heart Institute,Mumbai,Maharashtra,active,C,23,2,cardiology;nephrology;urology,Y,2008-08-06,2026-05-15,9000000582,41.00
+HSP-0024,Zenith Multispeciality Hospital,Bengaluru,Karnataka,active,C,51,6,general surgery;neurology;oncology,Y,2008-08-07,2025-10-18,9000000657,80.00
+HSP-0025,Greenfield Hospital,Tiruchirappalli,Tamil Nadu,lapsed,C,40,3,ENT;cardiology;oncology;paediatrics;urology,N,2008-08-15,2025-11-07,9000000141,85.00
+HSP-0026,Kumaran Multispeciality Hospital,Mumbai,Maharashtra,active,B,177,16,general surgery;obstetrics;orthopaedics,Y,2008-08-26,2025-07-02,9000000438,99.00
+HSP-0027,Ambika Multispeciality Hospital,Visakhapatnam,Andhra Pradesh,Active,B,240,24,endocrinology;orthopaedics;pulmonology,Y,2008-08-28,2026-07-13,9000000552,92.00
+HSP-0028,Bharathi Eye & Surgical Centre,Kochi,Kerala,active,B,143,14,gastroenterology;neurology;obstetrics;ophthalmology;pulmonology,Y,2008-09-09,2026-09-02,9000000293,135.00
+HSP-0029,Crescent Heart Institute,Tirunelveli,Tamil Nadu,lapsed,B,101,7,cardiology;endocrinology;neurology;orthopaedics;paediatrics,N,2008-09-10,2026-08-27,9000000249,70.00
+HSP-0030,Vinayaga Super Speciality Hospital,Chennai,Tamil Nadu,active,C,36,4,endocrinology;neurology;paediatrics;pulmonology;urology,Y,2008-09-10,2025-09-28,9000000642,63.00
+HSP-0031,Sai Krupa Clinic & Nursing Home,Chennai,Tamil Nadu,active,B,146,18,ENT;general surgery;neurology;ophthalmology;paediatrics,Y,2008-09-17,2026-09-23,9000000793,108.00
+HSP-0032,Thirumala Cancer Care Centre,Bengaluru,Karnataka,active,C,75,6,ENT;neurology;orthopaedics,Y,2008-09-30,2025-07-19,9000000550,55.00
+HSP-0033,Kalpa Orthopaedic Hospital,Ahmedabad,Gujarat,active,B,205,20,ophthalmology;orthopaedics;pulmonology,Y,2008-10-28,2026-02-24,9000000525,117.00
+HSP-0034,Metro Clinic & Nursing Home,Mumbai,Maharashtra,active,B,187,17,endocrinology;nephrology;neurology;obstetrics;oncology;ophthalmology,Y,2008-11-04,2025-09-04,9000000229,132.00
+HSP-0035,Tulip Multispeciality Hospital,Tirunelveli,Tamil Nadu,active,A,460,57,cardiology;endocrinology;gastroenterology,Y,2008-11-06,2026-03-08,9000000658,180.00
+HSP-0036,Kumaran Heart Institute,Chennai,Tamil Nadu,Active,B,161,13,general surgery;nephrology;oncology;ophthalmology;orthopaedics,Y,2009-01-03,2026-02-12,9000000549,104.00
+HSP-0037,Pearl Cancer Care Centre,Salem,Tamil Nadu,active,A,841,84,ENT;cardiology;ophthalmology,Y,2009-01-21,2026-03-20,9000000863,196.00
+HSP-0038,Lakeview Women & Child Hospital,Vellore,Tamil Nadu,suspended,C,30,2,cardiology;oncology;orthopaedics;pulmonology,N,2009-01-29,2026-05-29,9000000662,64.00
+HSP-0039,Srinidhi Heart Institute,Visakhapatnam,Andhra Pradesh,active,C,36,4,nephrology;oncology;paediatrics;pulmonology,Y,2009-02-13,2026-07-07,9000000824,81.00
+HSP-0040,Heritage Women & Child Hospital,Visakhapatnam,Andhra Pradesh,active,B,93,10,cardiology;endocrinology;gastroenterology;orthopaedics;paediatrics;pulmonology,Y,2009-02-23,2026-08-21,9000000754,99.00
+HSP-0041,Srinidhi Medical Centre,Mumbai,Maharashtra,not_empanelled,B,136,10,ENT;endocrinology;gastroenterology;obstetrics;paediatrics;pulmonology,N,,2026-03-19,9000000764,76.00
+HSP-0042,Sunrise Clinic & Nursing Home,Chennai,Tamil Nadu,active,C,70,6,nephrology;neurology;oncology;pulmonology,Y,2009-03-09,2025-12-03,9000000436,81.00
+HSP-0043,Shanthi Eye & Surgical Centre,Visakhapatnam,Andhra Pradesh,not_empanelled,B,173,19,neurology;paediatrics;urology,N,,2026-03-30,9000000748,136.00
+HSP-0044,Silverline Super Speciality Hospital,Hyderabad,Telangana,active,B,188,18,nephrology;neurology;ophthalmology;pulmonology,Y,2009-03-22,2026-07-11,9000000203,83.00
+HSP-0045,Mahati Super Speciality Hospital,Coimbatore,Tamil Nadu,not_empanelled,B,103,12,endocrinology;obstetrics;orthopaedics,N,,2026-07-23,9000000992,133.00
+HSP-0046,Crescent Clinic & Nursing Home,Tirunelveli,Tamil Nadu,active,C,24,2,cardiology;gastroenterology;obstetrics;paediatrics;pulmonology;urology,Y,2009-04-02,2025-09-11,9000000527,83.00
+HSP-0047,Shanthi Medical Centre,Visakhapatnam,Andhra Pradesh,active,A,392,32,endocrinology;neurology;ophthalmology;paediatrics,Y,2009-04-02,2025-10-27,9000000728,193.00
+HSP-0048,Srinidhi Super Speciality Hospital,Chennai,Tamil Nadu,active,A,826,103,cardiology;neurology;obstetrics;orthopaedics;pulmonology,Y,2009-04-27,2026-02-11,9000000177,190.00
+HSP-0049,Harmony Multispeciality Hospital,Chennai,Tamil Nadu,active,B,237,19,gastroenterology;general surgery;urology,Y,2009-05-04,2025-10-13,9000000550,128.00
+HSP-0050,Elite Heart Institute,Madurai,Tamil Nadu,active,A,336,37,general surgery;oncology;orthopaedics,Y,2009-05-20,2026-02-26,9000000532,138.00
+HSP-0051,Riverside Eye & Surgical Centre,Ahmedabad,Gujarat,active,C,20,2,cardiology;gastroenterology;nephrology;neurology;paediatrics;pulmonology,Y,2009-06-01,2025-12-26,9000000559,63.00
+HSP-0052,Elite Super Speciality Hospital,Tirunelveli,Tamil Nadu,not_empanelled,A,539,49,endocrinology;ophthalmology;orthopaedics;paediatrics;pulmonology;urology,N,,2025-09-11,9000000902,159.00
+HSP-0053,Jeevan Orthopaedic Hospital,Coimbatore,Tamil Nadu,active,C,22,2,orthopaedics;paediatrics;urology,Y,2009-06-27,2026-08-13,9000000238,77.00
+HSP-0054,Elite Heart Institute,Ahmedabad,Gujarat,lapsed,C,69,5,neurology;oncology;pulmonology;urology,N,2009-06-30,2026-01-01,9000000222,61.00
+HSP-0055,Nila Orthopaedic Hospital,Chennai,Tamil Nadu,active,C,37,2,neurology;orthopaedics;urology,Y,2009-06-30,2025-10-29,9000000905,54.00
+HSP-0056,Shanthi Medical Centre,Salem,Tamil Nadu,active,C,60,6,endocrinology;pulmonology;urology,Y,2009-06-30,2025-12-25,9000000907,49.00
+HSP-0057,Silverline Cancer Care Centre,Bengaluru,Karnataka,lapsed,B,152,16,oncology;ophthalmology;paediatrics;pulmonology,N,2009-07-02,2026-02-20,9000000851,110.00
+HSP-0058,Sri Hari Clinic & Nursing Home,Mumbai,Maharashtra,active,B,125,11,ENT;oncology;ophthalmology;orthopaedics;pulmonology,Y,2009-07-07,2025-11-15,9000000252,112.00
+HSP-0059,Sri Hari Women & Child Hospital,Bengaluru,Karnataka,active,B,155,14,ENT;endocrinology;general surgery;oncology;paediatrics;urology,Y,2009-07-11,2025-06-07,9000000714,84.00
+HSP-0060,Meridian Hospital,Chennai,Tamil Nadu,active,B,200,20,general surgery;orthopaedics;pulmonology,Y,2009-07-13,2026-02-14,9000000130,121.00
+HSP-0061,Aruna Cancer Care Centre,Tiruchirappalli,Tamil Nadu,not_empanelled,B,211,21,cardiology;endocrinology;general surgery;nephrology;ophthalmology;orthopaedics,N,,2025-10-03,9000000459,114.00
+HSP-0062,Vaidya Women & Child Hospital,Kolkata,West Bengal,active,B,106,11,general surgery;obstetrics;orthopaedics;pulmonology,Y,2009-07-23,2026-06-10,9000000413,98.00
+HSP-0063,Prime Clinic & Nursing Home,Chennai,Tamil Nadu,active,A,436,54,cardiology;gastroenterology;nephrology;neurology;paediatrics;urology,Y,2009-07-30,2026-01-18,9000000071,152.00
+HSP-0064,Amudha Clinic & Nursing Home,Mumbai,Maharashtra,active,B,207,25,ENT;gastroenterology;urology,Y,2009-08-11,2026-04-01,9000000612,97.00
+HSP-0065,Sakthi Women & Child Hospital,Tirunelveli,Tamil Nadu,active,C,54,6,ENT;endocrinology;gastroenterology;neurology;orthopaedics;urology,Y,2009-08-31,2025-11-16,9000000724,71.00
+HSP-0066,Siva Sakthi Eye & Surgical Centre,Delhi,Delhi,ACTIVE,C,31,3,ENT;gastroenterology;obstetrics,Y,2009-09-26,2025-06-10,9000000223,86.00
+HSP-0067,Gnanam Multispeciality Hospital,Hyderabad,Telangana,active,B,131,10,endocrinology;general surgery;obstetrics;urology,Y,2009-09-27,2026-07-25,9000000545,74.00
+HSP-0068,Navjeevan Cancer Care Centre,Delhi,Delhi,active,B,87,8,ENT;endocrinology;nephrology;neurology,Y,2009-09-27,2026-06-29,9000000628,94.00
+HSP-0069,Vasanth Clinic & Nursing Home,Tirunelveli,Tamil Nadu,active,C,63,7,ENT;endocrinology;general surgery;obstetrics;pulmonology;urology,Y,2009-10-08,2026-05-29,9000000108,80.00
+HSP-0070,Lotus Women & Child Hospital,Tiruchirappalli,Tamil Nadu,active,C,22,2,general surgery;neurology;oncology;paediatrics,Y,2009-10-10,2026-05-27,9000000107,69.00
+HSP-0071,Anbu Cancer Care Centre,Vellore,Tamil Nadu,active,A,268,24,ENT;obstetrics;paediatrics,Y,2009-10-11,2026-03-03,9000000864,120.00
+HSP-0072,Jeevan Heart Institute,Hyderabad,Telangana,not_empanelled,C,52,5,cardiology;endocrinology;nephrology;obstetrics;urology,N,,2025-08-08,9000000876,53.00
+HSP-0073,Vaidya Heart Institute,Chennai,Tamil Nadu,active,A,751,57,ENT;gastroenterology;general surgery;nephrology;ophthalmology;orthopaedics,Y,2009-11-13,2026-04-28,9000000454,140.00
+HSP-0074,Sunrise Heart Institute,Hyderabad,Telangana,active,C,47,3,ENT;endocrinology;gastroenterology;ophthalmology,Y,2009-11-19,2026-06-09,9000000364,80.00
+HSP-0075,Arogya Mitra Heart Institute,Tirunelveli,Tamil Nadu,active,A,839,64,oncology;orthopaedics;paediatrics;urology,Y,2009-11-28,2025-06-26,9000000373,141.00
+HSP-0076,Kalpa Super Speciality Hospital,Bengaluru,Karnataka,lapsed,B,109,13,ENT;cardiology;obstetrics;ophthalmology;paediatrics;urology,N,2010-01-17,2026-07-17,9000000341,70.00
+HSP-0077,Unity Heart Institute,Hyderabad,Telangana,active,B,98,10,ENT;neurology;obstetrics;ophthalmology;urology,Y,2010-02-07,2026-08-01,9000000497,74.00
+HSP-0078,Lakeview Hospital,Coimbatore,Tamil Nadu,active,B,159,14,ENT;cardiology;nephrology;ophthalmology;orthopaedics,Y,2010-03-03,2025-12-14,9000000853,125.00
+HSP-0079,Sunrise Heart Institute,Chennai,Tamil Nadu,active,B,187,17,general surgery;obstetrics;paediatrics;urology,Y,2010-03-09,2025-07-15,9000000166,139.00
+HSP-0080,Anbu Heart Institute,Pune,Maharashtra,active,A,542,41,cardiology;endocrinology;general surgery;nephrology,Y,2010-03-22,2026-04-28,9000000259,252.00
+HSP-0081,Kamala Orthopaedic Hospital,Bengaluru,Karnataka,ACTIVE,C,30,2,cardiology;gastroenterology;neurology;oncology;paediatrics;urology,Y,2010-04-03,2025-07-04,9000000714,66.00
+HSP-0082,Amudha Cancer Care Centre,Visakhapatnam,Andhra Pradesh,active,C,62,6,cardiology;endocrinology;gastroenterology;general surgery;obstetrics,Y,2010-04-24,2025-12-07,9000000143,61.00
+HSP-0083,Sunrise Multispeciality Hospital,Coimbatore,Tamil Nadu,active,A,420,40,cardiology;general surgery;nephrology;obstetrics;orthopaedics;oncology,Y,2010-05-28,2026-05-14,9000000587,150.00
+HSP-0084,Prime Eye & Surgical Centre,Vijayawada,Andhra Pradesh,Active,C,33,3,cardiology;endocrinology;gastroenterology;obstetrics,Y,2010-06-10,2026-02-19,9000000532,59.00
+HSP-0085,Jeevan Medical Centre,Visakhapatnam,Andhra Pradesh,Active,C,54,6,cardiology;gastroenterology;nephrology;obstetrics;ophthalmology;paediatrics,Y,2010-06-15,2026-09-09,9000000496,64.00
+HSP-0086,Mahati Super Speciality Hospital,Hyderabad,Telangana,ACTIVE,B,156,12,ENT;oncology;ophthalmology;urology,Y,2010-06-17,2026-07-23,9000000335,85.00
+HSP-0087,Meridian Heart Institute,Hyderabad,Telangana,active,B,147,14,ENT;nephrology;oncology;orthopaedics;urology,Y,2010-06-25,2026-01-16,9000000961,117.00
+HSP-0088,Amudha Women & Child Hospital,Bengaluru,Karnataka,active,C,72,6,endocrinology;neurology;oncology;ophthalmology;pulmonology,Y,2010-06-26,2026-01-15,9000000011,58.00
+HSP-0089,Siva Sakthi Orthopaedic Hospital,Coimbatore,Tamil Nadu,active,C,50,3,ENT;obstetrics;oncology;paediatrics,Y,2010-07-22,2025-06-14,9000000061,47.00
+HSP-0090,Evergreen Eye & Surgical Centre,Chennai,Tamil Nadu,not_empanelled,B,197,17,cardiology;gastroenterology;obstetrics;ophthalmology;paediatrics,N,,2026-07-13,9000000546,78.00
+HSP-0091,Kalpa Super Speciality Hospital,Mumbai,Maharashtra,ACTIVE,C,72,6,ENT;general surgery;neurology,Y,2010-09-03,2026-01-02,9000000862,41.00
+HSP-0092,Lotus Women & Child Hospital,Chennai,Tamil Nadu,active,B,159,15,endocrinology;nephrology;neurology;ophthalmology;paediatrics,Y,2010-09-16,2026-03-28,9000000227,73.00
+HSP-0093,Silverline Heart Institute,Pune,Maharashtra,active,C,56,6,gastroenterology;general surgery;neurology;ophthalmology;pulmonology;urology,Y,2010-09-17,2025-12-11,9000000778,45.00
+HSP-0094,Aruna Clinic & Nursing Home,Coimbatore,Tamil Nadu,active,C,26,2,ENT;cardiology;endocrinology;paediatrics;urology,Y,2010-09-18,2026-08-14,9000000527,86.00
+HSP-0095,Heritage Clinic & Nursing Home,Madurai,Tamil Nadu,active,C,72,7,ENT;endocrinology;paediatrics;urology,Y,2010-09-20,2026-01-02,9000000890,87.00
+HSP-0096,Kovai Multispeciality Hospital,Delhi,Delhi,active,C,65,5,gastroenterology;general surgery;paediatrics,Y,2010-09-26,2025-10-23,9000000054,78.00
+HSP-0097,Gnanam Hospital,Bengaluru,Karnataka,active,A,683,56,general surgery;nephrology;pulmonology,Y,2010-10-25,2026-05-06,9000000286,143.00
+HSP-0098,Navjeevan Medical Centre,Chennai,Tamil Nadu,active,B,236,26,endocrinology;general surgery;obstetrics,Y,2010-11-08,2026-02-22,9000000403,76.00
+HSP-0099,Greenfield Clinic & Nursing Home,Bengaluru,Karnataka,active,A,289,22,ENT;cardiology;obstetrics;orthopaedics;paediatrics;pulmonology,Y,2010-11-18,2026-03-18,9000000500,212.00
+HSP-0100,Lakeview Cancer Care Centre,Chennai,Tamil Nadu,active,B,130,14,cardiology;endocrinology;paediatrics;urology,Y,2010-11-27,2025-12-30,9000000458,119.00
+HSP-0101,Prime Medical Centre,Hyderabad,Telangana,active,B,230,17,ENT;cardiology;oncology,Y,2010-12-10,2026-08-13,9000000448,82.00
+HSP-0102,Heritage Orthopaedic Hospital,Chennai,Tamil Nadu,active,C,33,4,endocrinology;nephrology;oncology;urology,Y,2010-12-11,2026-04-19,9000000234,44.00
+HSP-0103,Vaidya Heart Institute,Delhi,Delhi,active,C,36,2,orthopaedics;paediatrics;urology,Y,2010-12-21,2026-05-28,9000000873,50.00
+HSP-0104,Thirumala Hospital,Salem,Tamil Nadu,active,B,177,14,neurology;orthopaedics;pulmonology,Y,2011-01-06,2026-06-01,9000000702,86.00
+HSP-0105,Thirumala Eye & Surgical Centre,Ahmedabad,Gujarat,active,B,176,13,endocrinology;nephrology;neurology,Y,2011-01-21,2026-06-24,9000000187,139.00
+HSP-0106,Sai Krupa Cancer Care Centre,Bengaluru,Karnataka,active,B,174,15,cardiology;endocrinology;gastroenterology;neurology;obstetrics;paediatrics,Y,2011-01-30,2026-04-02,9000000430,139.00
+HSP-0107,Ambika Women & Child Hospital,Mumbai,Maharashtra,active,B,123,15,cardiology;endocrinology;paediatrics,Y,2011-02-21,2025-08-21,9000000643,88.00
+HSP-0108,Elite Hospital,Tirupur,Tamil Nadu,not_empanelled,C,69,6,gastroenterology;general surgery;oncology,N,,2025-07-01,9000000805,79.00
+HSP-0109,Amudha Super Speciality Hospital,Hyderabad,Telangana,active,B,192,14,gastroenterology;nephrology;neurology;oncology;ophthalmology,Y,2011-03-16,2025-09-02,9000000483,76.00
+HSP-0110,Rajam Hospital,Vijayawada,Andhra Pradesh,ACTIVE,B,163,16,nephrology;obstetrics;oncology,Y,2011-03-31,2026-02-07,9000000960,96.00
+HSP-0111,Navjeevan Orthopaedic Hospital,Coimbatore,Tamil Nadu,active,B,196,21,ENT;gastroenterology;nephrology;oncology;paediatrics,Y,2011-04-10,2026-08-29,9000000154,111.00
+HSP-0112,Meridian Super Speciality Hospital,Kochi,Kerala,active,B,189,15,ENT;cardiology;endocrinology;neurology;pulmonology;urology,Y,2011-04-21,2026-02-10,9000000608,84.00
+HSP-0113,Ambika Orthopaedic Hospital,Hyderabad,Telangana,suspended,B,172,21,ophthalmology;orthopaedics;paediatrics;pulmonology,N,2011-04-22,2025-12-24,9000000415,122.00
+HSP-0114,Kovai Heart Institute,Coimbatore,Tamil Nadu,active,B,149,14,endocrinology;general surgery;nephrology;orthopaedics,Y,2011-05-04,2026-04-22,9000000883,120.00
+HSP-0115,Vaidya Heart Institute,Bengaluru,Karnataka,active,B,229,28,cardiology;endocrinology;obstetrics;ophthalmology;paediatrics;pulmonology,Y,2011-05-10,2026-02-27,9000000178,95.00
+HSP-0116,Kovai Cancer Care Centre,Chennai,Tamil Nadu,active,A,319,31,ENT;endocrinology;neurology;ophthalmology,Y,2011-05-14,2025-09-09,9000000675,164.00
+HSP-0117,Kamala Heart Institute,Madurai,Tamil Nadu,active,C,62,6,ENT;cardiology;nephrology;obstetrics;oncology;urology,Y,2011-05-19,2026-03-02,9000000748,57.00
+HSP-0118,Coral Orthopaedic Hospital,Delhi,Delhi,active,C,21,2,cardiology;neurology;obstetrics;oncology;ophthalmology,Y,2011-06-02,2026-01-18,9000000747,40.00
+HSP-0119,Evergreen Cancer Care Centre,Coimbatore,Tamil Nadu,active,B,173,21,gastroenterology;obstetrics;ophthalmology;pulmonology,Y,2011-06-04,2026-08-09,9000000432,70.00
+HSP-0120,Shanthi Medical Centre,Chennai,Tamil Nadu,active,C,30,2,cardiology;ophthalmology;orthopaedics,Y,2011-06-06,2026-02-19,9000000616,78.00
+HSP-0121,Thirumala Orthopaedic Hospital,Tirunelveli,Tamil Nadu,active,C,52,5,endocrinology;obstetrics;oncology;pulmonology;urology,Y,2011-06-07,2025-08-26,9000000362,84.00
+HSP-0122,Greenfield Women & Child Hospital,Chennai,Tamil Nadu,active,A,383,31,cardiology;general surgery;obstetrics;pulmonology,Y,2011-06-14,2026-02-08,9000000952,134.00
+HSP-0123,Sri Hari Cancer Care Centre,Chennai,Tamil Nadu,active,B,163,12,cardiology;endocrinology;nephrology;neurology;orthopaedics;urology,Y,2011-06-15,2025-11-14,9000000250,136.00
+HSP-0124,Vasanth Clinic & Nursing Home,Hyderabad,Telangana,lapsed,B,203,22,gastroenterology;general surgery;ophthalmology;pulmonology;urology,N,2011-06-28,2026-09-08,9000000686,123.00
+HSP-0125,Siva Sakthi Orthopaedic Hospital,Mumbai,Maharashtra,active,A,688,76,endocrinology;nephrology;obstetrics,Y,2011-07-24,2026-04-21,9000000406,218.00
+HSP-0126,Zenith Clinic & Nursing Home,Bengaluru,Karnataka,active,B,226,17,cardiology;gastroenterology;obstetrics,Y,2011-07-24,2025-06-14,9000000903,103.00
+HSP-0127,Lotus Cancer Care Centre,Tiruchirappalli,Tamil Nadu,active,C,42,4,ENT;endocrinology;gastroenterology;nephrology;obstetrics;urology,Y,2011-09-18,2026-08-08,9000000351,73.00
+HSP-0128,Lotus Super Speciality Hospital,Chennai,Tamil Nadu,active,A,455,45,gastroenterology;oncology;orthopaedics;paediatrics,Y,2011-09-28,2026-01-06,9000000841,120.00
+HSP-0129,Navjeevan Super Speciality Hospital,Tirupur,Tamil Nadu,active,B,159,17,ENT;gastroenterology;neurology;oncology;ophthalmology;pulmonology,Y,2011-09-28,2026-02-24,9000000693,115.00
+HSP-0130,Arogya Mitra Multispeciality Hospital,Mumbai,Maharashtra,active,B,182,16,general surgery;obstetrics;oncology,Y,2011-09-30,2026-03-16,9000000998,107.00
+HSP-0131,Ambika Cancer Care Centre,Kolkata,West Bengal,active,A,362,32,gastroenterology;general surgery;obstetrics;oncology,Y,2011-10-25,2025-07-21,9000000313,132.00
+HSP-0132,Mahati Women & Child Hospital,Hyderabad,Telangana,active,B,195,21,general surgery;obstetrics;oncology;ophthalmology;orthopaedics;urology,Y,2011-10-29,2025-08-18,9000000457,79.00
+HSP-0133,Srinidhi Super Speciality Hospital,Hyderabad,Telangana,active,C,68,5,gastroenterology;ophthalmology;pulmonology,Y,2011-11-02,2025-06-30,9000000528,84.00
+HSP-0134,Rajam Cancer Care Centre,Madurai,Tamil Nadu,not_empanelled,C,27,2,general surgery;nephrology;neurology;obstetrics;oncology;pulmonology,N,,2026-06-17,9000000024,76.00
+HSP-0135,Amudha Medical Centre,Chennai,Tamil Nadu,suspended,C,66,6,endocrinology;gastroenterology;obstetrics;oncology,N,2011-11-29,2025-10-15,9000000070,44.00
+HSP-0136,Metro Super Speciality Hospital,Tirunelveli,Tamil Nadu,active,A,688,52,general surgery;neurology;obstetrics;oncology,Y,2011-12-19,2025-12-29,9000000224,225.00
+HSP-0137,Arogya Mitra Heart Institute,Visakhapatnam,Andhra Pradesh,lapsed,B,104,10,ENT;cardiology;nephrology;obstetrics;orthopaedics,N,2011-12-30,2025-09-07,9000000324,98.00
+HSP-0138,Orchid Multispeciality Hospital,Hyderabad,Telangana,active,C,46,4,cardiology;obstetrics;orthopaedics;paediatrics;pulmonology,Y,2012-01-10,2026-03-05,9000000262,56.00
+HSP-0139,Bharathi Clinic & Nursing Home,Delhi,Delhi,active,B,136,12,gastroenterology;general surgery;nephrology;obstetrics;paediatrics;urology,Y,2012-02-05,2025-12-25,9000000628,133.00
+HSP-0140,Orchid Orthopaedic Hospital,Hyderabad,Telangana,lapsed,B,147,18,ENT;gastroenterology;neurology;oncology;urology,N,2012-02-08,2025-06-08,9000000937,91.00
+HSP-0141,Tulip Eye & Surgical Centre,Hyderabad,Telangana,active,B,161,12,cardiology;endocrinology;nephrology;obstetrics;oncology,Y,2012-02-09,2026-03-19,9000000107,130.00
+HSP-0142,Vasanth Orthopaedic Hospital,Pune,Maharashtra,Active,C,63,5,cardiology;endocrinology;obstetrics;ophthalmology,Y,2012-02-21,2025-06-21,9000000839,73.00
+HSP-0143,Sri Hari Cancer Care Centre,Coimbatore,Tamil Nadu,active,B,80,6,ENT;gastroenterology;neurology;orthopaedics;pulmonology,Y,2012-02-26,2026-05-15,9000000306,79.00
+HSP-0144,Rajam Eye & Surgical Centre,Madurai,Tamil Nadu,active,C,43,3,general surgery;neurology;pulmonology;urology,Y,2012-03-03,2026-03-05,9000000709,86.00
+HSP-0145,Heritage Multispeciality Hospital,Chennai,Tamil Nadu,active,C,75,9,ENT;obstetrics;urology,Y,2012-03-04,2025-06-05,9000000938,74.00
+HSP-0146,Sai Krupa Hospital,Chennai,Tamil Nadu,active,C,49,4,cardiology;general surgery;nephrology;obstetrics,Y,2012-03-25,2025-11-04,9000000624,40.00
+HSP-0147,Anbu Clinic & Nursing Home,Visakhapatnam,Andhra Pradesh,active,B,207,15,endocrinology;gastroenterology;obstetrics;oncology,Y,2012-03-27,2026-06-01,9000000956,81.00
+HSP-0148,Prime Medical Centre,Bengaluru,Karnataka,active,B,169,16,ENT;cardiology;endocrinology;nephrology;neurology;urology,Y,2012-03-29,2026-06-11,9000000072,87.00
+HSP-0149,Orchid Eye & Surgical Centre,Vellore,Tamil Nadu,active,B,117,9,cardiology;nephrology;oncology;ophthalmology;pulmonology,Y,2012-04-04,2026-01-01,9000000237,110.00
+HSP-0150,Metro Multispeciality Hospital,Chennai,Tamil Nadu,not_empanelled,B,184,18,cardiology;nephrology;obstetrics;urology,N,,2025-10-09,9000000155,117.00
+HSP-0151,Riverside Eye & Surgical Centre,Chennai,Tamil Nadu,active,C,48,3,endocrinology;orthopaedics;paediatrics,Y,2012-05-02,2026-08-17,9000000736,81.00
+HSP-0152,Sakthi Medical Centre,Madurai,Tamil Nadu,ACTIVE,B,213,16,nephrology;obstetrics;ophthalmology;pulmonology;urology,Y,2012-05-23,2025-07-26,9000000104,137.00
+HSP-0153,Meridian Heart Institute,Pune,Maharashtra,active,B,139,15,endocrinology;gastroenterology;general surgery;nephrology;oncology;pulmonology,Y,2012-06-02,2026-04-07,9000000261,78.00
+HSP-0154,Unity Medical Centre,Coimbatore,Tamil Nadu,active,C,72,9,oncology;orthopaedics;paediatrics;pulmonology;urology,Y,2012-06-04,2025-10-08,9000000256,45.00
+HSP-0155,Orchid Eye & Surgical Centre,Kolkata,West Bengal,active,A,474,59,nephrology;obstetrics;oncology;urology,Y,2012-06-30,2026-08-01,9000000281,185.00
+HSP-0156,Siva Sakthi Cancer Care Centre,Mumbai,Maharashtra,lapsed,C,78,7,endocrinology;nephrology;neurology;obstetrics;oncology;paediatrics,N,2012-07-02,2026-04-06,9000000228,86.00
+HSP-0157,Jeevan Eye & Surgical Centre,Tirupur,Tamil Nadu,active,A,386,35,endocrinology;nephrology;neurology;orthopaedics,Y,2012-07-09,2026-02-15,9000000240,211.00
+HSP-0158,Unity Super Speciality Hospital,Coimbatore,Tamil Nadu,not_empanelled,C,75,6,nephrology;neurology;ophthalmology;paediatrics;urology,N,,2025-08-05,9000000145,41.00
+HSP-0159,Sri Hari Hospital,Chennai,Tamil Nadu,active,B,133,16,cardiology;endocrinology;general surgery;neurology;obstetrics;ophthalmology,Y,2012-08-16,2025-10-05,9000000953,111.00
+HSP-0160,Gnanam Clinic & Nursing Home,Madurai,Tamil Nadu,active,C,69,5,endocrinology;general surgery;nephrology;neurology;orthopaedics,Y,2012-08-21,2026-05-03,9000000627,47.00
+HSP-0161,Greenfield Eye & Surgical Centre,Hyderabad,Telangana,active,A,729,60,cardiology;obstetrics;oncology,Y,2012-09-15,2025-07-24,9000000667,151.00
+HSP-0162,Riverside Orthopaedic Hospital,Coimbatore,Tamil Nadu,not_empanelled,B,173,17,ENT;general surgery;obstetrics;pulmonology,N,,2026-03-26,9000000882,122.00
+HSP-0163,Lakeview Eye & Surgical Centre,Coimbatore,Tamil Nadu,active,A,546,45,gastroenterology;general surgery;neurology;obstetrics;orthopaedics;urology,Y,2012-10-03,2026-06-13,9000000300,183.00
+HSP-0164,Lakeview Orthopaedic Hospital,Coimbatore,Tamil Nadu,active,A,608,50,ENT;cardiology;ophthalmology;orthopaedics;pulmonology,Y,2012-10-11,2025-06-23,9000000652,156.00
+HSP-0165,Amudha Cancer Care Centre,Chennai,Tamil Nadu,active,C,57,4,ENT;oncology;ophthalmology;pulmonology;urology,Y,2012-10-12,2026-06-22,9000000930,66.00
+HSP-0166,Bharathi Multispeciality Hospital,Hyderabad,Telangana,active,A,831,103,gastroenterology;neurology;ophthalmology,Y,2012-10-15,2026-06-12,9000000449,146.00
+HSP-0167,Kumaran Heart Institute,Bengaluru,Karnataka,active,B,111,10,general surgery;nephrology;neurology;obstetrics;oncology,Y,2012-10-19,2026-06-11,9000000155,77.00
+HSP-0168,Elite Orthopaedic Hospital,Tiruchirappalli,Tamil Nadu,not_empanelled,C,25,2,nephrology;orthopaedics;urology,N,,2025-10-03,9000000787,48.00
+HSP-0169,Unity Eye & Surgical Centre,Chennai,Tamil Nadu,active,A,250,27,nephrology;oncology;pulmonology,Y,2012-11-30,2025-06-01,9000000659,257.00
+HSP-0170,Tulip Eye & Surgical Centre,Visakhapatnam,Andhra Pradesh,active,A,481,43,cardiology;general surgery;neurology;oncology,Y,2012-12-20,2026-02-22,9000000127,214.00
+HSP-0171,Elite Eye & Surgical Centre,Chennai,Tamil Nadu,not_empanelled,B,155,12,endocrinology;gastroenterology;general surgery;oncology,N,,2026-06-03,9000000280,83.00
+HSP-0172,Sai Krupa Medical Centre,Hyderabad,Telangana,not_empanelled,C,58,6,ENT;nephrology;neurology;paediatrics;urology,N,,2026-02-07,9000000765,56.00
+HSP-0173,Navjeevan Eye & Surgical Centre,Visakhapatnam,Andhra Pradesh,active,B,95,7,endocrinology;neurology;oncology;ophthalmology,Y,2013-01-15,2025-09-13,9000000852,112.00
+HSP-0174,Heritage Eye & Surgical Centre,Coimbatore,Tamil Nadu,not_empanelled,A,408,37,ophthalmology;orthopaedics;pulmonology,N,,2026-07-26,9000000467,173.00
+HSP-0175,Sakthi Medical Centre,Coimbatore,Tamil Nadu,active,A,288,24,gastroenterology;nephrology;ophthalmology;pulmonology;urology,Y,2013-01-19,2025-09-07,9000000386,201.00
+HSP-0176,Bharathi Cancer Care Centre,Hyderabad,Telangana,active,C,53,6,cardiology;gastroenterology;ophthalmology;orthopaedics;urology,Y,2013-01-20,2026-08-09,9000000649,82.00
+HSP-0177,Vinayaga Women & Child Hospital,Bengaluru,Karnataka,active,C,64,8,ENT;gastroenterology;general surgery;paediatrics,Y,2013-03-06,2025-11-14,9000000954,53.00
+HSP-0178,Jeevan Hospital,Chennai,Tamil Nadu,active,A,306,27,neurology;obstetrics;pulmonology,Y,2013-03-15,2025-11-19,9000000927,209.00
+HSP-0179,Kamala Clinic & Nursing Home,Erode,Tamil Nadu,active,C,28,2,ENT;gastroenterology;oncology,Y,2013-03-15,2026-04-26,9000000912,53.00
+HSP-0180,Sri Hari Orthopaedic Hospital,Kochi,Kerala,active,C,27,3,neurology;ophthalmology;urology,Y,2013-03-17,2026-07-01,9000000966,73.00
+HSP-0181,Kalpa Multispeciality Hospital,Chennai,Tamil Nadu,active,B,103,7,cardiology;gastroenterology;orthopaedics,Y,2013-03-18,2025-12-13,9000000787,136.00
+HSP-0182,Sri Hari Orthopaedic Hospital,Visakhapatnam,Andhra Pradesh,not_empanelled,C,73,7,general surgery;neurology;obstetrics;paediatrics,N,,2025-08-03,9000000619,45.00
+HSP-0183,Harmony Heart Institute,Tirunelveli,Tamil Nadu,active,B,213,21,cardiology;gastroenterology;ophthalmology;orthopaedics;urology,Y,2013-03-26,2026-07-24,9000000286,119.00
+HSP-0184,Silverline Eye & Surgical Centre,Kochi,Kerala,active,B,99,11,obstetrics;ophthalmology;pulmonology,Y,2013-03-28,2025-06-09,9000000824,78.00
+HSP-0185,Heritage Multispeciality Hospital,Ahmedabad,Gujarat,active,B,107,8,obstetrics;oncology;orthopaedics;urology,Y,2013-04-02,2026-02-28,9000000264,113.00
+HSP-0186,Rajam Super Speciality Hospital,Chennai,Tamil Nadu,active,C,26,3,endocrinology;general surgery;obstetrics,Y,2013-04-02,2025-12-05,9000000591,89.00
+HSP-0187,Metro Women & Child Hospital,Kochi,Kerala,active,A,848,77,neurology;ophthalmology;orthopaedics;paediatrics,Y,2013-04-07,2025-11-29,9000000820,241.00
+HSP-0188,Amudha Super Speciality Hospital,Vijayawada,Andhra Pradesh,active,B,171,17,gastroenterology;obstetrics;orthopaedics;paediatrics;pulmonology;urology,Y,2013-04-28,2026-07-06,9000000008,113.00
+HSP-0189,Vaidya Medical Centre,Salem,Tamil Nadu,active,C,34,2,endocrinology;gastroenterology;ophthalmology,Y,2013-05-03,2025-07-03,9000000366,68.00
+HSP-0190,Mahati Clinic & Nursing Home,Chennai,Tamil Nadu,active,B,133,14,ENT;general surgery;oncology;paediatrics,Y,2013-05-05,2025-08-15,9000000831,96.00
+HSP-0191,Thirumala Orthopaedic Hospital,Madurai,Tamil Nadu,not_empanelled,B,128,14,ENT;endocrinology;neurology;obstetrics;orthopaedics;urology,N,,2026-08-17,9000000818,100.00
+HSP-0192,Lotus Cancer Care Centre,Hyderabad,Telangana,active,C,61,5,cardiology;endocrinology;oncology;ophthalmology,Y,2013-06-20,2026-02-16,9000000870,71.00
+HSP-0193,Jeevan Cancer Care Centre,Kochi,Kerala,active,C,45,4,gastroenterology;general surgery;nephrology;ophthalmology;orthopaedics;urology,Y,2013-06-26,2025-08-16,9000000239,58.00
+HSP-0194,Sakthi Medical Centre,Chennai,Tamil Nadu,active,C,33,2,endocrinology;general surgery;ophthalmology;orthopaedics;urology,Y,2013-07-30,2026-08-08,9000000788,63.00
+HSP-0195,Thirumala Multispeciality Hospital,Chennai,Tamil Nadu,active,B,234,29,neurology;orthopaedics;paediatrics,Y,2013-07-30,2026-01-19,9000000783,93.00
+HSP-0196,Tulip Women & Child Hospital,Vellore,Tamil Nadu,lapsed,B,105,10,neurology;obstetrics;ophthalmology;paediatrics,N,2013-07-30,2025-07-16,9000000420,130.00
+HSP-0197,Zenith Medical Centre,Mumbai,Maharashtra,active,C,74,8,endocrinology;obstetrics;urology,Y,2013-07-31,2026-06-03,9000000031,69.00
+HSP-0198,Vasanth Eye & Surgical Centre,Tirunelveli,Tamil Nadu,active,B,230,28,endocrinology;neurology;oncology;ophthalmology;urology,Y,2013-08-05,2025-10-22,9000000947,122.00
+HSP-0199,Kumaran Orthopaedic Hospital,Bengaluru,Karnataka,active,A,519,39,neurology;oncology;pulmonology,Y,2013-08-13,2025-09-01,9000000582,249.00
+HSP-0200,Bharathi Eye & Surgical Centre,Mumbai,Maharashtra,not_empanelled,C,75,5,general surgery;nephrology;neurology;oncology;orthopaedics;urology,N,,2026-04-25,9000000892,46.00
+HSP-0201,Metro Medical Centre,Bengaluru,Karnataka,lapsed,B,108,10,general surgery;ophthalmology;pulmonology,N,2013-09-03,2026-08-17,9000000832,103.00
+HSP-0202,Lotus Clinic & Nursing Home,Kochi,Kerala,active,C,68,5,ENT;general surgery;oncology,Y,2013-10-12,2025-11-20,9000000511,68.00
+HSP-0203,Evergreen Super Speciality Hospital,Tirunelveli,Tamil Nadu,active,B,88,7,gastroenterology;neurology;obstetrics;urology,Y,2013-10-13,2025-07-11,9000000532,82.00
+HSP-0204,Meridian Clinic & Nursing Home,Bengaluru,Karnataka,active,B,204,18,general surgery;obstetrics;ophthalmology;urology,Y,2013-10-26,2025-09-19,9000000844,80.00
+HSP-0205,Sai Krupa Women & Child Hospital,Chennai,Tamil Nadu,active,C,32,4,ENT;cardiology;endocrinology;general surgery;neurology;oncology,Y,2013-11-22,2025-11-14,9000000522,55.00
+HSP-0206,Tulip Super Speciality Hospital,Ahmedabad,Gujarat,active,B,131,11,gastroenterology;general surgery;ophthalmology;orthopaedics;paediatrics;urology,Y,2013-12-10,2026-05-01,9000000320,94.00
+HSP-0207,Srinidhi Multispeciality Hospital,Kochi,Kerala,active,A,501,55,ENT;endocrinology;nephrology;neurology;urology,Y,2013-12-29,2025-09-05,9000000279,208.00
+HSP-0208,Orchid Clinic & Nursing Home,Coimbatore,Tamil Nadu,suspended,A,513,42,cardiology;nephrology;oncology;orthopaedics;urology,N,2014-01-08,2026-01-14,9000000890,192.00
+HSP-0209,Rajam Eye & Surgical Centre,Hyderabad,Telangana,ACTIVE,B,196,17,endocrinology;gastroenterology;nephrology;neurology;ophthalmology;paediatrics,Y,2014-01-14,2026-07-20,9000000892,80.00
+HSP-0210,Gnanam Super Speciality Hospital,Coimbatore,Tamil Nadu,active,C,67,8,ENT;general surgery;nephrology;oncology;ophthalmology;pulmonology,Y,2014-02-15,2025-11-04,9000000735,89.00
+HSP-0211,Annapoorna Multispeciality Hospital,Chennai,Tamil Nadu,suspended,A,389,35,ENT;gastroenterology;general surgery;neurology;paediatrics;urology,N,2014-02-24,2025-06-28,9000000075,200.00
+HSP-0212,Padma Heart Institute,Chennai,Tamil Nadu,active,B,178,16,gastroenterology;oncology;ophthalmology;orthopaedics;urology,Y,2014-02-27,2025-11-28,9000000373,131.00
+HSP-0213,Metro Hospital,Chennai,Tamil Nadu,ACTIVE,B,231,23,endocrinology;oncology;orthopaedics,Y,2014-03-17,2025-06-15,9000000885,137.00
+HSP-0214,Thirumala Medical Centre,Hyderabad,Telangana,active,C,75,7,endocrinology;gastroenterology;paediatrics,Y,2014-03-23,2025-07-01,9000000387,43.00
+HSP-0215,Shanthi Heart Institute,Coimbatore,Tamil Nadu,active,B,191,14,endocrinology;neurology;obstetrics;oncology;orthopaedics;urology,Y,2014-04-27,2026-01-05,9000000998,115.00
+HSP-0216,Meridian Women & Child Hospital,Bengaluru,Karnataka,active ,C,63,7,endocrinology;gastroenterology;neurology;orthopaedics;paediatrics;pulmonology,Y,2014-04-29,2026-06-07,9000000314,84.00
+HSP-0217,Harmony Orthopaedic Hospital,Hyderabad,Telangana,active,B,149,14,endocrinology;gastroenterology;general surgery;nephrology;obstetrics,Y,2014-05-18,2025-09-14,9000000254,83.00
+HSP-0218,Metro Super Speciality Hospital,Coimbatore,Tamil Nadu,Active,C,59,7,ENT;endocrinology;general surgery;oncology,Y,2014-05-18,2025-09-30,9000000484,65.00
+HSP-0219,Bharathi Orthopaedic Hospital,Kolkata,West Bengal,not_empanelled,A,756,58,cardiology;endocrinology;general surgery;nephrology;obstetrics;orthopaedics,N,,2026-07-03,9000000371,135.00
+HSP-0220,Sri Hari Super Speciality Hospital,Tirupur,Tamil Nadu,not_empanelled,B,118,10,general surgery;obstetrics;oncology;orthopaedics,N,,2026-02-15,9000000470,134.00
+HSP-0221,Lotus Cancer Care Centre,Coimbatore,Tamil Nadu,active,B,247,22,gastroenterology;obstetrics;ophthalmology;paediatrics,Y,2014-07-16,2025-11-18,9000000169,106.00
+HSP-0222,Coral Clinic & Nursing Home,Ahmedabad,Gujarat,active,B,181,16,cardiology;oncology;ophthalmology;orthopaedics;paediatrics;urology,Y,2014-07-17,2025-09-01,9000000053,71.00
+HSP-0223,Meridian Cancer Care Centre,Tiruchirappalli,Tamil Nadu,active,B,150,12,obstetrics;oncology;orthopaedics;urology,Y,2014-07-28,2026-05-30,9000000186,124.00
+HSP-0224,Mahati Eye & Surgical Centre,Pune,Maharashtra,lapsed,B,178,13,endocrinology;gastroenterology;general surgery,N,2014-08-01,2026-04-08,9000000790,87.00
+HSP-0225,Vasanth Heart Institute,Vijayawada,Andhra Pradesh,active,C,23,2,cardiology;gastroenterology;obstetrics;ophthalmology;pulmonology,Y,2014-08-11,2026-07-18,9000000170,75.00
+HSP-0226,Ambika Heart Institute,Chennai,Tamil Nadu,active,C,60,6,cardiology;endocrinology;gastroenterology;neurology;oncology;orthopaedics,Y,2014-08-21,2026-08-20,9000000422,74.00
+HSP-0227,Siva Sakthi Medical Centre,Chennai,Tamil Nadu,not_empanelled,C,22,2,endocrinology;nephrology;obstetrics;oncology;orthopaedics,N,,2025-06-29,9000000885,53.00
+HSP-0228,Padma Women & Child Hospital,Chennai,Tamil Nadu,suspended,C,57,6,cardiology;gastroenterology;ophthalmology;orthopaedics;pulmonology,N,2014-09-03,2026-09-16,9000000331,60.00
+HSP-0229,Lotus Cancer Care Centre,Kochi,Kerala,active,B,205,20,cardiology;gastroenterology;neurology;paediatrics,Y,2014-09-12,2025-06-30,9000000035,88.00
+HSP-0230,Lotus Cancer Care Centre,Chennai,Tamil Nadu,active,A,544,68,ENT;gastroenterology;general surgery;urology,Y,2014-09-20,2025-10-30,9000000137,176.00
+HSP-0231,Pearl Eye & Surgical Centre,Salem,Tamil Nadu,active ,C,66,5,cardiology;endocrinology;gastroenterology,Y,2014-09-27,2025-10-31,9000000101,40.00
+HSP-0232,Bharathi Super Speciality Hospital,Salem,Tamil Nadu,active,A,451,34,ENT;gastroenterology;obstetrics,Y,2014-09-29,2026-08-28,9000000622,176.00
+HSP-0233,Ambika Orthopaedic Hospital,Coimbatore,Tamil Nadu,active,B,158,19,ENT;cardiology;general surgery;orthopaedics;paediatrics;urology,Y,2014-10-16,2025-12-15,9000000818,106.00
+HSP-0234,Gnanam Cancer Care Centre,Hyderabad,Telangana,suspended,C,40,3,endocrinology;general surgery;nephrology;ophthalmology;paediatrics;pulmonology,N,2014-11-09,2026-07-31,9000000773,42.00
+HSP-0235,Orchid Hospital,Chennai,Tamil Nadu,active,C,75,7,cardiology;gastroenterology;general surgery;ophthalmology;orthopaedics;pulmonology,Y,2014-11-16,2026-07-20,9000000969,81.00
+HSP-0236,Jeevan Super Speciality Hospital,Warangal,Telangana,Active,A,863,107,cardiology;gastroenterology;ophthalmology,Y,2014-11-21,2026-03-10,9000000858,246.00
+HSP-0237,Elite Heart Institute,Bengaluru,Karnataka,not_empanelled,C,60,6,cardiology;endocrinology;gastroenterology;oncology;paediatrics,N,,2025-09-07,9000000232,45.00
+HSP-0238,Gnanam Cancer Care Centre,Erode,Tamil Nadu,active,C,63,5,ENT;cardiology;endocrinology;gastroenterology;general surgery;nephrology,Y,2015-01-16,2026-08-18,9000000333,75.00
+HSP-0239,Thirumala Hospital,Chennai,Tamil Nadu,active,B,147,16,neurology;ophthalmology;orthopaedics,Y,2015-03-17,2025-11-23,9000000470,90.00
+HSP-0240,Heritage Heart Institute,Tirupur,Tamil Nadu,lapsed,B,138,11,ENT;endocrinology;oncology;ophthalmology;orthopaedics;paediatrics,N,2015-03-25,2026-09-09,9000000909,70.00
+HSP-0241,Lakeview Heart Institute,Chennai,Tamil Nadu,active,B,153,13,ENT;cardiology;nephrology;neurology;obstetrics,Y,2015-03-29,2025-10-21,9000000591,115.00
+HSP-0242,Heritage Hospital,Bengaluru,Karnataka,active,B,150,18,ENT;nephrology;orthopaedics,Y,2015-04-13,2026-04-18,9000000032,105.00
+HSP-0243,Nila Super Speciality Hospital,Kochi,Kerala,lapsed,B,232,29,ENT;cardiology;neurology;oncology;ophthalmology;paediatrics,N,2015-04-21,2025-07-17,9000000838,119.00
+HSP-0244,Lotus Cancer Care Centre,Bengaluru,Karnataka,not_empanelled,B,84,8,obstetrics;orthopaedics;paediatrics;pulmonology,N,,2025-12-19,9000000916,76.00
+HSP-0245,Harmony Eye & Surgical Centre,Kolkata,West Bengal,active,C,63,7,ENT;gastroenterology;oncology,Y,2015-05-19,2025-06-20,9000000739,82.00
+HSP-0246,Orchid Cancer Care Centre,Coimbatore,Tamil Nadu,active,C,67,6,ENT;endocrinology;orthopaedics,Y,2015-05-30,2026-07-16,9000000685,51.00
+HSP-0247,Shanthi Cancer Care Centre,Tiruchirappalli,Tamil Nadu,active,C,69,7,gastroenterology;nephrology;neurology;ophthalmology;orthopaedics,Y,2015-05-30,2025-07-30,9000000966,54.00
+HSP-0248,Thirumala Medical Centre,Tirunelveli,Tamil Nadu,active,B,180,22,ENT;cardiology;endocrinology;gastroenterology;general surgery;orthopaedics,Y,2015-06-15,2025-07-27,9000000068,115.00
+HSP-0249,Aruna Heart Institute,Coimbatore,Tamil Nadu,active,B,94,11,ENT;orthopaedics;urology,Y,2015-06-16,2025-08-29,9000000163,98.00
+HSP-0250,Kalpa Women & Child Hospital,Chennai,Tamil Nadu,active,A,646,80,endocrinology;oncology;urology,Y,2015-07-05,2025-12-22,9000000747,221.00
+HSP-0251,Vaidya Clinic & Nursing Home,Kochi,Kerala,active,B,213,26,cardiology;endocrinology;obstetrics;orthopaedics;urology,Y,2015-07-24,2025-09-22,9000000464,80.00
+HSP-0252,Prime Women & Child Hospital,Salem,Tamil Nadu,active,B,123,11,gastroenterology;neurology;obstetrics;oncology;ophthalmology;urology,Y,2015-08-06,2026-01-21,9000000538,121.00
+HSP-0253,Srinidhi Hospital,Vijayawada,Andhra Pradesh,active,B,223,17,gastroenterology;general surgery;urology,Y,2015-08-17,2025-06-16,9000000972,72.00
+HSP-0254,Vasanth Hospital,Mumbai,Maharashtra,active,C,24,2,ENT;cardiology;general surgery;nephrology;obstetrics;pulmonology,Y,2015-08-25,2026-04-16,9000000271,54.00
+HSP-0255,Srinidhi Cancer Care Centre,Tiruchirappalli,Tamil Nadu,active,C,24,3,endocrinology;gastroenterology;nephrology;neurology,Y,2015-10-10,2026-05-21,9000000095,51.00
+HSP-0256,Kovai Medical Centre,Erode,Tamil Nadu,active,B,132,10,gastroenterology;obstetrics;urology,Y,2015-10-15,2026-08-04,9000000704,75.00
+HSP-0257,Zenith Super Speciality Hospital,Warangal,Telangana,active,A,768,59,gastroenterology;general surgery;oncology;ophthalmology;orthopaedics;paediatrics,Y,2015-10-25,2026-04-18,9000000899,163.00
+HSP-0258,Lakeview Eye & Surgical Centre,Salem,Tamil Nadu,active,C,39,3,cardiology;nephrology;oncology,Y,2015-10-26,2026-07-09,9000000780,56.00
+HSP-0259,Lotus Medical Centre,Coimbatore,Tamil Nadu,active,C,33,3,ENT;obstetrics;oncology;pulmonology,Y,2015-11-10,2025-07-30,9000000952,55.00
+HSP-0260,Nila Super Speciality Hospital,Hyderabad,Telangana,active,C,57,6,ENT;endocrinology;oncology;paediatrics,Y,2015-11-14,2026-03-22,9000000150,86.00
+HSP-0261,Silverline Super Speciality Hospital,Coimbatore,Tamil Nadu,not_empanelled,A,760,63,ENT;obstetrics;oncology;pulmonology,N,,2026-08-31,9000000076,186.00
+HSP-0262,Coral Multispeciality Hospital,Ahmedabad,Gujarat,active,A,756,68,neurology;oncology;ophthalmology;orthopaedics;pulmonology;urology,Y,2015-12-06,2026-03-19,9000000170,189.00
+HSP-0263,Siva Sakthi Multispeciality Hospital,Chennai,Tamil Nadu,suspended,C,32,2,endocrinology;gastroenterology;neurology;orthopaedics;urology,N,2015-12-17,2025-07-06,9000000513,57.00
+HSP-0264,Arogya Mitra Super Speciality Hospital,Chennai,Tamil Nadu,active ,B,126,15,ENT;gastroenterology;obstetrics;orthopaedics,Y,2015-12-19,2025-11-25,9000000401,118.00
+HSP-0265,Kalpa Medical Centre,Ahmedabad,Gujarat,not_empanelled,B,98,12,ENT;ophthalmology;urology,N,,2026-08-06,9000000726,88.00
+HSP-0266,Arogya Mitra Heart Institute,Mumbai,Maharashtra,suspended,B,94,8,ENT;cardiology;general surgery;ophthalmology;paediatrics,N,2015-12-23,2025-11-10,9000000421,100.00
+HSP-0267,Kalpa Cancer Care Centre,Visakhapatnam,Andhra Pradesh,active,B,242,24,ENT;cardiology;obstetrics;paediatrics;pulmonology,Y,2016-02-03,2025-11-06,9000000175,99.00
+HSP-0268,Tulip Medical Centre,Hyderabad,Telangana,active,C,20,2,gastroenterology;neurology;oncology;urology,Y,2016-02-07,2026-05-12,9000000212,61.00
+HSP-0269,Riverside Clinic & Nursing Home,Coimbatore,Tamil Nadu,not_empanelled,A,800,100,ENT;general surgery;nephrology;ophthalmology;urology,N,,2025-08-11,9000000727,123.00
+HSP-0270,Metro Heart Institute,Kochi,Kerala,ACTIVE,B,107,11,general surgery;nephrology;obstetrics;oncology;pulmonology,Y,2016-02-27,2026-06-03,9000000310,139.00
+HSP-0271,Orchid Medical Centre,Bengaluru,Karnataka,active,B,197,16,ENT;cardiology;neurology;oncology;orthopaedics;urology,Y,2016-03-24,2026-01-13,9000000041,101.00
+HSP-0272,Gnanam Clinic & Nursing Home,Bengaluru,Karnataka,active,B,95,7,ENT;cardiology;general surgery;obstetrics,Y,2016-04-03,2025-09-16,9000000493,110.00
+HSP-0273,Lotus Heart Institute,Bengaluru,Karnataka,not_empanelled,A,820,91,ENT;cardiology;endocrinology;gastroenterology;paediatrics;urology,N,,2026-09-21,9000000308,146.00
+HSP-0274,Metro Heart Institute,Chennai,Tamil Nadu,active,C,68,6,cardiology;general surgery;neurology;oncology;ophthalmology;paediatrics,Y,2016-05-14,2026-06-15,9000000309,67.00
+HSP-0275,Navjeevan Women & Child Hospital,Kolkata,West Bengal,active,B,167,20,cardiology;endocrinology;gastroenterology;nephrology;obstetrics;orthopaedics,Y,2016-05-19,2025-10-31,9000000830,70.00
+HSP-0276,Meridian Cancer Care Centre,Tirupur,Tamil Nadu,lapsed,B,103,10,general surgery;neurology;oncology;ophthalmology;pulmonology,N,2016-05-24,2026-07-12,9000000322,83.00
+HSP-0277,Vaidya Eye & Surgical Centre,Chennai,Tamil Nadu,active,A,855,85,endocrinology;nephrology;oncology;orthopaedics;paediatrics;urology,Y,2016-06-02,2026-07-26,9000000051,215.00
+HSP-0278,Unity Orthopaedic Hospital,Vellore,Tamil Nadu,active,B,220,27,cardiology;obstetrics;oncology,Y,2016-06-04,2025-12-23,9000000243,139.00
+HSP-0279,Srinidhi Women & Child Hospital,Vijayawada,Andhra Pradesh,lapsed,B,111,12,gastroenterology;nephrology;neurology;obstetrics;oncology,N,2016-07-13,2026-03-19,9000000778,72.00
+HSP-0280,Sri Hari Orthopaedic Hospital,Salem,Tamil Nadu,active,B,104,8,ENT;gastroenterology;obstetrics;oncology;paediatrics,Y,2016-07-14,2026-07-25,9000000887,115.00
+HSP-0281,Vinayaga Eye & Surgical Centre,Ahmedabad,Gujarat,active,B,170,21,ENT;endocrinology;nephrology;neurology;obstetrics,Y,2016-07-16,2026-01-22,9000000340,123.00
+HSP-0282,Zenith Eye & Surgical Centre,Visakhapatnam,Andhra Pradesh,not_empanelled,B,80,8,ENT;gastroenterology;nephrology;oncology;urology,N,,2025-08-20,9000000967,125.00
+HSP-0283,Tulip Heart Institute,Chennai,Tamil Nadu,active,C,69,7,general surgery;nephrology;obstetrics;oncology;paediatrics,Y,2016-07-29,2026-09-20,9000000574,41.00
+HSP-0284,Ambika Super Speciality Hospital,Delhi,Delhi,active,B,106,8,ENT;endocrinology;general surgery;pulmonology,Y,2016-07-31,2025-08-18,9000000362,72.00
+HSP-0285,Srinidhi Super Speciality Hospital,Pune,Maharashtra,active,C,71,7,ENT;endocrinology;general surgery;nephrology;neurology;ophthalmology,Y,2016-08-02,2026-05-28,9000000701,88.00
+HSP-0286,Annapoorna Hospital,Tiruchirappalli,Tamil Nadu,active,B,235,23,endocrinology;nephrology;neurology;oncology;orthopaedics;urology,Y,2016-08-04,2026-07-05,9000000663,115.00
+HSP-0287,Gnanam Women & Child Hospital,Erode,Tamil Nadu,active,A,744,62,ENT;cardiology;gastroenterology;neurology;ophthalmology;urology,Y,2016-09-11,2026-04-12,9000000838,134.00
+HSP-0288,Coral Medical Centre,Bengaluru,Karnataka,active,B,82,8,ENT;cardiology;endocrinology;gastroenterology;general surgery,Y,2016-09-14,2026-05-24,9000000358,90.00
+HSP-0289,Prime Hospital,Mumbai,Maharashtra,active,B,108,8,endocrinology;gastroenterology;general surgery;nephrology;urology,Y,2016-09-24,2025-07-08,9000000136,119.00
+HSP-0290,Anbu Medical Centre,Hyderabad,Telangana,active,C,68,7,gastroenterology;ophthalmology;paediatrics,Y,2016-10-07,2025-12-19,9000000598,46.00
+HSP-0291,Bharathi Women & Child Hospital,Warangal,Telangana,active,B,178,16,ENT;cardiology;oncology;ophthalmology;paediatrics,Y,2016-10-11,2025-12-24,9000000430,126.00
+HSP-0292,Thirumala Multispeciality Hospital,Bengaluru,Karnataka,active,B,237,23,nephrology;neurology;paediatrics,Y,2016-10-23,2026-02-09,9000000664,135.00
+HSP-0293,Evergreen Eye & Surgical Centre,Coimbatore,Tamil Nadu,lapsed,C,77,7,gastroenterology;neurology;obstetrics;oncology;pulmonology,N,2016-11-27,2026-09-09,9000000590,65.00
+HSP-0294,Siva Sakthi Women & Child Hospital,Bengaluru,Karnataka,lapsed,B,86,6,ENT;general surgery;pulmonology;urology,N,2016-11-27,2025-08-23,9000000001,77.00
+HSP-0295,Vaidya Orthopaedic Hospital,Madurai,Tamil Nadu,active,B,82,7,cardiology;endocrinology;general surgery;oncology;ophthalmology;pulmonology,Y,2016-11-28,2026-05-05,9000000315,135.00
+HSP-0296,Greenfield Medical Centre,Hyderabad,Telangana,active,B,166,16,endocrinology;ophthalmology;pulmonology,Y,2017-01-23,2025-07-16,9000000134,78.00
+HSP-0297,Annapoorna Heart Institute,Delhi,Delhi,active,B,225,28,ENT;obstetrics;orthopaedics,Y,2017-01-25,2026-07-11,9000000480,99.00
+HSP-0298,Jeevan Heart Institute,Madurai,Tamil Nadu,not_empanelled,A,655,65,ENT;cardiology;neurology;orthopaedics;pulmonology;urology,N,,2025-09-30,9000000398,120.00
+HSP-0299,Bharathi Medical Centre,Ahmedabad,Gujarat,not_empanelled,B,137,13,endocrinology;general surgery;pulmonology,N,,2026-03-21,9000000369,119.00
+HSP-0300,Arogya Mitra Cancer Care Centre,Delhi,Delhi,active,B,150,12,endocrinology;oncology;ophthalmology;orthopaedics;paediatrics;pulmonology,Y,2017-02-24,2025-10-02,9000000909,121.00
+HSP-0301,Ambika Eye & Surgical Centre,Salem,Tamil Nadu,active,C,53,4,ENT;general surgery;nephrology;neurology;ophthalmology;pulmonology,Y,2017-03-05,2026-01-05,9000000039,85.00
+HSP-0302,Heritage Super Speciality Hospital,Chennai,Tamil Nadu,active,A,760,58,ENT;general surgery;nephrology;ophthalmology,Y,2017-03-08,2025-08-11,9000000022,204.00
+HSP-0303,Shanthi Heart Institute,Hyderabad,Telangana,active,B,215,26,ENT;gastroenterology;general surgery;neurology;oncology;orthopaedics,Y,2017-03-22,2025-10-22,9000000595,97.00
+HSP-0304,Vaidya Super Speciality Hospital,Vellore,Tamil Nadu,active,C,76,9,cardiology;gastroenterology;nephrology;neurology;obstetrics;urology,Y,2017-04-08,2026-01-17,9000000165,63.00
+HSP-0305,Zenith Clinic & Nursing Home,Chennai,Tamil Nadu,active,B,167,20,cardiology;endocrinology;neurology;obstetrics;pulmonology;urology,Y,2017-04-30,2025-11-23,9000000248,78.00
+HSP-0306,Orchid Heart Institute,Coimbatore,Tamil Nadu,active,C,52,5,cardiology;endocrinology;neurology;ophthalmology,Y,2017-05-11,2025-12-07,9000000832,75.00
+HSP-0307,Aruna Multispeciality Hospital,Hyderabad,Telangana,active,B,227,18,ENT;gastroenterology;general surgery;oncology;ophthalmology;urology,Y,2017-06-08,2026-04-24,9000000226,113.00
+HSP-0308,Nila Clinic & Nursing Home,Hyderabad,Telangana,active,A,494,61,gastroenterology;oncology;ophthalmology,Y,2017-06-11,2026-03-21,9000000880,176.00
+HSP-0309,Crescent Cancer Care Centre,Visakhapatnam,Andhra Pradesh,Active,A,841,93,endocrinology;orthopaedics;paediatrics,Y,2017-06-23,2026-08-14,9000000071,125.00
+HSP-0310,Kamala Heart Institute,Chennai,Tamil Nadu,active,C,56,5,endocrinology;gastroenterology;pulmonology;urology,Y,2017-07-28,2026-05-01,9000000722,42.00
+HSP-0311,Shanthi Hospital,Tirunelveli,Tamil Nadu,lapsed,A,315,31,cardiology;orthopaedics;paediatrics,N,2017-07-29,2026-01-08,9000000458,245.00
+HSP-0312,Lakeview Hospital,Hyderabad,Telangana,not_empanelled,C,70,5,endocrinology;neurology;obstetrics;oncology;ophthalmology,N,,2025-11-02,9000000293,76.00
+HSP-0313,Jeevan Heart Institute,Chennai,Tamil Nadu,active,B,233,29,ENT;endocrinology;nephrology,Y,2017-09-02,2025-12-27,9000000029,108.00
+HSP-0314,Elite Super Speciality Hospital,Coimbatore,Tamil Nadu,active,B,149,11,endocrinology;neurology;ophthalmology;orthopaedics;paediatrics,Y,2017-09-14,2026-09-04,9000000245,116.00
+HSP-0315,Evergreen Cancer Care Centre,Vijayawada,Andhra Pradesh,active,B,233,21,cardiology;neurology;paediatrics,Y,2017-09-18,2025-12-14,9000000701,70.00
+HSP-0316,Jeevan Clinic & Nursing Home,Coimbatore,Tamil Nadu,active,C,24,3,gastroenterology;obstetrics;oncology;orthopaedics,Y,2017-10-01,2025-06-09,9000000250,86.00
+HSP-0317,Nila Cancer Care Centre,Kochi,Kerala,active,B,120,15,cardiology;general surgery;nephrology;oncology;paediatrics,Y,2017-10-01,2026-01-30,9000000049,98.00
+HSP-0318,Nila Multispeciality Hospital,Kolkata,West Bengal,not_empanelled,C,22,2,gastroenterology;nephrology;obstetrics;orthopaedics;paediatrics,N,,2025-09-05,9000000863,62.00
+HSP-0319,Elite Eye & Surgical Centre,Hyderabad,Telangana,active ,B,107,11,endocrinology;general surgery;ophthalmology;orthopaedics;pulmonology;urology,Y,2017-11-08,2026-03-28,9000000246,92.00
+HSP-0320,Vinayaga Medical Centre,Hyderabad,Telangana,active,A,778,77,gastroenterology;neurology;ophthalmology;orthopaedics,Y,2017-11-13,2025-10-18,9000000893,237.00
+HSP-0321,Coral Super Speciality Hospital,Coimbatore,Tamil Nadu,active,B,85,7,nephrology;obstetrics;oncology;ophthalmology;paediatrics;urology,Y,2017-11-29,2026-07-25,9000000615,109.00
+HSP-0322,Amudha Hospital,Chennai,Tamil Nadu,active,B,236,21,nephrology;oncology;ophthalmology;orthopaedics,Y,2017-11-30,2026-05-04,9000000197,102.00
+HSP-0323,Rajam Super Speciality Hospital,Salem,Tamil Nadu,active,C,43,5,ENT;cardiology;ophthalmology;orthopaedics,Y,2018-01-04,2025-09-19,9000000292,70.00
+HSP-0324,Kovai Medical Centre,Coimbatore,Tamil Nadu,lapsed,C,20,2,endocrinology;general surgery;urology,N,2018-01-17,2026-01-05,9000000621,74.00
+HSP-0325,Vaidya Orthopaedic Hospital,Erode,Tamil Nadu,lapsed,B,205,22,ENT;neurology;obstetrics;ophthalmology;paediatrics;urology,N,2018-01-19,2026-08-12,9000000873,108.00
+HSP-0326,Elite Medical Centre,Chennai,Tamil Nadu,active,C,42,3,ENT;cardiology;obstetrics;ophthalmology;pulmonology,Y,2018-01-25,2025-06-01,9000000442,58.00
+HSP-0327,Riverside Eye & Surgical Centre,Mumbai,Maharashtra,ACTIVE,C,64,8,ENT;endocrinology;ophthalmology,Y,2018-01-25,2025-10-26,9000000730,75.00
+HSP-0328,Nila Cancer Care Centre,Kolkata,West Bengal,lapsed,C,33,4,ENT;cardiology;gastroenterology;general surgery;oncology,N,2018-01-28,2026-07-16,9000000264,74.00
+HSP-0329,Metro Women & Child Hospital,Chennai,Tamil Nadu,active,B,146,13,gastroenterology;obstetrics;ophthalmology;orthopaedics,Y,2018-02-12,2026-01-10,9000000520,75.00
+HSP-0330,Siva Sakthi Eye & Surgical Centre,Madurai,Tamil Nadu,active,B,80,6,ENT;nephrology;oncology,Y,2018-02-22,2025-09-15,9000000016,132.00
+HSP-0331,Amudha Eye & Surgical Centre,Delhi,Delhi,active,A,277,27,gastroenterology;general surgery;nephrology;pulmonology,Y,2018-02-27,2026-07-23,9000000103,217.00
+HSP-0332,Silverline Heart Institute,Coimbatore,Tamil Nadu,active ,C,69,8,ENT;neurology;obstetrics;oncology;ophthalmology;urology,Y,2018-03-07,2025-07-03,9000000071,60.00
+HSP-0333,Srinidhi Eye & Surgical Centre,Chennai,Tamil Nadu,active,C,68,8,cardiology;general surgery;nephrology;oncology,Y,2018-03-12,2026-02-17,9000000229,85.00
+HSP-0334,Siva Sakthi Medical Centre,Hyderabad,Telangana,active,A,609,67,gastroenterology;oncology;urology,Y,2018-03-26,2025-07-20,9000000126,170.00
+HSP-0335,Harmony Hospital,Kochi,Kerala,active,A,896,99,gastroenterology;nephrology;neurology;ophthalmology;orthopaedics;pulmonology,Y,2018-03-30,2026-05-13,9000000268,216.00
+HSP-0336,Metro Eye & Surgical Centre,Bengaluru,Karnataka,active,C,20,2,endocrinology;gastroenterology;obstetrics;oncology;orthopaedics;pulmonology,Y,2018-04-11,2026-05-02,9000000644,61.00
+HSP-0337,Pearl Women & Child Hospital,Kochi,Kerala,active,A,876,79,cardiology;general surgery;ophthalmology;paediatrics,Y,2018-04-15,2025-09-17,9000000856,147.00
+HSP-0338,Heritage Cancer Care Centre,Chennai,Tamil Nadu,active,C,30,3,ENT;obstetrics;paediatrics,Y,2018-04-18,2026-02-25,9000000394,62.00
+HSP-0339,Shanthi Women & Child Hospital,Visakhapatnam,Andhra Pradesh,active,A,397,44,ENT;obstetrics;oncology,Y,2018-04-23,2025-07-03,9000000221,143.00
+HSP-0340,Siva Sakthi Cancer Care Centre,Hyderabad,Telangana,active,B,215,17,ENT;general surgery;obstetrics;paediatrics;urology,Y,2018-06-04,2026-06-06,9000000884,133.00
+HSP-0341,Tulip Clinic & Nursing Home,Kolkata,West Bengal,active,B,203,25,neurology;oncology;ophthalmology;pulmonology;urology,Y,2018-06-11,2026-07-27,9000000793,99.00
+HSP-0342,Orchid Heart Institute,Chennai,Tamil Nadu,active,B,190,17,oncology;ophthalmology;pulmonology,Y,2018-06-18,2026-08-14,9000000035,78.00
+HSP-0343,Anbu Hospital,Bengaluru,Karnataka,active,B,159,14,gastroenterology;neurology;ophthalmology,Y,2018-08-24,2026-07-20,9000000907,95.00
+HSP-0344,Prime Super Speciality Hospital,Delhi,Delhi,active,C,67,6,endocrinology;obstetrics;oncology,Y,2018-08-30,2026-01-14,9000000866,66.00
+HSP-0345,Orchid Women & Child Hospital,Chennai,Tamil Nadu,not_empanelled,C,33,3,ENT;gastroenterology;obstetrics,N,,2026-02-17,9000000480,70.00
+HSP-0346,Srinidhi Medical Centre,Chennai,Tamil Nadu,active,A,657,65,general surgery;nephrology;obstetrics,Y,2018-09-23,2025-07-09,9000000545,125.00
+HSP-0347,Tulip Multispeciality Hospital,Kochi,Kerala,active,B,216,16,endocrinology;gastroenterology;general surgery,Y,2018-10-13,2025-06-08,9000000340,90.00
+HSP-0348,Evergreen Women & Child Hospital,Chennai,Tamil Nadu,active,C,57,6,ENT;general surgery;oncology;ophthalmology,Y,2018-11-08,2025-08-04,9000000594,50.00
+HSP-0349,Amudha Heart Institute,Mumbai,Maharashtra,not_empanelled,C,56,4,general surgery;oncology;ophthalmology,N,,2026-04-27,9000000004,40.00
+HSP-0350,Srinidhi Cancer Care Centre,Hyderabad,Telangana,active,C,64,5,gastroenterology;nephrology;neurology;obstetrics;ophthalmology;pulmonology,Y,2018-11-23,2026-02-10,9000000874,71.00
+HSP-0351,Metro Cancer Care Centre,Coimbatore,Tamil Nadu,active,B,176,14,ENT;cardiology;endocrinology;neurology;paediatrics;urology,Y,2018-12-03,2026-08-24,9000000267,107.00
+HSP-0352,Sakthi Women & Child Hospital,Chennai,Tamil Nadu,not_empanelled,A,692,69,nephrology;oncology;pulmonology,N,,2025-12-08,9000000152,246.00
+HSP-0353,Pearl Hospital,Hyderabad,Telangana,active,B,86,8,ENT;cardiology;obstetrics;ophthalmology;orthopaedics;paediatrics,Y,2018-12-12,2025-07-20,9000000533,83.00
+HSP-0354,Elite Hospital,Madurai,Tamil Nadu,active,B,247,22,ENT;gastroenterology;ophthalmology,Y,2019-01-20,2026-02-26,9000000710,80.00
+HSP-0355,Harmony Orthopaedic Hospital,Vijayawada,Andhra Pradesh,active,B,87,9,ENT;endocrinology;general surgery;nephrology;oncology;pulmonology,Y,2019-01-20,2025-07-01,9000000492,95.00
+HSP-0356,Kamala Hospital,Coimbatore,Tamil Nadu,active,C,77,8,cardiology;general surgery;nephrology;neurology;ophthalmology;paediatrics,Y,2019-02-06,2025-12-18,9000000310,47.00
+HSP-0357,Kumaran Multispeciality Hospital,Visakhapatnam,Andhra Pradesh,active,A,891,111,endocrinology;obstetrics;oncology;ophthalmology;orthopaedics,Y,2019-02-07,2026-05-18,9000000761,157.00
+HSP-0358,Silverline Medical Centre,Delhi,Delhi,active,B,193,14,gastroenterology;general surgery;nephrology;neurology,Y,2019-03-09,2026-06-15,9000000938,120.00
+HSP-0359,Anbu Women & Child Hospital,Chennai,Tamil Nadu,suspended,B,176,14,gastroenterology;obstetrics;paediatrics,N,2019-03-16,2026-05-26,9000000743,91.00
+HSP-0360,Vasanth Cancer Care Centre,Chennai,Tamil Nadu,active,B,249,24,cardiology;neurology;obstetrics;oncology;ophthalmology;orthopaedics,Y,2019-03-16,2026-02-23,9000000833,116.00
+HSP-0361,Amudha Medical Centre,Coimbatore,Tamil Nadu,active,C,36,2,ENT;endocrinology;nephrology;obstetrics;paediatrics;urology,Y,2019-03-25,2026-08-12,9000000017,63.00
+HSP-0362,Orchid Women & Child Hospital,Mumbai,Maharashtra,active,B,118,9,cardiology;general surgery;oncology;orthopaedics;paediatrics,Y,2019-04-01,2026-04-10,9000000996,118.00
+HSP-0363,Zenith Super Speciality Hospital,Coimbatore,Tamil Nadu,active,C,20,2,cardiology;neurology;ophthalmology;urology,Y,2019-04-04,2025-07-02,9000000940,75.00
+HSP-0364,Bharathi Orthopaedic Hospital,Delhi,Delhi,not_empanelled,B,208,26,endocrinology;general surgery;nephrology;obstetrics;pulmonology;urology,N,,2026-04-07,9000000896,72.00
+HSP-0365,Kumaran Clinic & Nursing Home,Chennai,Tamil Nadu,active,B,150,11,cardiology;nephrology;oncology,Y,2019-06-04,2025-09-14,9000000922,95.00
+HSP-0366,Unity Hospital,Hyderabad,Telangana,lapsed,B,86,7,cardiology;endocrinology;nephrology;obstetrics;orthopaedics;urology,N,2019-06-05,2026-08-12,9000000543,132.00
+HSP-0367,Sri Hari Eye & Surgical Centre,Pune,Maharashtra,lapsed,A,745,82,cardiology;endocrinology;neurology;pulmonology,N,2019-06-24,2025-12-24,9000000087,238.00
+HSP-0368,Annapoorna Clinic & Nursing Home,Coimbatore,Tamil Nadu,active,A,364,30,ENT;cardiology;endocrinology;gastroenterology;obstetrics;paediatrics,Y,2019-08-09,2025-07-23,9000000307,147.00
+HSP-0369,Prime Women & Child Hospital,Hyderabad,Telangana,active,C,62,5,cardiology;general surgery;obstetrics;ophthalmology;pulmonology,Y,2019-08-15,2026-01-03,9000000600,51.00
+HSP-0370,Crescent Clinic & Nursing Home,Kochi,Kerala,active,A,445,37,general surgery;nephrology;neurology;obstetrics,Y,2019-08-27,2026-03-21,9000000739,168.00
+HSP-0371,Arogya Mitra Women & Child Hospital,Bengaluru,Karnataka,active,C,48,4,neurology;oncology;paediatrics,Y,2019-10-07,2026-04-30,9000000269,42.00
+HSP-0372,Coral Eye & Surgical Centre,Hyderabad,Telangana,active,B,116,11,cardiology;general surgery;nephrology;orthopaedics,Y,2019-10-25,2026-05-30,9000000644,121.00
+HSP-0373,Evergreen Eye & Surgical Centre,Madurai,Tamil Nadu,lapsed,B,227,17,cardiology;general surgery;obstetrics;pulmonology,N,2019-10-27,2025-09-24,9000000886,114.00
+HSP-0374,Rajam Women & Child Hospital,Hyderabad,Telangana,active,C,60,5,ENT;nephrology;obstetrics;orthopaedics,Y,2019-11-20,2026-08-15,9000000294,41.00
+HSP-0375,Ambika Eye & Surgical Centre,Bengaluru,Karnataka,active,B,157,19,cardiology;gastroenterology;general surgery;nephrology;neurology;paediatrics,Y,2019-12-16,2026-09-22,9000000564,131.00
+HSP-0376,Mahati Medical Centre,Chennai,Tamil Nadu,not_empanelled,C,70,7,ENT;cardiology;nephrology;ophthalmology,N,,2026-06-07,9000000888,76.00
+HSP-0377,Srinidhi Eye & Surgical Centre,Hyderabad,Telangana,active,C,29,2,gastroenterology;oncology;pulmonology,Y,2020-01-12,2025-09-13,9000000164,85.00
+HSP-0378,Kumaran Cancer Care Centre,Hyderabad,Telangana,not_empanelled,A,851,94,cardiology;endocrinology;gastroenterology;neurology;oncology;pulmonology,N,,2026-02-08,9000000677,197.00
+HSP-0379,Bharathi Women & Child Hospital,Chennai,Tamil Nadu,active,B,165,18,gastroenterology;neurology;obstetrics;paediatrics,Y,2020-03-02,2025-08-03,9000000975,97.00
+HSP-0380,Zenith Super Speciality Hospital,Delhi,Delhi,suspended,B,202,18,ENT;gastroenterology;general surgery;neurology;obstetrics,N,2020-03-07,2025-07-29,9000000628,88.00
+HSP-0381,Thirumala Cancer Care Centre,Visakhapatnam,Andhra Pradesh,active,C,34,4,endocrinology;gastroenterology;oncology;ophthalmology;orthopaedics;pulmonology,Y,2020-03-11,2025-08-01,9000000182,67.00
+HSP-0382,Jeevan Hospital,Visakhapatnam,Andhra Pradesh,suspended,C,20,2,ENT;cardiology;endocrinology;obstetrics;oncology;orthopaedics,N,2020-03-28,2026-02-25,9000000675,85.00
+HSP-0383,Srinidhi Clinic & Nursing Home,Coimbatore,Tamil Nadu,active,C,37,3,ENT;nephrology;obstetrics,Y,2020-03-30,2025-10-11,9000000460,43.00
+HSP-0384,Sai Krupa Heart Institute,Delhi,Delhi,active,C,60,5,endocrinology;nephrology;ophthalmology;orthopaedics,Y,2020-04-26,2026-04-14,9000000023,78.00
+HSP-0385,Coral Super Speciality Hospital,Visakhapatnam,Andhra Pradesh,active,C,42,4,endocrinology;general surgery;nephrology;orthopaedics;paediatrics,Y,2020-04-27,2025-10-16,9000000597,72.00
+HSP-0386,Arogya Mitra Super Speciality Hospital,Coimbatore,Tamil Nadu,active,B,239,19,ENT;cardiology;general surgery;neurology;pulmonology;urology,Y,2020-05-08,2026-01-17,9000000815,139.00
+HSP-0387,Srinidhi Heart Institute,Tirunelveli,Tamil Nadu,active,C,76,7,cardiology;obstetrics;orthopaedics;paediatrics,Y,2020-06-06,2026-07-08,9000000339,84.00
+HSP-0388,Vaidya Multispeciality Hospital,Bengaluru,Karnataka,suspended,A,277,21,general surgery;nephrology;obstetrics;ophthalmology,N,2020-06-26,2026-01-16,9000000472,203.00
+HSP-0389,Jeevan Hospital,Salem,Tamil Nadu,active,A,703,78,ENT;endocrinology;neurology;oncology;ophthalmology,Y,2020-06-30,2026-07-27,9000000035,172.00
+HSP-0390,Lakeview Super Speciality Hospital,Chennai,Tamil Nadu,not_empanelled,B,243,18,ENT;endocrinology;general surgery;pulmonology,N,,2026-06-16,9000000713,94.00
+HSP-0391,Crescent Medical Centre,Visakhapatnam,Andhra Pradesh,ACTIVE,C,27,2,ENT;endocrinology;neurology,Y,2020-07-14,2026-05-18,9000000947,44.00
+HSP-0392,Bharathi Heart Institute,Delhi,Delhi,not_empanelled,A,805,73,cardiology;general surgery;paediatrics;pulmonology;urology,N,,2025-11-15,9000000396,190.00
+HSP-0393,Aruna Eye & Surgical Centre,Coimbatore,Tamil Nadu,not_empanelled,A,794,72,ENT;endocrinology;neurology;ophthalmology;paediatrics;pulmonology,N,,2026-01-26,9000000348,148.00
+HSP-0394,Annapoorna Multispeciality Hospital,Visakhapatnam,Andhra Pradesh,active,B,217,16,cardiology;endocrinology;general surgery;neurology,Y,2020-08-10,2026-02-04,9000000555,119.00
+HSP-0395,Riverside Hospital,Coimbatore,Tamil Nadu,active,C,33,2,general surgery;nephrology;paediatrics,Y,2020-09-09,2026-02-21,9000000429,82.00
+HSP-0396,Elite Medical Centre,Hyderabad,Telangana,active ,B,184,18,endocrinology;orthopaedics;urology,Y,2020-09-12,2025-10-21,9000000260,76.00
+HSP-0397,Arogya Mitra Heart Institute,Chennai,Tamil Nadu,active,B,97,12,endocrinology;general surgery;neurology;ophthalmology;urology,Y,2020-10-22,2026-09-16,9000000706,136.00
+HSP-0398,Sakthi Hospital,Hyderabad,Telangana,not_empanelled,B,235,19,ENT;gastroenterology;nephrology;ophthalmology;pulmonology,N,,2026-09-21,9000000941,70.00
+HSP-0399,Coral Medical Centre,Pune,Maharashtra,active,B,197,19,ENT;cardiology;obstetrics;ophthalmology;paediatrics;pulmonology,Y,2020-11-13,2026-05-25,9000000689,80.00
+HSP-0400,Orchid Heart Institute,Pune,Maharashtra,active,C,25,2,ENT;cardiology;oncology;orthopaedics;paediatrics,Y,2020-11-14,2026-04-26,9000000472,45.00
+HSP-0401,Anbu Cancer Care Centre,Salem,Tamil Nadu,active ,B,104,11,gastroenterology;oncology;pulmonology;urology,Y,2020-11-19,2025-09-23,9000000460,134.00
+HSP-0402,Navjeevan Orthopaedic Hospital,Vellore,Tamil Nadu,lapsed,C,79,6,cardiology;endocrinology;general surgery;neurology;ophthalmology;orthopaedics,N,2020-12-10,2025-12-16,9000000016,89.00
+HSP-0403,Unity Heart Institute,Delhi,Delhi,suspended,B,204,15,endocrinology;neurology;orthopaedics,N,2020-12-21,2025-08-08,9000000612,102.00
+HSP-0404,Unity Medical Centre,Bengaluru,Karnataka,active,A,358,27,ENT;general surgery;nephrology;neurology;urology,Y,2020-12-21,2026-07-11,9000000110,154.00
+HSP-0405,Kalpa Hospital,Madurai,Tamil Nadu,active,C,61,7,endocrinology;gastroenterology;general surgery;nephrology;neurology;pulmonology,Y,2021-01-06,2026-09-18,9000000724,48.00
+HSP-0406,Jeevan Eye & Surgical Centre,Chennai,Tamil Nadu,active,B,98,8,ENT;nephrology;oncology;paediatrics;urology,Y,2021-02-11,2026-06-11,9000000007,118.00
+HSP-0407,Lakeview Women & Child Hospital,Visakhapatnam,Andhra Pradesh,Active,C,38,3,cardiology;general surgery;orthopaedics;urology,Y,2021-02-28,2026-03-02,9000000228,48.00
+HSP-0408,Evergreen Heart Institute,Ahmedabad,Gujarat,active,A,775,77,general surgery;paediatrics;pulmonology,Y,2021-03-26,2025-11-22,9000000495,177.00
+HSP-0409,Sakthi Eye & Surgical Centre,Tiruchirappalli,Tamil Nadu,active,C,31,2,ENT;gastroenterology;nephrology,Y,2021-03-30,2026-04-01,9000000307,49.00
+HSP-0410,Sunrise Hospital,Mumbai,Maharashtra,active,C,32,2,endocrinology;nephrology;neurology,Y,2021-04-08,2026-08-22,9000000638,67.00
+HSP-0411,Kamala Multispeciality Hospital,Hyderabad,Telangana,lapsed,A,574,47,nephrology;neurology;obstetrics;orthopaedics;pulmonology,N,2021-05-02,2025-08-08,9000000140,202.00
+HSP-0412,Pearl Medical Centre,Coimbatore,Tamil Nadu,Active,C,73,5,gastroenterology;obstetrics;oncology;pulmonology;urology,Y,2021-05-09,2025-11-09,9000000715,53.00
+HSP-0413,Ambika Orthopaedic Hospital,Chennai,Tamil Nadu,active,B,102,11,endocrinology;gastroenterology;nephrology;oncology;ophthalmology,Y,2021-06-02,2026-08-16,9000000533,121.00
+HSP-0414,Evergreen Hospital,Bengaluru,Karnataka,active,B,96,8,endocrinology;paediatrics;pulmonology,Y,2021-06-18,2025-08-14,9000000309,72.00
+HSP-0415,Prime Women & Child Hospital,Chennai,Tamil Nadu,suspended,C,49,6,gastroenterology;nephrology;urology,N,2021-06-24,2026-07-08,9000000812,89.00
+HSP-0416,Metro Multispeciality Hospital,Bengaluru,Karnataka,active,C,76,7,endocrinology;gastroenterology;general surgery;nephrology,Y,2021-07-06,2026-02-23,9000000094,79.00
+HSP-0417,Kovai Multispeciality Hospital,Tirupur,Tamil Nadu,active,B,195,19,neurology;obstetrics;oncology;ophthalmology;orthopaedics,Y,2021-07-15,2026-04-27,9000000462,134.00
+HSP-0418,Prime Clinic & Nursing Home,Bengaluru,Karnataka,active,A,767,63,endocrinology;paediatrics;pulmonology,Y,2021-07-17,2025-12-29,9000000355,158.00
+HSP-0419,Sunrise Orthopaedic Hospital,Chennai,Tamil Nadu,active,B,205,25,cardiology;endocrinology;general surgery;nephrology;ophthalmology;urology,Y,2021-07-20,2025-06-08,9000000927,94.00
+HSP-0420,Kovai Orthopaedic Hospital,Vijayawada,Andhra Pradesh,active,B,216,21,cardiology;endocrinology;gastroenterology;obstetrics;pulmonology,Y,2021-08-10,2026-04-24,9000000779,85.00
+HSP-0421,Pearl Medical Centre,Vellore,Tamil Nadu,active,C,54,4,general surgery;nephrology;oncology;ophthalmology,Y,2021-08-10,2026-06-04,9000000127,72.00
+HSP-0422,Anbu Orthopaedic Hospital,Madurai,Tamil Nadu,active,C,51,4,gastroenterology;pulmonology;urology,Y,2021-08-17,2026-01-06,9000000141,56.00
+HSP-0423,Orchid Super Speciality Hospital,Kolkata,West Bengal,active,B,202,16,gastroenterology;nephrology;pulmonology;urology,Y,2021-08-29,2025-11-29,9000000133,132.00
+HSP-0424,Vinayaga Eye & Surgical Centre,Pune,Maharashtra,active,B,145,13,cardiology;general surgery;ophthalmology;orthopaedics,Y,2021-10-06,2026-09-01,9000000616,104.00
+HSP-0425,Silverline Multispeciality Hospital,Coimbatore,Tamil Nadu,active,B,127,14,general surgery;nephrology;obstetrics,Y,2021-10-07,2026-04-09,9000000928,87.00
+HSP-0426,Riverside Multispeciality Hospital,Madurai,Tamil Nadu,active,B,196,19,endocrinology;gastroenterology;general surgery;paediatrics,Y,2021-10-20,2025-06-14,9000000559,102.00
+HSP-0427,Kamala Medical Centre,Ahmedabad,Gujarat,active,B,203,18,ENT;nephrology;oncology;paediatrics;pulmonology,Y,2021-10-24,2026-07-23,9000000677,105.00
+HSP-0428,Sri Hari Medical Centre,Ahmedabad,Gujarat,active,C,55,5,general surgery;orthopaedics;paediatrics;pulmonology,Y,2021-12-03,2026-05-16,9000000101,48.00
+HSP-0429,Ambika Hospital,Mumbai,Maharashtra,active,A,251,22,cardiology;nephrology;orthopaedics;pulmonology;urology,Y,2021-12-05,2026-05-21,9000000419,200.00
+HSP-0430,Harmony Clinic & Nursing Home,Warangal,Telangana,active,C,30,2,ENT;neurology;oncology;ophthalmology;urology,Y,2021-12-05,2025-10-30,9000000913,45.00
+HSP-0431,Sakthi Cancer Care Centre,Coimbatore,Tamil Nadu,lapsed,C,36,4,nephrology;obstetrics;pulmonology;urology,N,2021-12-06,2026-07-21,9000000701,80.00
+HSP-0432,Greenfield Heart Institute,Bengaluru,Karnataka,not_empanelled,C,25,2,ENT;paediatrics;pulmonology,N,,2026-05-29,9000000623,67.00
+HSP-0433,Tulip Orthopaedic Hospital,Coimbatore,Tamil Nadu,active,B,124,10,ENT;gastroenterology;urology,Y,2021-12-22,2026-04-23,9000000600,72.00
+HSP-0434,Zenith Eye & Surgical Centre,Chennai,Tamil Nadu,lapsed,C,59,4,gastroenterology;general surgery;neurology;ophthalmology;paediatrics;pulmonology,N,2021-12-28,2026-08-20,9000000325,59.00
+HSP-0435,Mahati Orthopaedic Hospital,Bengaluru,Karnataka,active,C,64,4,nephrology;oncology;orthopaedics;paediatrics;pulmonology,Y,2022-01-13,2025-07-23,9000000553,52.00
+HSP-0436,Pearl Cancer Care Centre,Chennai,Tamil Nadu,not_empanelled,B,150,16,endocrinology;gastroenterology;oncology;orthopaedics;pulmonology;urology,N,,2026-05-07,9000000848,121.00
+HSP-0437,Prime Multispeciality Hospital,Mumbai,Maharashtra,active,B,151,11,cardiology;general surgery;nephrology;neurology;ophthalmology,Y,2022-02-16,2026-03-23,9000000647,71.00
+HSP-0438,Arogya Mitra Women & Child Hospital,Mumbai,Maharashtra,active,B,136,11,gastroenterology;neurology;oncology,Y,2022-02-25,2026-04-29,9000000370,81.00
+HSP-0439,Elite Heart Institute,Hyderabad,Telangana,active,C,66,5,ENT;endocrinology;gastroenterology;nephrology;urology,Y,2022-02-27,2026-02-11,9000000181,84.00
+HSP-0440,Zenith Clinic & Nursing Home,Hyderabad,Telangana,active,B,227,18,general surgery;nephrology;oncology;orthopaedics;paediatrics;urology,Y,2022-04-11,2025-10-01,9000000783,112.00
+HSP-0441,Amudha Eye & Surgical Centre,Chennai,Tamil Nadu,lapsed,C,20,2,cardiology;endocrinology;gastroenterology;general surgery;ophthalmology;urology,N,2022-04-24,2026-02-22,9000000580,51.00
+HSP-0442,Siva Sakthi Hospital,Hyderabad,Telangana,active,B,135,10,gastroenterology;general surgery;nephrology;oncology,Y,2022-04-26,2025-12-31,9000000536,113.00
+HSP-0443,Shanthi Multispeciality Hospital,Chennai,Tamil Nadu,active,B,175,13,cardiology;endocrinology;urology,Y,2022-05-04,2025-10-17,9000000609,91.00
+HSP-0444,Gnanam Eye & Surgical Centre,Delhi,Delhi,active,C,35,2,endocrinology;neurology;obstetrics;paediatrics,Y,2022-05-21,2026-05-12,9000000586,53.00
+HSP-0445,Zenith Medical Centre,Ahmedabad,Gujarat,active,B,197,16,endocrinology;neurology;pulmonology,Y,2022-06-21,2026-03-28,9000000839,77.00
+HSP-0446,Sai Krupa Medical Centre,Ahmedabad,Gujarat,active,B,241,21,cardiology;endocrinology;general surgery;orthopaedics;pulmonology;urology,Y,2022-07-16,2025-10-07,9000000783,101.00
+HSP-0447,Annapoorna Heart Institute,Coimbatore,Tamil Nadu,active,C,36,2,general surgery;oncology;paediatrics,Y,2022-07-20,2025-10-21,9000000817,42.00
+HSP-0448,Lotus Orthopaedic Hospital,Delhi,Delhi,active,A,600,75,cardiology;orthopaedics;paediatrics,Y,2022-09-25,2025-11-03,9000000531,143.00
+HSP-0449,Arogya Mitra Hospital,Kolkata,West Bengal,lapsed,C,57,7,cardiology;general surgery;nephrology;pulmonology,N,2022-10-25,2025-07-02,9000000207,49.00
+HSP-0450,Aruna Eye & Surgical Centre,Chennai,Tamil Nadu,active,A,490,40,endocrinology;gastroenterology;general surgery;nephrology;paediatrics;pulmonology,Y,2022-10-28,2025-11-06,9000000838,217.00
+HSP-0451,Meridian Super Speciality Hospital,Coimbatore,Tamil Nadu,active,A,264,24,general surgery;oncology;orthopaedics;urology,Y,2022-11-30,2026-08-06,9000000197,161.00
+HSP-0452,Mahati Super Speciality Hospital,Chennai,Tamil Nadu,active,B,162,18,endocrinology;nephrology;urology,Y,2022-12-04,2026-06-15,9000000456,112.00
+HSP-0453,Vinayaga Hospital,Pune,Maharashtra,active,B,198,24,ENT;endocrinology;gastroenterology;oncology,Y,2022-12-19,2026-03-30,9000000440,132.00
+HSP-0454,Anbu Women & Child Hospital,Coimbatore,Tamil Nadu,active,C,40,4,general surgery;oncology;orthopaedics;pulmonology;urology,Y,2023-01-20,2026-01-25,9000000626,69.00
+HSP-0455,Sunrise Cancer Care Centre,Delhi,Delhi,active,C,53,4,cardiology;ophthalmology;orthopaedics,Y,2023-02-02,2026-08-08,9000000161,70.00
+HSP-0456,Unity Eye & Surgical Centre,Coimbatore,Tamil Nadu,lapsed,A,872,96,ENT;endocrinology;gastroenterology;general surgery;ophthalmology;urology,N,2023-02-16,2026-08-12,9000000481,256.00
+HSP-0457,Srinidhi Medical Centre,Visakhapatnam,Andhra Pradesh,active,B,91,9,endocrinology;gastroenterology;general surgery;neurology;paediatrics;urology,Y,2023-02-23,2025-09-09,9000000254,128.00
+HSP-0458,Arogya Mitra Eye & Surgical Centre,Ahmedabad,Gujarat,active,C,43,5,cardiology;general surgery;nephrology;obstetrics;pulmonology,Y,2023-03-06,2025-12-03,9000000989,76.00
+HSP-0459,Srinidhi Hospital,Delhi,Delhi,active,B,139,10,ENT;cardiology;neurology;ophthalmology;paediatrics;urology,Y,2023-03-26,2026-01-15,9000000953,94.00
+HSP-0460,Siva Sakthi Super Speciality Hospital,Mumbai,Maharashtra,active,C,67,7,gastroenterology;oncology;urology,Y,2023-03-30,2026-04-20,9000000744,54.00
+HSP-0461,Amudha Orthopaedic Hospital,Coimbatore,Tamil Nadu,active,B,195,24,ENT;general surgery;nephrology;neurology;obstetrics;pulmonology,Y,2023-04-05,2026-01-20,9000000838,75.00
+HSP-0462,Prime Orthopaedic Hospital,Bengaluru,Karnataka,active,C,25,2,endocrinology;neurology;pulmonology;urology,Y,2023-04-05,2026-07-24,9000000088,63.00
+HSP-0463,Bharathi Cancer Care Centre,Ahmedabad,Gujarat,active,B,101,7,ENT;cardiology;endocrinology;gastroenterology;urology,Y,2023-05-18,2026-01-24,9000000388,74.00
+HSP-0464,Annapoorna Orthopaedic Hospital,Chennai,Tamil Nadu,active,C,48,6,cardiology;neurology;obstetrics;oncology;ophthalmology;orthopaedics,Y,2023-05-28,2025-12-02,9000000137,87.00
+HSP-0465,Vasanth Heart Institute,Bengaluru,Karnataka,active,A,369,28,ENT;general surgery;nephrology;neurology;obstetrics;orthopaedics,Y,2023-06-10,2026-04-11,9000000637,207.00
+HSP-0466,Kumaran Eye & Surgical Centre,Pune,Maharashtra,lapsed,A,592,49,cardiology;gastroenterology;general surgery;neurology;oncology;pulmonology,N,2023-06-23,2026-05-17,9000000020,217.00
+HSP-0467,Crescent Medical Centre,Bengaluru,Karnataka,not_empanelled,B,97,12,cardiology;endocrinology;neurology;paediatrics,N,,2026-04-14,9000000349,91.00
+HSP-0468,Thirumala Women & Child Hospital,Vijayawada,Andhra Pradesh,active,C,22,2,neurology;obstetrics;urology,Y,2023-07-02,2026-06-05,9000000456,56.00
+HSP-0469,Gnanam Heart Institute,Kolkata,West Bengal,suspended,C,51,6,ENT;endocrinology;gastroenterology;general surgery;neurology;paediatrics,N,2023-07-10,2025-07-11,9000000486,83.00
+HSP-0470,Anbu Hospital,Chennai,Tamil Nadu,active,C,73,9,obstetrics;oncology;ophthalmology;paediatrics;pulmonology;urology,Y,2023-07-14,2026-07-24,9000000568,52.00
+HSP-0471,Unity Heart Institute,Bengaluru,Karnataka,lapsed,A,782,78,ENT;general surgery;ophthalmology,N,2023-07-14,2026-03-20,9000000624,186.00
+HSP-0472,Coral Multispeciality Hospital,Hyderabad,Telangana,Active,C,47,4,cardiology;nephrology;neurology;ophthalmology;orthopaedics;paediatrics,Y,2023-07-20,2026-01-08,9000000858,47.00
+HSP-0473,Orchid Orthopaedic Hospital,Pune,Maharashtra,active,B,246,30,ENT;cardiology;nephrology;oncology;paediatrics,Y,2023-08-20,2026-03-13,9000000177,90.00
+HSP-0474,Zenith Multispeciality Hospital,Delhi,Delhi,active,B,210,16,ENT;endocrinology;gastroenterology;general surgery;paediatrics;urology,Y,2023-09-10,2026-02-12,9000000373,76.00
+HSP-0475,Sakthi Orthopaedic Hospital,Mumbai,Maharashtra,active,B,195,17,ENT;cardiology;endocrinology;orthopaedics;paediatrics;pulmonology,Y,2023-09-14,2025-09-16,9000000253,93.00
+HSP-0476,Silverline Medical Centre,Kochi,Kerala,ACTIVE,A,324,36,ENT;cardiology;nephrology;neurology;orthopaedics;urology,Y,2023-10-19,2026-05-11,9000000163,208.00
+HSP-0477,Siva Sakthi Eye & Surgical Centre,Chennai,Tamil Nadu,active,C,55,4,endocrinology;gastroenterology;neurology;orthopaedics,Y,2023-10-20,2026-06-03,9000000425,86.00
+HSP-0478,Bharathi Eye & Surgical Centre,Visakhapatnam,Andhra Pradesh,suspended,B,82,9,ENT;cardiology;general surgery;oncology;ophthalmology;pulmonology,N,2023-11-09,2025-07-26,9000000172,120.00
+HSP-0479,Sakthi Multispeciality Hospital,Salem,Tamil Nadu,active,A,330,30,cardiology;endocrinology;general surgery;nephrology;pulmonology;urology,Y,2023-11-13,2025-12-25,9000000741,182.00
+HSP-0480,Anbu Medical Centre,Ahmedabad,Gujarat,active,B,195,17,ENT;cardiology;endocrinology;gastroenterology;obstetrics;urology,Y,2023-11-17,2026-08-06,9000000302,77.00
+HSP-0481,Anbu Super Speciality Hospital,Hyderabad,Telangana,active,B,206,20,endocrinology;obstetrics;oncology;orthopaedics;pulmonology,Y,2023-11-22,2025-11-21,9000000591,116.00
+HSP-0482,Kalpa Cancer Care Centre,Chennai,Tamil Nadu,not_empanelled,B,215,16,ENT;neurology;obstetrics;oncology;ophthalmology;paediatrics,N,,2026-05-31,9000000256,96.00
+HSP-0483,Lotus Orthopaedic Hospital,Tirunelveli,Tamil Nadu,active,A,689,76,ENT;obstetrics;oncology;ophthalmology;pulmonology,Y,2023-12-13,2026-08-26,9000000166,123.00
+HSP-0484,Prime Hospital,Chennai,Tamil Nadu,suspended,A,294,29,ENT;general surgery;paediatrics;urology,N,2023-12-25,2025-11-13,9000000326,193.00
+HSP-0485,Anbu Clinic & Nursing Home,Chennai,Tamil Nadu,active,B,97,8,ENT;nephrology;neurology;paediatrics;pulmonology;urology,Y,2024-01-11,2025-09-10,9000000808,103.00
+HSP-0486,Kovai Heart Institute,Hyderabad,Telangana,lapsed,B,123,9,cardiology;endocrinology;ophthalmology;paediatrics;urology,N,2024-01-13,2026-08-16,9000000574,71.00
+HSP-0487,Prime Orthopaedic Hospital,Coimbatore,Tamil Nadu,active,C,77,8,general surgery;nephrology;obstetrics;orthopaedics;paediatrics,Y,2024-02-06,2026-04-26,9000000630,61.00
+HSP-0488,Lakeview Eye & Surgical Centre,Mumbai,Maharashtra,active,B,127,12,cardiology;endocrinology;oncology;orthopaedics,Y,2024-03-02,2026-04-24,9000000915,136.00
+HSP-0489,Prime Super Speciality Hospital,Hyderabad,Telangana,active,C,70,7,ENT;ophthalmology;pulmonology,Y,2024-03-24,2025-11-21,9000000172,60.00
+HSP-0490,Lotus Cancer Care Centre,Vellore,Tamil Nadu,active,B,81,8,gastroenterology;nephrology;neurology;obstetrics;oncology;paediatrics,Y,2024-04-08,2026-09-12,9000000463,116.00
+HSP-0491,Sakthi Orthopaedic Hospital,Chennai,Tamil Nadu,active,A,321,32,neurology;obstetrics;ophthalmology;orthopaedics,Y,2024-04-11,2025-07-23,9000000217,238.00
+HSP-0492,Vaidya Cancer Care Centre,Chennai,Tamil Nadu,ACTIVE,C,28,3,ENT;neurology;urology,Y,2024-04-12,2026-03-06,9000000876,74.00
+HSP-0493,Tulip Heart Institute,Bengaluru,Karnataka,not_empanelled,B,184,16,ENT;cardiology;general surgery;paediatrics;pulmonology,N,,2025-12-26,9000000793,139.00
+HSP-0494,Anbu Hospital,Kolkata,West Bengal,active,C,38,3,ENT;general surgery;nephrology;ophthalmology;orthopaedics;pulmonology,Y,2024-04-24,2026-02-09,9000000086,88.00
+HSP-0495,Shanthi Medical Centre,Coimbatore,Tamil Nadu,active,B,185,18,ENT;gastroenterology;oncology;paediatrics;pulmonology;urology,Y,2024-05-21,2025-09-24,9000000719,122.00
+HSP-0496,Anbu Cancer Care Centre,Madurai,Tamil Nadu,active,C,32,2,ENT;cardiology;obstetrics;ophthalmology;pulmonology,Y,2024-06-09,2025-09-09,9000000557,67.00
+HSP-0497,Gnanam Multispeciality Hospital,Delhi,Delhi,active,B,168,21,ENT;general surgery;nephrology;neurology;orthopaedics;paediatrics,Y,2024-07-02,2026-08-12,9000000255,130.00
+HSP-0498,Unity Women & Child Hospital,Bengaluru,Karnataka,active,C,34,4,ENT;cardiology;oncology;paediatrics,Y,2024-07-05,2026-07-31,9000000299,74.00
+HSP-0499,Arogya Mitra Medical Centre,Madurai,Tamil Nadu,active,A,627,62,endocrinology;neurology;paediatrics,Y,2024-07-19,2026-06-16,9000000299,249.00
+HSP-0500,Silverline Clinic & Nursing Home,Coimbatore,Tamil Nadu,active,A,730,66,endocrinology;gastroenterology;general surgery,Y,2024-07-24,2025-12-23,9000000901,169.00
+HSP-0501,Lotus Super Speciality Hospital,Tiruchirappalli,Tamil Nadu,active,B,139,12,ENT;obstetrics;orthopaedics;paediatrics,Y,2024-07-26,2025-12-26,9000000186,101.00
+HSP-0502,Jeevan Eye & Surgical Centre,Tiruchirappalli,Tamil Nadu,lapsed,B,225,28,ENT;general surgery;neurology;obstetrics;ophthalmology;pulmonology,N,2024-08-10,2026-07-10,9000000677,119.00
+HSP-0503,Mahati Multispeciality Hospital,Kochi,Kerala,active,C,61,4,oncology;orthopaedics;pulmonology,Y,2024-08-11,2026-03-05,9000000553,89.00
+HSP-0504,Anbu Clinic & Nursing Home,Coimbatore,Tamil Nadu,ACTIVE,B,240,21,cardiology;gastroenterology;general surgery;oncology;ophthalmology,Y,2024-08-26,2026-09-06,9000000523,129.00
+HSP-0505,Vinayaga Super Speciality Hospital,Coimbatore,Tamil Nadu,active,B,81,8,ENT;cardiology;neurology;oncology;orthopaedics;paediatrics,Y,2024-08-30,2026-02-04,9000000025,137.00
+HSP-0506,Nila Cancer Care Centre,Chennai,Tamil Nadu,active,B,189,21,ENT;general surgery;neurology;paediatrics,Y,2024-09-01,2025-12-09,9000000355,87.00
+HSP-0507,Kalpa Orthopaedic Hospital,Vijayawada,Andhra Pradesh,active,A,328,25,gastroenterology;neurology;urology,Y,2024-09-06,2025-12-31,9000000527,242.00
+HSP-0508,Coral Eye & Surgical Centre,Chennai,Tamil Nadu,active,C,51,5,endocrinology;gastroenterology;oncology;paediatrics,Y,2024-09-13,2026-03-31,9000000315,81.00
+HSP-0509,Rajam Clinic & Nursing Home,Bengaluru,Karnataka,Active,C,26,2,ENT;orthopaedics;pulmonology;urology,Y,2024-09-13,2026-05-28,9000000996,50.00
+HSP-0510,Mahati Orthopaedic Hospital,Chennai,Tamil Nadu,active,B,208,16,nephrology;neurology;oncology,Y,2024-09-16,2025-08-25,9000000502,120.00
+HSP-0511,Kamala Cancer Care Centre,Chennai,Tamil Nadu,active,C,74,8,ENT;nephrology;pulmonology;urology,Y,2024-10-05,2026-02-24,9000000005,85.00
+HSP-0512,Navjeevan Medical Centre,Kolkata,West Bengal,suspended,B,183,22,ENT;general surgery;oncology;paediatrics,N,2024-10-11,2025-12-09,9000000923,115.00
+HSP-0513,Lakeview Super Speciality Hospital,Pune,Maharashtra,active,A,323,29,ENT;cardiology;nephrology;neurology;oncology,Y,2024-10-27,2025-11-03,9000000981,201.00
+HSP-0514,Bharathi Super Speciality Hospital,Coimbatore,Tamil Nadu,active,C,27,2,cardiology;obstetrics;paediatrics;pulmonology;urology,Y,2024-10-28,2026-01-29,9000000385,53.00
+HSP-0515,Harmony Women & Child Hospital,Mumbai,Maharashtra,active,B,136,17,nephrology;obstetrics;ophthalmology;paediatrics,Y,2024-11-21,2025-11-05,9000000474,91.00
+HSP-0516,Coral Hospital,Vijayawada,Andhra Pradesh,active,B,112,10,obstetrics;orthopaedics;pulmonology;urology,Y,2024-11-28,2026-07-26,9000000218,118.00
+HSP-0517,Bharathi Multispeciality Hospital,Coimbatore,Tamil Nadu,not_empanelled,B,104,13,ENT;nephrology;ophthalmology;paediatrics,N,,2026-07-24,9000000091,75.00
+HSP-0518,Jeevan Clinic & Nursing Home,Ahmedabad,Gujarat,active,C,40,3,gastroenterology;general surgery;nephrology;oncology;ophthalmology;paediatrics,Y,2024-12-11,2026-04-07,9000000788,72.00
+HSP-0519,Sri Hari Women & Child Hospital,Delhi,Delhi,active,B,248,19,general surgery;neurology;paediatrics,Y,2024-12-12,2026-08-04,9000000072,94.00
+HSP-0520,Prime Clinic & Nursing Home,Mumbai,Maharashtra,Active,C,47,5,general surgery;obstetrics;ophthalmology,Y,2024-12-20,2026-09-05,9000000636,83.00
