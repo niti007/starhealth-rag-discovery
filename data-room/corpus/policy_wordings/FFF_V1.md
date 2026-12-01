@@ -44,7 +44,13 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 3. Waiting Periods
 
-3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to Accidents. 3.2 **Specific diseases.** The listed conditions are payable after 24 months, or 36 months for joint replacement, as set out in the Schedule of Benefits. 3.3 **Pre-existing Diseases.** Payable only after 48 months of continuous cover. 3.4 **Continuity.** Waiting periods are counted separately for each Insured Person from the date that person was first covered under the Company's policy with continuous cover, and are not served again on renewal or when a person is added at renewal if cover was continuous.
+3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to Accidents.
+
+3.2 **Specific diseases.** The listed conditions are payable after 24 months, or 36 months for joint replacement, as set out in the Schedule of Benefits.
+
+3.3 **Pre-existing Diseases.** Payable only after 48 months of continuous cover.
+
+3.4 **Continuity.** Waiting periods are counted separately for each Insured Person from the date that person was first covered under the Company's policy with continuous cover, and are not served again on renewal or when a person is added at renewal if cover was continuous.
 
 ## 4. Coverage
 
@@ -52,7 +58,11 @@ In this wording the following words have the meanings shown, wherever they begin
 
 4.2 **Room rent and ICU.** Room rent up to 1% of the Sum Insured per day and ICU up to 2% per day, with proportionate deduction of associated Medical Expenses if a higher room category is used.
 
-4.3 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after Hospitalisation. 4.4 **Ambulance.** Up to USD 40 per Hospitalisation. 4.5 **Newborn.** A newborn is covered from birth when added within thirty (30) days.
+4.3 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after Hospitalisation.
+
+4.4 **Ambulance.** Up to USD 40 per Hospitalisation.
+
+4.5 **Newborn.** A newborn is covered from birth when added within thirty (30) days.
 
 ## 5. Sub-limits
 

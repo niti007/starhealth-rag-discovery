@@ -40,11 +40,25 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 3. Waiting Periods
 
-3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident. 3.2 **Specific diseases.** Cataract, hernia, hysterectomy, joint replacement and similar listed conditions: 24 months, or 36 months for joint replacement. 3.3 **Pre-existing Diseases.** Hospitalisation for a Pre-existing Disease is payable only after 48 months of continuous cover. 3.4 **Continuity.** Waiting periods served carry forward on renewal.
+3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident.
+
+3.2 **Specific diseases.** Cataract, hernia, hysterectomy, joint replacement and similar listed conditions: 24 months, or 36 months for joint replacement.
+
+3.3 **Pre-existing Diseases.** Hospitalisation for a Pre-existing Disease is payable only after 48 months of continuous cover.
+
+3.4 **Continuity.** Waiting periods served carry forward on renewal.
 
 ## 4. Benefit
 
-4.1 **Daily cash.** The Daily Cash Benefit is paid for each completed day of Hospitalisation, up to thirty (30) days in a Policy Year. 4.2 **ICU benefit.** Double the Daily Cash Benefit for each day in an Intensive Care Unit, within the thirty (30) day maximum. 4.3 **Day Care Procedures.** A lump sum of five (5) days of Daily Cash Benefit for a listed Day Care Procedure. 4.4 **Recuperation benefit.** If Hospitalisation lasts ten (10) or more consecutive days, a lump sum of ten (10) times the Daily Cash Benefit is paid on discharge. 4.5 **Accident benefit.** Hospitalisation due to an Accident is paid from the first day.
+4.1 **Daily cash.** The Daily Cash Benefit is paid for each completed day of Hospitalisation, up to thirty (30) days in a Policy Year.
+
+4.2 **ICU benefit.** Double the Daily Cash Benefit for each day in an Intensive Care Unit, within the thirty (30) day maximum.
+
+4.3 **Day Care Procedures.** A lump sum of five (5) days of Daily Cash Benefit for a listed Day Care Procedure.
+
+4.4 **Recuperation benefit.** If Hospitalisation lasts ten (10) or more consecutive days, a lump sum of ten (10) times the Daily Cash Benefit is paid on discharge.
+
+4.5 **Accident benefit.** Hospitalisation due to an Accident is paid from the first day.
 
 ## 5. Sub-limits
 

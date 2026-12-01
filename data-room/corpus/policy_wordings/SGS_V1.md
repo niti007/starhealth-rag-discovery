@@ -46,11 +46,25 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 3. Waiting Periods
 
-3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident. 3.2 **Diabetic complications.** A Diabetic Complication is payable only after **12 months** of continuous cover from the first Policy start date. 3.3 **Other Pre-existing Diseases** are payable only after 48 months of continuous cover. 3.4 **Specific diseases** (cataract, hernia, joint replacement): 24 months, or 36 for joint replacement.
+3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident.
+
+3.2 **Diabetic complications.** A Diabetic Complication is payable only after **12 months** of continuous cover from the first Policy start date.
+
+3.3 **Other Pre-existing Diseases** are payable only after 48 months of continuous cover.
+
+3.4 **Specific diseases** (cataract, hernia, joint replacement): 24 months, or 36 for joint replacement.
 
 ## 4. Coverage
 
-4.1 **Diabetes-related hospitalisation.** Admission for diabetes and its routine management (for example, uncontrolled blood sugar) after the initial waiting period. 4.2 **Diabetic Complications.** Treatment of the complications in Annexure A after the waiting period in 3.2. 4.3 **Diabetes care benefit.** HbA1c tests, a specialist consultation and a retinal examination, up to USD 100 per Policy Year. 4.4 **Room rent.** A single private room; ICU at actual. 4.5 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after.
+4.1 **Diabetes-related hospitalisation.** Admission for diabetes and its routine management (for example, uncontrolled blood sugar) after the initial waiting period.
+
+4.2 **Diabetic Complications.** Treatment of the complications in Annexure A after the waiting period in 3.2.
+
+4.3 **Diabetes care benefit.** HbA1c tests, a specialist consultation and a retinal examination, up to USD 100 per Policy Year.
+
+4.4 **Room rent.** A single private room; ICU at actual.
+
+4.5 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after.
 
 ## 5. Sub-limits
 

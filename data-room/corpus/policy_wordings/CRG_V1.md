@@ -38,11 +38,25 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 3. Waiting Periods
 
-3.1 **Initial waiting period.** Ninety (90) days from the first Policy start date for every Critical Illness; not applicable to a Critical Illness caused by an Accident. 3.2 **Survival Period.** Thirty (30) days. 3.3 **Pre-existing Diseases.** A Critical Illness arising from a Pre-existing Disease is payable only after 48 months of continuous cover. 3.4 **Continuity.** Waiting periods already served carry forward on renewal.
+3.1 **Initial waiting period.** Ninety (90) days from the first Policy start date for every Critical Illness; not applicable to a Critical Illness caused by an Accident.
+
+3.2 **Survival Period.** Thirty (30) days.
+
+3.3 **Pre-existing Diseases.** A Critical Illness arising from a Pre-existing Disease is payable only after 48 months of continuous cover.
+
+3.4 **Continuity.** Waiting periods already served carry forward on renewal.
 
 ## 4. Benefit
 
-4.1 **Lump sum.** On first diagnosis of a Critical Illness after the waiting period and Survival Period, 100% of the Benefit Amount is payable. 4.2 **Early-stage cancer.** On diagnosis of carcinoma in situ or early-stage cancer, 25% of the Benefit Amount is payable once, and the Policy continues for the balance. 4.3 **Single payment.** The Policy ends after the full Benefit Amount is paid. 4.4 **Premium waiver.** After payment of an early-stage benefit, future premiums are waived. 4.5 **Annual cancer screening** once every two Policy Years.
+4.1 **Lump sum.** On first diagnosis of a Critical Illness after the waiting period and Survival Period, 100% of the Benefit Amount is payable.
+
+4.2 **Early-stage cancer.** On diagnosis of carcinoma in situ or early-stage cancer, 25% of the Benefit Amount is payable once, and the Policy continues for the balance.
+
+4.3 **Single payment.** The Policy ends after the full Benefit Amount is paid.
+
+4.4 **Premium waiver.** After payment of an early-stage benefit, future premiums are waived.
+
+4.5 **Annual cancer screening** once every two Policy Years.
 
 ## 5. Sub-limits
 

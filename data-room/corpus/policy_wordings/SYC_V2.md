@@ -84,7 +84,11 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 5. Sub-limits
 
-5.1 **Cataract.** Waiting period in Annexure B; sub-limit USD 500 per eye. 5.2 **Modern Treatments** (Annexure A) payable up to the full Sum Insured. 5.3 **Ayush treatment** up to 25% of the Sum Insured.
+5.1 **Cataract.** Waiting period in Annexure B; sub-limit USD 500 per eye.
+
+5.2 **Modern Treatments** (Annexure A) payable up to the full Sum Insured.
+
+5.3 **Ayush treatment** up to 25% of the Sum Insured.
 
 ## 6. Exclusions
 

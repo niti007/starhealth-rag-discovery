@@ -8,7 +8,11 @@
 
 ## 1. Definitions
 
-1.1 **Base Policy**: the health policy to which this rider is attached, shown on the Schedule. 1.2 **OPD Expenses**: expenses for treatment that does not need admission to a Hospital, including consultations, diagnostics and pharmacy, on the advice of a Medical Practitioner. 1.3 **OPD Limit**: the annual amount shown in the Schedule of this rider.
+1.1 **Base Policy**: the health policy to which this rider is attached, shown on the Schedule.
+
+1.2 **OPD Expenses**: expenses for treatment that does not need admission to a Hospital, including consultations, diagnostics and pharmacy, on the advice of a Medical Practitioner.
+
+1.3 **OPD Limit**: the annual amount shown in the Schedule of this rider.
 
 ## 2. Eligible Base Policies
 
@@ -22,7 +26,15 @@
 
 ## 4. Benefits
 
-4.1 **Consultations.** General and specialist consultations, in person or by video, up to USD 40 per visit. 4.2 **Diagnostics.** Laboratory tests, X-ray, ECG, echocardiogram, ultrasound and similar outpatient investigations on a doctor's prescription. 4.3 **Pharmacy.** Prescribed medicines, within the OPD Limit. 4.4 **Dental and vision.** Dental examination and one eye test with a prescription, up to USD 60 in a Policy Year. 4.5 **Co-payment.** The Insured Person bears 10% of every admissible OPD claim.
+4.1 **Consultations.** General and specialist consultations, in person or by video, up to USD 40 per visit.
+
+4.2 **Diagnostics.** Laboratory tests, X-ray, ECG, echocardiogram, ultrasound and similar outpatient investigations on a doctor's prescription.
+
+4.3 **Pharmacy.** Prescribed medicines, within the OPD Limit.
+
+4.4 **Dental and vision.** Dental examination and one eye test with a prescription, up to USD 60 in a Policy Year.
+
+4.5 **Co-payment.** The Insured Person bears 10% of every admissible OPD claim.
 
 ## 5. Sub-limits
 

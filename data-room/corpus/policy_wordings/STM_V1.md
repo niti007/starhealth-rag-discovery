@@ -40,17 +40,29 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 2. Basis of Cover
 
-2.1 This is a top-up policy. It pays only when the eligible Medical Expenses of the Insured Person in a Policy Year exceed the Deductible. 2.2 **Deductible.** A fixed deductible of USD 3,600 applies to every Insured Person for each Policy Year. There is no other deductible option under this version. 2.3 Sum Insured options (above the deductible) are USD 24,000, USD 48,000 and USD 96,000.
+2.1 This is a top-up policy. It pays only when the eligible Medical Expenses of the Insured Person in a Policy Year exceed the Deductible.
+
+2.2 **Deductible.** A fixed deductible of USD 3,600 applies to every Insured Person for each Policy Year. There is no other deductible option under this version. 2.3 Sum Insured options (above the deductible) are USD 24,000, USD 48,000 and USD 96,000.
 
 ## 3. Waiting Periods
 
-3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident. 3.2 **Specific diseases.** Listed conditions are payable after 24 months. 3.3 **Pre-existing Diseases.** Payable only after 48 months of continuous cover. 3.4 **Continuity.** Waiting periods served under this Policy or a policy of the Company carry forward.
+3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident.
+
+3.2 **Specific diseases.** Listed conditions are payable after 24 months.
+
+3.3 **Pre-existing Diseases.** Payable only after 48 months of continuous cover.
+
+3.4 **Continuity.** Waiting periods served under this Policy or a policy of the Company carry forward.
 
 ## 4. Coverage
 
 4.1 **How the Deductible works.** The Company pays the eligible Medical Expenses above the Deductible of USD 3,600, up to the Sum Insured. The Deductible is an aggregate for the Policy Year: it is met by adding together all eligible claims of the Insured Person in the Policy Year, whether paid by the Insured Person, by another insurer or by an employer, and is not applied separately to each claim.
 
-4.2 **Room rent.** Any single private room; ICU at actual. 4.3 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after, counted towards the Deductible and the Sum Insured. 4.4 **Day Care Procedures.** Covered as In-patient Care.
+4.2 **Room rent.** Any single private room; ICU at actual.
+
+4.3 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after, counted towards the Deductible and the Sum Insured.
+
+4.4 **Day Care Procedures.** Covered as In-patient Care.
 
 4.5 **Illustration.** For a Sum Insured of USD 24,000 and a Deductible of USD 3,600, if eligible Medical Expenses in the Policy Year are USD 10,000, the Company pays USD 6,400.
 

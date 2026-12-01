@@ -8,7 +8,9 @@
 
 ## 1. Definitions
 
-1.1 **Base Policy**: the health policy to which this rider is attached. 1.2 **Consumables**: the items listed in the standard list of non-payable items followed by insurers, such as gloves, masks, syringes, disposable linen, bandages, nebuliser kits and similar single-use items that a hospital bills separately.
+1.1 **Base Policy**: the health policy to which this rider is attached.
+
+1.2 **Consumables**: the items listed in the standard list of non-payable items followed by insurers, such as gloves, masks, syringes, disposable linen, bandages, nebuliser kits and similar single-use items that a hospital bills separately.
 
 ## 2. Eligible Base Policies
 

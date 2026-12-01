@@ -42,11 +42,27 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 3. Waiting Periods
 
-3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident. 3.2 **Specific diseases.** Listed conditions, including cataract, joint replacement, hernia and prostate disorders, are payable after 24 months, or 36 months for joint replacement. 3.3 **Pre-existing Diseases.** Payable only after 48 months of continuous cover. 3.4 **Continuity.** Waiting periods served are carried forward on renewal.
+3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident.
+
+3.2 **Specific diseases.** Listed conditions, including cataract, joint replacement, hernia and prostate disorders, are payable after 24 months, or 36 months for joint replacement.
+
+3.3 **Pre-existing Diseases.** Payable only after 48 months of continuous cover.
+
+3.4 **Continuity.** Waiting periods served are carried forward on renewal.
 
 ## 4. Coverage
 
-4.1 **In-patient Care and Day Care.** Medical Expenses up to the Sum Insured, subject to the co-payment in 4.6. 4.2 **Room rent and ICU.** Room rent up to 1% of the Sum Insured per day and ICU up to 2%, with proportionate deduction. 4.3 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after. 4.4 **Ambulance.** Up to USD 40. 4.5 **Domiciliary hospitalisation.** Up to 10% of the Sum Insured. 4.6 **Co-payment.** The Insured Person bears 20% of every admissible claim (coinsurance), except claims for an Accident.
+4.1 **In-patient Care and Day Care.** Medical Expenses up to the Sum Insured, subject to the co-payment in 4.6.
+
+4.2 **Room rent and ICU.** Room rent up to 1% of the Sum Insured per day and ICU up to 2%, with proportionate deduction.
+
+4.3 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after.
+
+4.4 **Ambulance.** Up to USD 40.
+
+4.5 **Domiciliary hospitalisation.** Up to 10% of the Sum Insured.
+
+4.6 **Co-payment.** The Insured Person bears 20% of every admissible claim (coinsurance), except claims for an Accident.
 
 ## 5. Sub-limits
 

@@ -60,7 +60,17 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 4. Coverage
 
-4.1 **In-patient Care and Day Care.** Medical Expenses up to the Sum Insured. 4.2 **Room rent.** Up to USD 120 per day; ICU at actual. 4.3 **Maternity.** Maternity Expenses are payable up to the limit in Table T-4.3, after the waiting period in 3.5. 4.4 **Newborn.** The newborn child is covered for the first ninety (90) days after birth up to the limit in Table T-4.3. 4.5 **Women's Cancer.** On first diagnosis of a Women's Cancer, a lump sum of USD 3,000 is paid once. 4.6 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after.
+4.1 **In-patient Care and Day Care.** Medical Expenses up to the Sum Insured.
+
+4.2 **Room rent.** Up to USD 120 per day; ICU at actual.
+
+4.3 **Maternity.** Maternity Expenses are payable up to the limit in Table T-4.3, after the waiting period in 3.5.
+
+4.4 **Newborn.** The newborn child is covered for the first ninety (90) days after birth up to the limit in Table T-4.3.
+
+4.5 **Women's Cancer.** On first diagnosis of a Women's Cancer, a lump sum of USD 3,000 is paid once.
+
+4.6 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after.
 
 **Table T-4.3: Maternity benefits (Version 1)**
 

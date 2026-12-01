@@ -42,7 +42,11 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 3. Waiting Periods
 
-3.1 **Initial waiting period.** No claim for Illness is payable in the first thirty (30) days after the first Policy start date, except for an Accident. 3.2 **Specific diseases.** The conditions in Annexure B are covered only after the waiting period stated against each. 3.3 **Pre-existing Diseases.** Expenses for any Pre-existing Disease are payable only after 48 months of continuous cover. 3.4 Waiting periods are not repeated on renewal with continuous cover.
+3.1 **Initial waiting period.** No claim for Illness is payable in the first thirty (30) days after the first Policy start date, except for an Accident.
+
+3.2 **Specific diseases.** The conditions in Annexure B are covered only after the waiting period stated against each.
+
+3.3 **Pre-existing Diseases.** Expenses for any Pre-existing Disease are payable only after 48 months of continuous cover. 3.4 Waiting periods are not repeated on renewal with continuous cover.
 
 ## 4. Coverage
 
@@ -59,11 +63,17 @@ In this wording the following words have the meanings shown, wherever they begin
 
 4.3 **Pre- and post-hospitalisation.** Thirty (30) days before admission and sixty (60) days after discharge for the same Illness.
 
-4.4 **Day Care Procedures** are covered as In-patient Care. 4.5 **Ambulance** up to USD 40 per Hospitalisation.
+4.4 **Day Care Procedures** are covered as In-patient Care.
+
+4.5 **Ambulance** up to USD 40 per Hospitalisation.
 
 ## 5. Sub-limits
 
-5.1 **Specific diseases:** subject to the waiting period in Annexure B and no separate sub-limit. 5.2 **Modern Treatments** (Annexure A): payable up to 25% of the Sum Insured in a Policy Year. 5.3 **Domiciliary hospitalisation:** up to 10% of the Sum Insured.
+5.1 **Specific diseases:** subject to the waiting period in Annexure B and no separate sub-limit.
+
+5.2 **Modern Treatments** (Annexure A): payable up to 25% of the Sum Insured in a Policy Year.
+
+5.3 **Domiciliary hospitalisation:** up to 10% of the Sum Insured.
 
 ## 6. Exclusions
 

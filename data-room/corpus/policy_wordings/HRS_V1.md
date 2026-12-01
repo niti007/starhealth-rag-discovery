@@ -46,15 +46,35 @@ In this wording the following words have the meanings shown, wherever they begin
 
 ## 3. Waiting Periods
 
-3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident. 3.2 **Pre-existing cardiac conditions declared at proposal** are covered after 12 months of continuous cover. 3.3 **Other Pre-existing Diseases** are payable only after 48 months of continuous cover. 3.4 **Specific diseases** other than cardiac: 24 months for the conditions in the Schedule of Benefits.
+3.1 **Initial waiting period.** Thirty (30) days for Illness, not applicable to an Accident.
+
+3.2 **Pre-existing cardiac conditions declared at proposal** are covered after 12 months of continuous cover.
+
+3.3 **Other Pre-existing Diseases** are payable only after 48 months of continuous cover.
+
+3.4 **Specific diseases** other than cardiac: 24 months for the conditions in the Schedule of Benefits.
 
 ## 4. Coverage
 
-4.1 **Cardiac treatment.** Angioplasty, bypass surgery (CABG), valve repair or replacement, pacemaker and defibrillator implantation, electrophysiology studies and cardiac rehabilitation, as In-patient Care or Day Care. 4.2 **Room rent and ICU.** Room up to a single private room; cardiac intensive care at actual. 4.3 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after. 4.4 **Cardiac ambulance** up to USD 100. 4.5 **Annual cardiac check-up** (ECG, echocardiogram, lipid profile) once a Policy Year. 4.6 **Non-Network Hospital.** A reimbursement claim at a hospital that is not a Network Hospital is paid after a co-payment of 20%.
+4.1 **Cardiac treatment.** Angioplasty, bypass surgery (CABG), valve repair or replacement, pacemaker and defibrillator implantation, electrophysiology studies and cardiac rehabilitation, as In-patient Care or Day Care.
+
+4.2 **Room rent and ICU.** Room up to a single private room; cardiac intensive care at actual.
+
+4.3 **Pre- and post-hospitalisation.** Thirty (30) days before and sixty (60) days after.
+
+4.4 **Cardiac ambulance** up to USD 100.
+
+4.5 **Annual cardiac check-up** (ECG, echocardiogram, lipid profile) once a Policy Year.
+
+4.6 **Non-Network Hospital.** A reimbursement claim at a hospital that is not a Network Hospital is paid after a co-payment of 20%.
 
 ## 5. Sub-limits
 
-5.1 **Stents.** Drug-eluting stent up to USD 1,500 each and bare-metal stent up to USD 750 each, up to three stents in a Policy Year. 5.2 **Pacemakers** up to USD 2,500 for a single-chamber device. 5.3 **Modern Treatments** up to 25% of the Sum Insured.
+5.1 **Stents.** Drug-eluting stent up to USD 1,500 each and bare-metal stent up to USD 750 each, up to three stents in a Policy Year.
+
+5.2 **Pacemakers** up to USD 2,500 for a single-chamber device.
+
+5.3 **Modern Treatments** up to 25% of the Sum Insured.
 
 ## 6. Exclusions
 

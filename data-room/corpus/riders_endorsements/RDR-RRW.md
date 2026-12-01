@@ -8,7 +8,11 @@
 
 ## 1. Definitions
 
-1.1 **Base Policy**: the health policy to which this rider is attached, shown on the Schedule. 1.2 **Room Rent Limit**: any limit on room rent or ICU charges stated in the base policy, expressed as a percentage of the Sum Insured or as a daily amount. 1.3 **Proportionate Deduction**: the reduction of associated Medical Expenses because the room occupied costs more than the Room Rent Limit.
+1.1 **Base Policy**: the health policy to which this rider is attached, shown on the Schedule.
+
+1.2 **Room Rent Limit**: any limit on room rent or ICU charges stated in the base policy, expressed as a percentage of the Sum Insured or as a daily amount.
+
+1.3 **Proportionate Deduction**: the reduction of associated Medical Expenses because the room occupied costs more than the Room Rent Limit.
 
 ## 2. Eligible Base Policies
 
@@ -22,7 +26,13 @@
 
 ## 4. Benefits
 
-4.1 **Waiver of the Room Rent Limit.** For a Hospitalisation to which this rider applies, the Room Rent Limit for room, boarding and nursing is waived, and room charges are payable up to the charge of a single private room. 4.2 **Waiver of ICU limit.** The ICU limit is waived and ICU charges are payable at actual. 4.3 **No Proportionate Deduction.** Associated Medical Expenses are not reduced in proportion to the room occupied, as long as the room is a single private room. 4.4 **Higher categories.** For a suite, deluxe or executive room, the Company pays the hospital's tariff for its standard single private room.
+4.1 **Waiver of the Room Rent Limit.** For a Hospitalisation to which this rider applies, the Room Rent Limit for room, boarding and nursing is waived, and room charges are payable up to the charge of a single private room.
+
+4.2 **Waiver of ICU limit.** The ICU limit is waived and ICU charges are payable at actual.
+
+4.3 **No Proportionate Deduction.** Associated Medical Expenses are not reduced in proportion to the room occupied, as long as the room is a single private room.
+
+4.4 **Higher categories.** For a suite, deluxe or executive room, the Company pays the hospital's tariff for its standard single private room.
 
 ## 5. Sub-limits
 

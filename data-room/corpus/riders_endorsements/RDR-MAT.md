@@ -8,7 +8,11 @@
 
 ## 1. Definitions
 
-1.1 **Base Policy**: Women Wellness Plus V2, shown on the Schedule. 1.2 **Maternity Expenses**: as defined in the base policy. 1.3 **Boosted Limit**: the maternity limits in Table T-4.3 as increased by Section 4 of this rider.
+1.1 **Base Policy**: Women Wellness Plus V2, shown on the Schedule.
+
+1.2 **Maternity Expenses**: as defined in the base policy.
+
+1.3 **Boosted Limit**: the maternity limits in Table T-4.3 as increased by Section 4 of this rider.
 
 ## 2. Eligible Base Policies
 
@@ -22,7 +26,13 @@
 
 ## 4. Benefits
 
-4.1 **Normal delivery.** The limit rises from USD 1,200 to USD 2,000. 4.2 **Caesarean section.** The limit rises from USD 1,800 to USD 3,000. 4.3 **Newborn cover.** Cover for the first ninety (90) days rises from USD 600 to USD 1,000. 4.4 **Pre-natal and post-natal.** Consultations and scans up to USD 300 during pregnancy and for sixty (60) days after delivery.
+4.1 **Normal delivery.** The limit rises from USD 1,200 to USD 2,000.
+
+4.2 **Caesarean section.** The limit rises from USD 1,800 to USD 3,000.
+
+4.3 **Newborn cover.** Cover for the first ninety (90) days rises from USD 600 to USD 1,000.
+
+4.4 **Pre-natal and post-natal.** Consultations and scans up to USD 300 during pregnancy and for sixty (60) days after delivery.
 
 ## 5. Sub-limits
 

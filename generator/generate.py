@@ -1168,9 +1168,8 @@ def build_claims(rng, pool, hosp, agents):
             assert c, tag
             c["status"] = status
             c["reason"] = reason
-            if tag in ("wpm_ped", "wpm_spec", "doc_excess", "med_nec"):
-                clause = clause_for(c["pol"]["code"], c["pol"]["ver"], reason) + clause
-            c["clause"] = clause
+            c["clause"] = (clause_for(c["pol"]["code"], c["pol"]["ver"], reason) + clause
+                           if tag in ("wpm_ped", "wpm_spec", "doc_excess", "med_nec") else clause)
             c["resolution"] = resolution
             c["applied_ver"] = applied if applied else c["pol"]["ver"]
             planted.append(c)
